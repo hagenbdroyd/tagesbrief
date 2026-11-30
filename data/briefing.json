@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T05:11:34+01:00",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:11:33+01:00",
   "notice": null,
   "aiModel": "gemini-3.6-flash",
-  "push": "Regierungsbildung in Israel: Netanjahu bietet Rivalen Eisenkot Spitzenamt an",
+  "push": "Rechtsruck in Spanien: Opposition gewinnt Parlamentswahl",
   "breaking": [],
   "sections": [
     {
@@ -12,180 +12,162 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Netanjahu bietet Eisenkot Rotationsmodell für Regierungsspitze an",
-          "summary": "In Israel verhandelt Ministerpräsident Benjamin Netanjahu mit seinem politischen Rivalen Gadi Eisenkot über eine Einheitsregierung. Netanjahu schlug dabei vor, dass Eisenkot im Rahmen eines Rotationsmodells zuerst das Amt des Regierungschefs übernimmt. Eisenkot lud Netanjahu daraufhin zu beschleunigten Verhandlungen ein.",
-          "perspectives": "Die Tagesschau und die BBC berichten, dass sich Netanjahu und Eisenkot zu Verhandlungen treffen wollen. Die New York Times hebt hervor, dass der Schritt unter großem politischen Druck auf Netanjahu erfolgt.",
+          "headline": "Rechtsruck bei Parlamentswahl in Spanien",
+          "summary": "Bei der vorgezogenen Parlamentswahl in Spanien hat das rechte Lager aus konservativer Volkspartei und rechtspopulistischer Vox eine Mehrheit erreicht. Der sozialistische Ministerpräsident Pedro Sánchez räumte seine Niederlage ein. Damit steht das Land nach acht Jahren vor einem Machtwechsel.",
+          "perspectives": "Während Tagesschau betont, dass die Volkspartei klar vorne liegt, hebt NZZ hervor, dass erst Vox den Machtwechsel ermöglicht. Financial Times betont das Ende der achtjährigen Sozialisten-Herrschaft. New York Times merkt an, dass Rechtspopulisten erstmals seit Jahrzehnten in die Regierung gelangen könnten.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
             },
             {
-              "name": "BBC",
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/spaniens-konservative-verlieren-mandate-und-gewinnen-die-wahlen-ld.10078163"
+            },
+            {
+              "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo"
+              "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1"
             },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+              "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
             }
           ],
-          "time": "2026-11-28T20:04:23+00:00",
+          "time": "2026-11-30T00:35:26+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/7157fc29-5e0c-4186-94a6-0076a2abc558/AAABoiTwD8c/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-102.jpg?width=1024",
+            "url": "https://images.tagesschau.de/image/8b2c7d10-fa57-4022-b2f6-4b9e5a47796d/AAABoim3Xzs/AAABnSSvrFg/16x9-big/feijoo-112.jpg?width=1024",
             "source": "Tagesschau"
           }
         },
         {
           "id": "p2",
-          "headline": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-          "summary": "In der georgischen Hauptstadt Tbilissi sind Zehntausende Menschen für eine Annäherung an die Europäische Union auf die Straße gegangen. Die Proteste richten sich gegen die Regierung, welche die EU-Beitrittsverhandlungen ausgesetzt hat. Zudem droht die Regierung mit einem Verbot mehrerer pro-europäischer Oppositionsparteien.",
-          "perspectives": "Tagesschau, Spiegel und Zeit berichten über die pro-europäischen Kundgebungen. Spiegel erwähnt im Gegensatz zu den anderen Medien explizit den Vorwurf der georgischen Regierungspartei, die EU untergrabe traditionelle Familienwerte. Zeit stellt die geschwenkten EU-Fahnen bildlich in den Vordergrund.",
+          "headline": "Israel billigt Stationierung von Friedenstruppe in Gaza",
+          "summary": "Israel hat erstmals der Stationierung einer internationalen Stabilisierungstruppe im Gazastreifen zugestimmt. Die Truppe soll laut Berichten die Waffenruhe absichern und die Entwaffnung der Hamas durchsetzen. Die USA hatten zuvor auf eine Umsetzung des Fahrplans gedrängt.",
+          "perspectives": "Tagesschau und NZZ heben hervor, dass die israelische Zustimmung auf Druck der USA erfolgte. Handelsblatt und Zeit stellen das Ziel der vollständigen Entwaffnung der Hamas in den Vordergrund. Die weiteren Details der Berichterstattung sind weitgehend übereinstimmend.",
           "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/gaza-krieg-israel-billigt-entsendung-einer-friedenstruppe-nach-gaza/100273602.html"
+            },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/georgien-zehntausende-menschen-demonstrieren-fuer-annaeherung-an-eu-a-f3fd3c30-c4f0-44ef-a6fb-528af66ca089"
+              "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
             },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-11/proteste-georgien-tiflis-eu-georgischer-traum"
-            }
-          ],
-          "time": "2026-11-28T21:06:10+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/9fced61b-cbf1-409d-ab85-c6751e2be8bf/AAABoiVe5wA/AAABnSSvrFg/16x9-big/georgien-236.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "BSW-Parteitag lehnt Abgrenzung von der AfD ab",
-          "summary": "Auf dem Bundesparteitag des Bündnisses Sahra Wagenknecht scheiterte ein Antrag für eine schärfere Abgrenzung zur AfD. Damit macht die Partei den Weg frei für eine pragmatische Zusammenarbeit mit den Rechtspopulisten in den Ländern. Aus Protest gegen diesen Beschluss erklärten knapp 30 Parteimitglieder ihren Austritt.",
-          "perspectives": "Tagesschau, Handelsblatt und Zeit berichten übereinstimmend über die Ablehnung des Antrags und die Austritte. Handelsblatt stellt das Ausmaß des innerparteilichen Konflikts in den Vordergrund.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-bsw-delegierte-lehnen-schaerfere-abgrenzung-gegen-afd-ab/100273431.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/deutschland/2026-11/bsw-stimmt-gegen-staerkere-abgrenzung-von-der-afd"
-            }
-          ],
-          "time": "2026-11-28T17:14:59+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/a406d49f-1aca-4f7f-b369-7a8a3a34052b/AAABoiOEeY8/AAABnSSvrFg/16x9-big/sahra-wagenknecht-216.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Wahlen in Taiwan: DPP legt zu, KMT behält Hauptstadt",
-          "summary": "Bei den Kommunalwahlen in Taiwan hat die regierende Demokratische Fortschrittspartei (DPP) deutlich an Einfluss gewonnen. Die pekingfreundliche Oppositionspartei KMT konnte jedoch die Bürgermeisterwahl in der Hauptstadt Taipeh für sich entscheiden. Das Ergebnis stärkt den Präsidenten, schützt aber zugleich die Hochburg der Opposition.",
-          "perspectives": "Guardian spricht von einem Sieg für die Demokratie und dem besten Ergebnis der DPP seit einem Jahrzehnt mit einer Verdopplung ihrer Bezirke. NZZ betont hingegen, dass traditionelle Strukturen stärker waren und Pekings Führung durch den KMT-Erfolg in Taipeh aufatmen könne. Handelsblatt hebt hervor, dass die Wahlen dem Präsidenten den Rücken stärken.",
-          "sources": [
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/suedostasien-kommunalwahlen-in-taiwan-regierungspartei-gewinnt-hinzu/100273454.html"
+              "url": "https://www.zeit.de/politik/ausland/2026-11/internationale-stabilisierungstruppe-gazastreifen-hamas-benjamin-netanjahu"
             },
             {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/international/taiwans-hauptstadt-taipeh-bleibt-in-konservativer-hand-zur-freude-pekings-ld.10077154"
+              "url": "https://www.nzz.ch/international/auf-druck-der-usa-israel-billigt-entsendung-einer-friedenstruppe-nach-gaza-ld.10078244"
             }
           ],
-          "time": "2026-11-28T14:36:45+00:00",
+          "time": "2026-11-30T02:01:46+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
-            "source": "BBC"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Vor Parlamentswahl in Spanien droht Sánchez die Abwahl",
-          "summary": "Vor der anstehenden Parlamentswahl in Spanien deuten Umfragen auf ein Ende der Regierung des sozialdemokratischen Ministerpräsidenten Pedro Sánchez hin. Ein Bündnis aus der konservativen Volkspartei und der rechtsextremen Vox könnte die Mehrheit übernehmen. Sánchez versucht in den letzten Tagen vor der Wahl, mit Warnungen vor einem Rechtsruck Wähler zu mobilisieren.",
-          "perspectives": "New York Times beleuchtet Sánchez' Rolle als starker Kritiker von US-Präsident Trump. Guardian hebt hervor, dass mit Vox erstmals seit der Franco-Diktatur wieder eine rechtsextreme Partei an der Regierung beteiligt sein könnte.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/parlamentswahl-rechtsruck-in-spanien-sanchez-droht-die-abwahl/100273494.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html"
-            }
-          ],
-          "time": "2026-11-28T05:01:10+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/Pun9rDpGCaF4/cover/900/506/0/0/107/106/0.5/0.5/pedro-sanchez.jpg",
+            "url": "https://images.handelsblatt.com/9GwQCQ2je3cI/cover/900/506/0/0/107/106/0.5/0.5/nahostkonflikt-gaza.jpg",
             "source": "Handelsblatt"
           }
         },
         {
-          "id": "p6",
-          "headline": "Baustopp für neues Google-Rechenzentrum in Belgien",
-          "summary": "Belgische Behörden haben dem US-Technologiekonzern Google den Weiterbau eines großen Rechenzentrums im Süden des Landes untersagt. Ursache sind mutmaßliche Verstöße gegen Bauauflagen, während ein Einspruchsverfahren noch anhängig war. Umweltschützer hatten auf die ungenehmigten Arbeiten aufmerksam gemacht.",
-          "perspectives": "Spiegel bezeichnet die Vorwürfe der Regionalbehörden als schwere Straftat, während BBC und Guardian betonen, dass Umweltgruppen wie Greenpeace den Baustopp durch Berichte erzwungen haben. BBC hebt zudem den weltweiten Widerstand gegen Rechenzentren hervor.",
+          "id": "p3",
+          "headline": "FDP erlaubt Abstimmungen mit Stimmen der AfD",
+          "summary": "Der FDP-Vorstand hat seinen Beschluss zur Abgrenzung von der AfD bei Abstimmungen aufgegeben. Ab sofort dürfen Mandatsträger eigene Anträge auch dann durchsetzen, wenn diese mit Stimmen der AfD Mehrheiten finden. Eine direkte Zusammenarbeit schließt die Partei weiterhin aus.",
+          "perspectives": "Tagesschau zitiert FDP-Vorsitzenden Kubicki damit, dass man die Beschlusslage der Wirklichkeit anpasse. Zeit hebt hervor, dass sich die FDP künftig rein an der Sache ausrichten wolle. Das Handelsblatt hinterfragt ergänzend die praktische Reichweite dieses Kurswechsels.",
           "sources": [
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-11/fdp-afd-brandmauer-beschluss-wolfgang-kubicki-martin-hagen"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/greenpeace-siegt-im-eilverfahren-google-stoppt-bau-von-rechenzentrum-in-belgien-a-d374bf81-12ae-4cf6-8d67-157939bbdc66"
+              "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab"
             },
             {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/afd-fdp-kippt-brandmauer-bei-abstimmungen/100273575.html"
             }
           ],
-          "time": "2026-11-28T17:09:41+00:00",
+          "time": "2026-11-29T20:56:58+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-            "source": "BBC"
+            "url": "https://img.zeit.de/politik/2026-11/fdp-thueringen-landesparteitag-in-bleicherode-bild/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Nordkoreas Machthaber Kim reist nach China",
+          "summary": "Nordkoreas Machthaber Kim Jong Un wird in Kürze zu einem Staatsbesuch nach China reisen. Er folgte einer offiziellen Einladung des chinesischen Staatschefs Xi Jinping. Zuvor hatte Kim Angebote für ein Treffen mit US-Präsident Trump abgelehnt.",
+          "perspectives": "New York Times hebt Kims Absage an US-Präsident Trump hervor. BBC ordnet die Reise als zweites Treffen zwischen Kim und Xi im laufenden Jahr ein. Die FAZ stellt vor allem die enge Partnerschaft beider Staaten heraus.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/kim-jong-un-reist-auf-einladung-von-xi-jinping-nach-china-accg-201728999.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+            }
+          ],
+          "time": "2026-11-30T03:37:32+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-mediumSquareAt3X.jpg",
+            "source": "New York Times"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Schweizer stimmen für gelockerte Waffenexporte",
+          "summary": "In einer Volksabstimmung hat sich die Schweizer Bevölkerung für eine Lockerung der Rüstungsexportregeln ausgesprochen. Künftig sind Lieferungen an 36 Partnerländer möglich, Rüstungsgüter für die Ukraine bleiben jedoch verboten. Zudem stimmten die Bürger für ein Böllerverbot.",
+          "perspectives": "Tagesschau berichtet über die Erleichterung der Schweizer Rüstungsindustrie. Spiegel hebt die Lieferungen an 36 Partnerländer sowie das Verbot von privatem Feuerwerk hervor. Financial Times nennt den Ja-Stimmen-Anteil von über 54 Prozent. Handelsblatt unterstreicht, dass die Ukraine trotz der Lockerung weiterhin vom Waffenbezug ausgeschlossen bleibt.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/waffenexporte-schweizer-stimmen-fuer-lockerung-der-regeln-fuer-waffenexporte/100273542.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/schweiz-volksabstimmung-erleichtert-waffenexporte-und-verbietet-privatfeuerwerk-a-c262f408-4b57-4ae7-948b-ee16e8eb8f1b"
+            }
+          ],
+          "time": "2026-11-29T13:07:00+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/94a1fb31-5c0a-4a26-8418-505437cf270b/AAABlZAVztk/AAABnSSvrFg/16x9-big/schweiz-bundeshaus-parlament-100.jpg?width=1024",
+            "source": "Tagesschau"
           }
         }
       ]
@@ -196,86 +178,74 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Niedersachsens Ministerpräsident Lies attackiert VW-Führung",
-          "summary": "Im schwelenden Tarif- und Sparkonflikt bei Volkswagen hat der niedersächsische Ministerpräsident Olaf Lies die Konzernführung scharf kritisiert. Er bezeichnete das Vorgehen des Managements als inakzeptabel im Umgang mit den Beschäftigten. Das Land Niedersachsen hält rund ein Fünftel der Stimmrechte an dem Automobilkonzern.",
-          "perspectives": "Spiegel, FAZ und Handelsblatt berichten übereinstimmend über die Zuspitzung des Konflikts. Handelsblatt stellt dabei die konkreten Sparpläne von VW wie Nullrunden und Arbeitszeitkürzungen in den Vordergrund, während Spiegel auf die politische Bedeutung der Äußerung von Lies verweist.",
+          "headline": "RWE-Chef warnt vor niedrigen Gasspeicher-Füllständen",
+          "summary": "RWE-Chef Markus Krebber schlägt wegen niedriger Füllstände der deutschen Gasspeicher Alarm. Im Falle von Lieferunterbrechungen drohten laut ihm extrem steigende Energiepreise. Er mahnte, das Energiesystem dürfe nicht auf Kante genäht sein.",
+          "perspectives": "Bisher nur von Zeit berichtet.",
           "sources": [
             {
-              "name": "Spiegel",
+              "name": "Zeit",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/autokonzern-in-der-krise-lies-attackiert-vw-im-tarifstreit-keine-art-des-umgangs/100273474.html"
+              "url": "https://www.zeit.de/wirtschaft/2026-11/gasspeicher-markus-krebber-rwe-preise-gaskraftwerke"
             }
           ],
-          "time": "2026-11-29T00:05:05+00:00",
+          "time": "2026-11-30T03:37:25+00:00",
           "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/02bd8d65-9e20-4141-a57f-155bdfb8fcdc_w520_r2.08_fpx66.67_fpy50.jpg",
-            "source": "Spiegel"
+            "url": "https://img.zeit.de/wirtschaft/2026-11/gasspeicher-markus-krebber-rwe-preise-gaskraftwerke-foto-1/wide__820x461",
+            "source": "Zeit"
           }
         },
         {
           "id": "w2",
-          "headline": "Bundesregierung plant Spritpreisdeckel ab Januar",
-          "summary": "Nach dem Auslaufen des Tankrabatts Ende des Jahres plant die Bundesregierung die Einführung eines gesetzlichen Spritpreisdeckels ab dem 4. Januar. Ein entsprechender Gesetzentwurf befindet sich in der Abstimmung und soll in Kürze vom Kabinett beschlossen werden. Bei Nichteinhaltung durch Mineralölkonzerne sind Bußgelder vorgesehen.",
-          "perspectives": "FAZ nennt den 4. Januar als Startdatum, während Tagesschau lediglich vom Januar spricht. FAZ hebt hervor, dass die Mineralölwirtschaft vor Versorgungsengpässen warnt, während Tagesschau Details zu Ausnahmen an Autobahnen und Werktagsberechnungen schildert.",
+          "headline": "Älteste Klaviermanufaktur Sauter meldet Insolvenz an",
+          "summary": "Die 1819 gegründete Pianofortemanufaktur Carl Sauter hat Insolvenz angemeldet. Das deutsche Traditionsunternehmen leidet laut Angaben unter einer stark bröckelnden Nachfrage nach Klavieren. Der Betrieb gilt als älteste Klaviermanufaktur der Welt.",
+          "perspectives": "Bisher nur von Handelsblatt berichtet.",
           "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/nach-tankrabatt-spritpreisdeckel-nimmt-gestalt-an-accg-201726134.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entwurf-kabinett-100.html"
-            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/mobilitaet-nach-dem-tankrabatt-spritpreisdeckel-nimmt-gestalt-an/100273438.html"
+              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/sauter-klaviere-insolvent-die-aelteste-klaviermanufaktur-der-welt-ist-pleite/100273305.html"
             }
           ],
-          "time": "2026-11-28T12:16:02+00:00",
+          "time": "2026-11-29T11:23:51+00:00",
           "image": {
-            "url": "https://media0.faz.net/image/e4e8a5987edd/w6144h3456x0y410/202611/c7155698-b5fd-480d-890d-617266264e39/der-tankrabatt-laeuft-aus.webp",
-            "source": "FAZ"
+            "url": "https://images.handelsblatt.com/FXvifjDdYHAO/cover/900/506/0/0/358/358/0.5/0.5/sauter-fluegel.jpg",
+            "source": "Handelsblatt"
           }
         },
         {
           "id": "w3",
-          "headline": "Seegerichtshof weist Argentiniens Antrag zu Falkland-Öl ab",
-          "summary": "Der Internationale Seegerichtshof in Hamburg hat einen Antrag Argentiniens abgewiesen, mit dem geplante Ölbohrungen vor den Falklandinseln gestoppt werden sollten. Argentinien beansprucht die Inseln seit Jahrzehnten, während Großbritannien die Wirtschaftsprojekte unterstützt. Die Entscheidung ermöglicht den Unternehmen die Fortführung der Explorationsarbeiten.",
-          "perspectives": "Tagesschau, Handelsblatt und Financial Times berichten übereinstimmend über den Entscheid des Seegerichtshofs. Financial Times betont die Niederlage von Präsident Javier Milei im Streben nach den Rohstoffvorkommen, wohingegen Handelsblatt auf die Rolle Großbritanniens eingeht.",
+          "headline": "DAX-Konzerne steuern auf Rekordausschüttung zu",
+          "summary": "Die 40 DAX-Konzerne werden im Jahr 2027 voraussichtlich über fünf Prozent mehr Dividenden ausschütten als im Vorjahr. Laut einer Prognose profitieren aber nicht alle Aktionäre gleichermaßen. In einem Sektor sinken die Ausschüttungen das vierte Jahr in Folge.",
+          "perspectives": "Bisher nur von Handelsblatt berichtet.",
           "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html"
-            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/geopolitik-seegericht-weist-argentiniens-antrag-im-falkland-streit-ab/100273449.html"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1"
+              "url": "https://www.handelsblatt.com/unternehmen/dividenden-dax-konzerne-vor-rekord-aber-nicht-alle-aktionaere-profitieren/100271336.html"
             }
           ],
-          "time": "2026-11-28T14:07:00+00:00",
+          "time": "2026-11-30T02:57:25+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/4b1e54b6-ab97-42c4-a8bb-6a986eb717f9/AAABoiKlC88/AAABnSSvrFg/16x9-big/seegerichtshof-132.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://images.handelsblatt.com/UX02mDNgNFAu/cover/900/506/0/0/0/0/0.5/0.5/dividendenradar-2026.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "Chinas Industrie schwächelt weiterhin",
+          "summary": "Der offizielle Einkaufsmanagerindex für die chinesische Industrie liegt trotz leichten Zugewinnen erneut unter der Wachstumsschwelle. Die aktuellen Konjunkturdaten schüren am Markt erneut Sorgen vor einem wirtschaftlichen Abschwung in China.",
+          "perspectives": "Bisher nur von Handelsblatt berichtet.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-industrie-schwaechelt-erneut/100273601.html"
+            }
+          ],
+          "time": "2026-11-30T03:23:21+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/5n0IPR6tng8h/cover/900/506/0/0/46/45/0.5/0.5/industrie-in-china.jpeg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -284,203 +254,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Versorgungskrise: WHO ruft USA zu Aufhebung der Kuba-Sanktionen auf",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/who-ruft-usa-zu-aufhebung-der-kuba-sanktionen-auf-accg-201726789.html",
-      "time": "2026-11-29T03:46:20+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/f34af3d1da6f/w6144h3456x0y108/202611/a16c0cf7-457c-4d31-828a-257626c79437/ein-tankwagen-in-kuba-wird-mit.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Deutschland investiert eine Milliarde Euro in einen Regenwaldfonds – ohne zu wissen, ob er funktioniert",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/deutschland/politik/deutschland-investiert-eine-milliarde-euro-in-einen-regenwald-fonds-ohne-zu-wissen-ob-er-funktioniert-ld.10063390",
-      "time": "2026-11-29T03:30:00+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/11/03/88e0ca4a-a3f7-4bc2-b188-744217156f1d.jpg?width=900&height=900&fit=bounds"
-    },
-    {
-      "section": "politik",
-      "headline": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/iran-militaer-soll-starlink-fuer-angriffe-auf-us-truppen-genutzt-haben-a-f885d5ea-15cf-43d6-9829-062d94477d19",
-      "time": "2026-11-29T03:02:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/e8546f16-ae15-497c-bbb0-74afa4da2d43_w520_r2.08_fpx38.67_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Erdbeben in Kalifornien verursacht leichte Schäden",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
-      "time": "2026-11-29T01:42:59+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/4f8d1df0-80ac-488a-80ab-58060a0c0d78/AAABoiT4QQ0/AAABnSSvrFg/16x9-big/erdbeben-326.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Mahmud Abbas: Acht Staaten fordern früheren Wahltermin in Palästinensergebieten",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-11/mahmud-abbas-palaestinensische-wahlen-verschiebung-kritik",
-      "time": "2026-11-29T01:33:08+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-11/nahostkonflikt-ramallah-bild/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Lakenheath: US-Armee wehrt Drohnen an britischer Luftwaffenbasis ab",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/lakenheath-us-armee-wehrt-drohnen-an-britischer-luftwaffenbasis-ab-a-79dce480-bc4c-4292-bb7f-7cbc76aa6058",
-      "time": "2026-11-29T01:08:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/5114e4c5-e99a-4229-b27e-6ead61bd6f21_w520_r2.08_fpx65.44_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Albanien: Tausende protestieren erneut gegen Albaniens Regierung",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-regierung-edi-rama-ivanka-trump-luxusresort-jared-kushner",
-      "time": "2026-11-29T00:41:02+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-edi-rama-ivanka-trump-jared-kushner-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Wolodymyr Selenskyj: Ukrainischer Angriff auf russisches Schiff in Libyen war nicht abgesprochen",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-ukrainischer-angriff-auf-russisches-schiff-in-libyen-war-nicht-abgesprochen-a-4aa43e5d-84d5-49a1-90f4-088a91b1d35c",
-      "time": "2026-11-28T22:34:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/bbaec3da-fb1a-4832-a911-da9d9c7d4c2d_w520_r2.08_fpx50_fpy61.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Myanmar: Mindestens 30 Tote bei Luftangriff auf Dorfschule",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/myanmar-mindestens-30-tote-bei-luftangriff-auf-dorfschule-a-f323ef48-0825-4ba2-865a-40d87f5476de",
-      "time": "2026-11-28T20:19:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/8ee91638-60c6-4474-8233-21e8cfa53e58_w520_r2.08_fpx54.67_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Verkehr: EU-Kommission will mehr Zeit für Plug-in-Hybrid-Hersteller",
+      "headline": "Libyen-Affäre: Urteil erwartet: Kommt Sarkozy erneut in Haft?",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/verkehr-eu-kommission-will-mehr-zeit-fuer-plug-in-hybrid-hersteller/100273452.html",
-      "time": "2026-11-28T16:18:09+00:00",
+      "url": "https://www.handelsblatt.com/politik/international/libyen-affaere-urteil-erwartet-kommt-sarkozy-erneut-in-haft/100273609.html",
+      "time": "2026-11-30T03:47:05+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/jdGZhgmyK-QS/cover/900/506/0/0/107/106/0.5/0.5/elektrofahrzeuge-von-byd.jpg"
+      "image": "https://images.handelsblatt.com/skNH0VDctKDr/cover/900/506/0/0/107/107/0.5/0.5/berufungsverfahren-sarkozy.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Justiz: Internationaler Prozess gegen Ex-Präsident Duterte beginnt",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/justiz-internationaler-prozess-gegen-ex-praesident-duterte-beginnt/100273604.html",
+      "time": "2026-11-30T03:30:06+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/tg9SPlAKV9oM/cover/900/506/0/0/93/93/0.5/0.5/weltstrafgericht-ex-praesident-der-philippinen-duterte.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Kanzler in Rom: Katholik Merz zur Audienz beim Papst - und dann bei Meloni",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/kanzler-in-rom-katholik-merz-zur-audienz-beim-papst-und-dann-bei-meloni/100273603.html",
+      "time": "2026-11-30T03:30:05+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/vRtQkrn8S5Rk/cover/900/506/0/0/107/106/0.5/0.5/friedrich-merz-und-papst-leo-xiv.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Robotaxis: Tesla hofft auf EU-weite Freigabe für Fahrassistenz",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/robotaxis-tesla-hofft-auf-eu-weite-freigabe-fuer-fahrassistenz/100273450.html",
-      "time": "2026-11-28T14:53:23+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/AcnIxf6kNMgV/cover/900/506/0/0/360/369/0.5/0.5/archiv-23.04.2026-brandenburg-gruenheide-in-der-gigafactory-berlin-brandenburg-werden-fahrzeuge.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Mehrere Opfer bei Explosion nahe einer Schule in Afghanistan",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/asien/explosion-an-schule-in-afghanistan-100.html",
-      "time": "2026-11-28T14:38:41+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/fc8b5228-5b83-40c7-94d9-8e38b6f11426/AAABoiHHlf0/AAABnSSvrFg/16x9-big/schule-explosion-102.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Israel: Zwei Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/israel-zwei-mitarbeiter-von-aerzte-ohne-grenzen-im-gazastreifen-getoetet-a-b7f92961-db16-4829-947d-77893f9d6ca5",
-      "time": "2026-11-28T13:39:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/7cb16c09-8448-4434-91ee-c68a698ac801_w520_r2.08_fpx29.99_fpy44.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Schweiz: Volksabstimmung könnte Rüstungsexporte erleichtern",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/schweiz-volksabstimmung-koennte-ruestungsexporte-erleichtern/100272916.html",
-      "time": "2026-11-28T12:55:44+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/uuEHHmdW8kly/cover/900/506/0/0/28/934/0.5/0.5/november-18-2026-bern-canton-of-bern-switzerland-bern-switzerland-11-18-2026-official-state-v.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-      "time": "2026-11-28T12:16:17+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/c2a11229-2b74-4907-8d15-0b22a62e7787/AAABnIpmmuk/AAABnSSvrFg/16x9-big/graeber-russland-100.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "El Niño: Dutzende Tote bei Überschwemmungen in Peru und Ecuador",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/el-nino-dutzende-tote-bei-ueberschwemmungen-in-peru-und-ecuador-a-45c00905-e7c7-4e59-b5de-a9403f5ba93d",
-      "time": "2026-11-28T10:10:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/000f2c1f-96b1-4d53-9a99-315299b55378_w520_r2.08_fpx55_fpy32.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Nach niedrigen Pegelständen im Sommer: Umweltminister will Rhein umbauen",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/umweltminister-schneider-rhein-umbau-100.html",
-      "time": "2026-11-28T07:16:29+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/dad3bc90-2dac-4c5b-9c6c-fa2734508eee/AAABoAA9jfU/AAABnSSvrFg/16x9-big/niedrigwasser-rhein-110.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
-      "time": "2026-11-29T04:01:11+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/d48320e9d03107bcc313ff1d9b68306c1669dc14/573_0_6586_5271/master/6586.jpg?width=700&quality=85&auto=format&fit=max&s=a8aa97abd1476480beafb6f05e4870a4"
-    },
-    {
-      "section": "politik",
-      "headline": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
-      "source": "Politico Europe",
-      "country": "EU",
-      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-europas-milliardenproblem-bei-der-verteidigung-mit-moritz-schularick/",
-      "time": "2026-11-29T04:01:00+00:00",
+      "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "source": "CNBC",
+      "country": "US",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "time": "2026-11-30T03:26:34+00:00",
       "opinion": false,
       "image": null
     },
     {
-      "section": "wirtschaft",
-      "headline": "Welt-Aids-Tag: HIV-Diagnose mit 26 – „Im Alltag gar nicht so wichtig“",
+      "section": "politik",
+      "headline": "Fraunhofer-Institut: Was die Vorschläge zum Verbrenner-Aus für E-Autos bedeutet",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/forschung-innovation/welt-aids-tag-hiv-diagnose-mit-26-im-alltag-gar-nicht-so-wichtig/100273495.html",
-      "time": "2026-11-29T04:00:07+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/fraunhofer-institut-was-die-vorschlaege-zum-verbrenner-aus-fuer-e-autos-bedeutet/100273598.html",
+      "time": "2026-11-30T03:10:04+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/d14NqjjQvgWJ/cover/900/506/0/0/107/106/0.5/0.5/fabian-kroese.jpg"
+      "image": "https://images.handelsblatt.com/LIEejN4YdV9n/cover/900/506/0/0/107/106/0.5/0.5/parkplatz-fuer-elektroauto.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Italien: Rom wirbt intensiv um deutsche Beteiligung an Kampfjet-Projekt",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/italien-rom-wirbt-intensiv-um-deutsche-beteiligung-an-kampfjet-projekt/100272781.html",
+      "time": "2026-11-30T03:03:27+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/wTUOzEEXZBGd/cover/900/506/0/0/124/123/0.5/0.5/r-l-friedrich-merz-cdu-bundeskanzler-und-giorgia-meloni-ministerpraesidentin-von-italien-aufgeno.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Sachsen-Anhalt: Auch Grüne wollen in Magdeburg gegen AfD protestieren",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/deutschland/2026-11/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-proteste",
+      "time": "2026-11-30T02:03:09+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/2026-11/landesparteitag-der-gruenen-sachsen-anhalt-bild/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Proteste in Albanien: Erneute Zusammenstöße bei Protesten von Regierungsgegnern in Albanien",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-edi-rama-hotelprojekt-ivanka-trump-jared-kushner",
+      "time": "2026-11-29T23:37:48+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-edi-rama-hotelprojekt-ivanka-trump-jared-kushner-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Satelliten-Dienst: Bericht: Teheran nutzte Musks Starlink im Krieg gegen USA",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/satelliten-dienst-bericht-teheran-nutzte-musks-starlink-im-krieg-gegen-usa/100273534.html",
+      "time": "2026-11-29T22:40:20+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/OoOORpZkNHCC/cover/900/506/0/0/104/104/0.5/0.5/mobile-world-congress-in-barcelona-starlink.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+      "time": "2026-11-29T21:25:49+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Alterssicherung: Union will Gesetzesentwurf zur Rente „grundlegend“ überarbeiten",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html",
+      "time": "2026-11-29T21:16:17+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/eIMxRJrypMeo/cover/900/506/0/0/211/319/0.5/0.5/alexander-schweitzer-und-friedrich-merz-im-bundestag.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+      "time": "2026-11-29T20:53:16+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/044ac3b9da8e75923b106d83554d7b303ae462eb/375_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=5f6556e6d287b53730b6187003158efc"
+    },
+    {
+      "section": "politik",
+      "headline": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+      "source": "Deutsche Welle",
+      "country": "DE",
+      "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650",
+      "time": "2026-11-29T19:14:00+00:00",
+      "opinion": false,
+      "image": null
+    },
+    {
+      "section": "politik",
+      "headline": "Todesstrafe: Israel will erstmals Palästinenser zum Tode verurteilen lassen",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-11/todesstrafe-israel-palaestinenser-westjordanland-gesetz-gxe",
+      "time": "2026-11-29T18:27:33+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/ausland/2026-11/todesstrafe-israel-palaestinenser-westjordanland-gesetz-gxe-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Myanmar: Mindestens 65 Menschen bei Luftangriffen in Myanmar getötet",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-11/myanmar-luftangriff-bombardierung-zivilisten",
+      "time": "2026-11-29T18:13:07+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-11/60-tote-bei-luftangriffen-in-myanmar-bild/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Zentralrat der Juden: Schuster bleibt Präsident",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-schuster-bleibt-praesident-a-c4c8154c-2043-4d95-9f1f-78c1dc37f41e",
+      "time": "2026-11-29T17:23:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/a194af6f-25d2-4f91-a83d-b502f6eee083_w520_r2.08_fpx60.6_fpy45.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "SS-Massaker in Italien: Gericht verurteilt Deutschland zu Millionen-Entschädigung",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/ss-massaker-in-italien-gericht-verurteilt-deutschland-zu-millionen-entschaedigung/100273556.html",
+      "time": "2026-11-29T15:48:28+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/DpXiLN0CNYOV/cover/900/506/0/0/110/110/0.5/0.5/santanna-di-stazzema.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+      "time": "2026-11-29T09:14:56+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/becf3c93-1cb6-487e-b6e9-2be4c7c6e141/AAABoiZe0Uc/AAABnSSvrFg/16x9-big/georgien-protest-134.jpg?width=1024"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+      "time": "2026-11-30T04:09:56+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Why investing in rare diseases makes a difference",
+      "source": "Politico Europe",
+      "country": "EU",
+      "url": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/",
+      "time": "2026-11-30T04:00:00+00:00",
+      "opinion": false,
+      "image": null
     }
   ]
 }
