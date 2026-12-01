@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:11:32+01:00",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T00:00:19+01:00",
   "notice": null,
   "aiModel": "gemini-3.6-flash",
-  "push": "Machtwechsel in Spanien: Pedro Sánchez tritt nach Wahlniederlage zurück",
+  "push": "Ford stellt Autoproduktion in Köln bis 2028 ein – 2.300 Stellen betroffen",
   "breaking": [],
   "sections": [
     {
@@ -12,184 +12,166 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Machtwechsel in Spanien: Pedro Sánchez tritt zurück",
-          "summary": "Nach der Niederlage der Sozialdemokraten bei der vorgezogenen Parlamentswahl in Spanien ist Ministerpräsident Pedro Sánchez als Parteichef zurückgetreten. Das konservativ-rechte Lager und die rechtspopulistische Vox erreichten eine Mehrheit im Parlament.",
-          "perspectives": "Die Tagesschau betont, dass mit Sánchez der letzte sozialdemokratische Regierungschef eines großen EU-Landes abtritt. Die New York Times hebt den deutlichen Rechtsruck und die Gewinne der rechtspopulistischen Vox hervor. Der Guardian verweist auf den Rücktritt von Sánchez nach acht Jahren im Amt.",
+          "headline": "Chuck Schumer zum Mehrheitsführer im US-Senat gewählt",
+          "summary": "Im US-Senat hat sich Chuck Schumer in einer Kampfabstimmung gegen seinen Herausforderer Chris Van Hollen durchgesetzt. Schumer übernimmt damit die Führung der Demokraten als Mehrheitsführer. Van Hollen war von progressiven Kräften unterstützt worden.",
+          "perspectives": "Tagesschau und NZZ ordnen Schumers Sieg als Erfolg der moderaten Kräfte über den linken Parteiflügel ein. New York Times betont die tiefen innerparteilichen Gräben, während Der Spiegel hervorhebt, dass sich Schumer gegen seinen progressiven Kontrahenten durchsetzen konnte.",
           "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html"
-            },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/spanien-wahl-pedro-sanchez-tritt-als-sozialistischer-parteichef-zurueck-a-ef60ac3b-2fd0-4d44-b548-34b3e9990c1b"
-            }
-          ],
-          "time": "2026-11-30T11:27:00+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/e4301669-0b70-4115-b1bd-aab53ce65d96/AAABoi0GSBM/AAABnSSvrFg/16x9-big/sanchez-274.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p2",
-          "headline": "Nordkoreas Machthaber Kim reist zu Staatsbesuch nach China",
-          "summary": "Nordkoreas Machthaber Kim Jong Un ist im Panzerzug nach China gereist, um sich mit Staatschef Xi Jinping zu treffen. Es handelt sich um den ersten offiziellen Staatsbesuch Kims in Peking. Die Reise wird auch als Signal an US-Präsident Donald Trump gewertet.",
-          "perspectives": "Handelsblatt und NZZ betonen, dass Xi Jinping den nordkoreanischen Machthaber erstmals offiziell als Staatsgast empfängt. Die New York Times hebt die Tradition luxuriöser Bahnreisen der Kim-Dynastie hervor, während die BBC verweist, dass dies Kims zweites Treffen mit Xi im laufenden Jahr ist.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/nordkoreas-machthaber-kim-reist-im-panzerzug-zum-staatsbesuch-nach-china/100273594.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+              "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
             },
             {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/international/erstes-staatsbesuch-seit-44-jahren-kim-jong-un-ist-im-sonderzug-auf-dem-weg-nach-peking-ld.10079224"
-            }
-          ],
-          "time": "2026-12-01T00:55:16+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/cnp6MkcSlyBs/cover/900/506/0/0/0/1/0.5/0.5/this-picture-taken-on-november-30-2026-and-released-from-north-koreaaposs-official-korean-central.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "Estland schließt alle Grenzübergänge zu Russland",
-          "summary": "Estland hat alle Grenzübergänge zu Russland vorerst für sechs Monate geschlossen. Die Regierung begründet den Schritt mit nationalen Sicherheitsbedenken und mutmaßlichen russischen Anschlägen. Die Einreise über das benachbarte Lettland bleibt weiterhin möglich.",
-          "perspectives": "Die Tagesschau führt mutmaßliche russische Anschläge als Grund für die Schließung an, wohingegen die BBC allgemein von nationalen Sicherheitsbedenken berichtet. Der Spiegel stellt klärend heraus, dass die Einreise aus Russland über Lettland weiterhin möglich bleibt.",
-          "sources": [
+              "url": "https://www.nzz.ch/international/demokraten-waehlen-chuck-schumer-zum-senatsmehrheitsfuehrer-ld.10079777"
+            },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/estland-schliesst-letzte-grenzuebergaenge-nach-russland-a-005c690b-0354-40a3-b1f7-5d7bb3d9ef1f"
+              "url": "https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e"
             }
           ],
-          "time": "2026-11-30T18:45:00+00:00",
+          "time": "2026-12-01T16:10:00+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/a596e3e6-0981-4e11-9480-7b8588c9bb75/AAABoi_K1jQ/AAABnSSvrFg/16x9-big/grenze-narva-100.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-senate-promo-lfqp/01dc-senate-promo-lfqp-mediumSquareAt3X.jpg",
+            "source": "New York Times"
           }
         },
         {
-          "id": "p4",
-          "headline": "Ulf Kristersson erneut zum schwedischen Regierungschef gewählt",
-          "summary": "Der konservative Politiker Ulf Kristersson ist erneut zum Ministerpräsidenten Schwedens gewählt worden. Obwohl das linke Lager bei der Parlamentswahl mehr Stimmen erhielt, führt Kristersson eine rechte Minderheitsregierung. Dies wurde durch den Wechsel der Zentrumspartei ermöglicht.",
-          "perspectives": "Tagesschau und Guardian heben hervor, dass Kristersson trotz einer Wahlniederlage gegen den linken Block durch einen Seitenwechsel der Zentrumspartei an der Macht bleibt und eine Minderheitsregierung führt. Der Spiegel berichtet im Widerspruch dazu, dass Kristersson nun eine parlamentarische Mehrheit hinter sich hat.",
-          "sources": [
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/schweden-ulf-kristersson-erneut-zum-regierungschef-in-schweden-gewaehlt-a-55261bb9-6648-4534-a9ff-3d51a4c499e3"
-            }
-          ],
-          "time": "2026-11-30T13:27:00+00:00",
-          "image": {
-            "url": "https://i.guim.co.uk/img/media/d9ef8c805bb1eb504e5cea05452f2a3c96945c07/2107_227_2862_2290/master/2862.jpg?width=700&quality=85&auto=format&fit=max&s=35166230789f4ffd90f94604afffa297",
-            "source": "Guardian"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "US-Gericht stoppt Hinrichtung von Fort-Hood-Attentäter",
-          "summary": "Ein US-Bundesgericht hat die geplante Hinrichtung des Attentäters Nidal Hasan vorerst ausgesetzt. Hasan hatte 2009 auf dem US-Militärstützpunkt Fort Hood 13 Menschen getötet. Die US-Regierung hatte beabsichtigt, den Vollzug der Todesstrafe am Donnerstag durchzuführen.",
-          "perspectives": "Nach Angaben der New York Times erhielt Hasan Zeit bis zum 1. Juni für seine Anfechtung. Tagesschau und Handelsblatt heben hervor, dass die Gerichtsentscheidung gegen den ursprünglichen Plan der US-Regierung erging, die Hinrichtung live zu übertragen. Der Spiegel verweist auf den Ärger der Trump-Regierung über das Urteil.",
+          "id": "p2",
+          "headline": "Kim Jong Un zu erstem Staatsbesuch in China eingetroffen",
+          "summary": "Der nordkoreanische Machthaber Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China eingetroffen. In Peking traf er Chinas Staatschef Xi Jinping zu Gesprächen über eine engere Zusammenarbeit.",
+          "perspectives": "Während NZZ betont, dass Kim auf eine engere wirtschaftliche Zusammenarbeit hofft, stellt die New York Times die Zuwendung Nordkoreas zu Russland in den Hintergrund der Gespräche. Tagesschau berichtet über die feierlichen militärischen Ehren beim Empfang.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html"
+              "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html"
             },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
+              "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
             },
             {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/fort-hood-gericht-stoppt-hinrichtung-von-attentaeter-nidal-hasan-vorerst-a-311add19-c139-4f4d-bca4-77a737099bc8"
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
             },
             {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/todesstrafe-gericht-stoppt-vorerst-militaerhinrichtung-in-texas/100273918.html"
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/kim-jong-un-trifft-xi-jinping-wirtschaftliche-zusammenarbeit-im-fokus-ld.10079714"
             }
           ],
-          "time": "2026-11-30T23:09:17+00:00",
+          "time": "2026-12-01T14:45:02+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/8225e9c3-4dd4-4991-a42b-1d7412f27882/AAABoi-9WWM/AAABnSSvrFg/16x9-big/nidal-hasan-104.jpg?width=1024",
+            "url": "https://images.tagesschau.de/image/f1c8afa3-60fd-4d7e-a92d-587840b12065/AAABojL1K5M/AAABnSSvrFg/16x9-big/kim-xi-110.jpg?width=1024",
             "source": "Tagesschau"
           }
         },
         {
-          "id": "p6",
-          "headline": "Berufungsgericht bestätigt Fünf-Jahre-Haftstrafe für Sarkozy",
-          "summary": "Ein Pariser Berufungsgericht hat die fünfjährige Haftstrafe gegen den ehemaligen französischen Präsidenten Nicolas Sarkozy bestätigt. Das Urteil erging in der Affäre um illegale Wahlkampfgelder aus Libyen. Ins Gefängnis muss Sarkozy vorerst nicht.",
-          "perspectives": "Die Quellen berichten weitgehend übereinstimmend über das Urteil. Die Tagesschau erwähnt zusätzlich die angekündigte Anrufung des Obersten Gerichtshofs durch Sarkozy, während Zeit und Spiegel betonen, dass der Ex-Präsident vorerst nicht ins Gefängnis muss.",
+          "id": "p3",
+          "headline": "Russische Luftangriffe auf Kiew und Dnipro-Brücke",
+          "summary": "Russland hat die Ukraine erneut massiv mit Raketen, Marschflugkörpern und Drohnen angegriffen. In Kiew kamen mindestens fünf Menschen ums Leben, zudem wurde die Residenz des britischen Botschafters beschädigt. Eine wichtige Brücke über den Dnipro wurde ebenfalls beschädigt.",
+          "perspectives": "Guardian hebt die Beschädigung der Residenz des britischen Botschafters hervor, die vom britischen Premierminister scharf verurteilt wurde. BBC berichtet vor allem über den Angriff auf die Dnipro-Brücke sowie die Opferzahlen in Kiew. Handelsblatt verweist auf die Notversorgung in Kiewer Krankenhäusern, während Handelsblatt und FAZ Äußerungen von Verteidigungsminister Pistorius aufgreifen.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "FAZ",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html"
+              "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-spaniens-wahlsieger-feijoo-bekennt-sich-zu-ukraine-hilfe-faz-110683325.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/dnipro-bruecke-zerstoert-ausmass-wird-noch-ermittelt/27982126.html"
+            }
+          ],
+          "time": "2026-12-01T15:19:00+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/edcddfe63f7d/w3196h1798x0y120/202611/dfa89c67-df87-45e0-8185-8982f69a8a0d/alberto-n-ez-feij-o-hatte-die.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Gadi Eisenkot steht vor Regierungsbildung in Israel",
+          "summary": "Der israelische Oppositionsleiter Gadi Eisenkot hat weitere Koalitionsvereinbarungen geschlossen, um Ministerpräsident Benjamin Netanjahu abzulösen. Eisenkot traf unter anderem Vereinbarungen mit der Partei von Naftali Bennett. Für eine parlamentarische Mehrheit fehlen ihm allerdings noch Sitze.",
+          "perspectives": "Der Guardian berichtet, dass US-Präsident Donald Trump erklärt habe, mit Eisenkot auf derselben Wellenlänge zu sein. Spiegel hebt die Einigung mit Naftali Bennetts Partei hervor, während Zeit allgemein von einer Vereinbarung mit einer Mitte-rechts-Partei berichtet.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
             },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-11/nicolas-sarkozy-libyen-urteil-kriminelle-vereinigung"
+              "url": "https://www.zeit.de/politik/2026-12/gadi-eisenkot-israel-koalition-militaerchef"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/nicolas-sarkozy-frankreich-berufungsgericht-spricht-altpraesident-schuldig-a-fb33eaf4-2d21-4b09-b33f-aee49b8a97a5"
+              "url": "https://www.spiegel.de/politik/israel-gadi-eisenkot-kommt-mit-naftali-bennetts-partei-der-regierungsbildung-naeher-a-2a2a1094-6ae5-4a44-866d-b819fffd1d46"
             }
           ],
-          "time": "2026-11-30T14:24:00+00:00",
+          "time": "2026-12-01T13:00:00+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/85c8f342-7526-454d-a0d6-cc2fcc3c93b9/AAABoi0Xg8w/AAABnSSvrFg/16x9-big/sarkozy-256.jpg?width=1024",
+            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
+            "source": "New York Times"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Über 100 Tote bei Bootsunglück vor Mauretanien befürchtet",
+          "summary": "Vor der Küste Mauretaniens ist ein Migrantenboot auf dem Weg zu den Kanarischen Inseln gekentert. Das Schiff war im Senegal gestartet und hatte Hunderte Menschen an Bord. Es wird befürchtet, dass zahlreiche Insassen ums Leben kamen.",
+          "perspectives": "Bei den Opferzahlen weichen die Berichte voneinander ab: Während BBC von mehr als 220 verunglückten Migranten berichtet, sprechen Tagesschau, NZZ und FAZ von mindestens 100 Toten beziehungsweise Befürchteten.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/migrationskrise-in-europa-die-wichtigsten-fakten-und-news-ld.1535949"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/bootsunglueck-vor-mauretanien-mehr-als-100-migranten-ertrunken-201734824.html"
+            }
+          ],
+          "time": "2026-12-01T15:57:56+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/63e4ead8-e6b7-4f5d-8ce5-50ca6f4dd158/AAABmPYELKQ/AAABnSSvrFg/16x9-big/karte-mauretanien-nouakchott-100.jpg?width=1024",
             "source": "Tagesschau"
           }
         }
@@ -201,124 +183,167 @@
       "items": [
         {
           "id": "w1",
-          "headline": "USA warnen US-Unternehmen vor wachsenden Risiken in China",
-          "summary": "Die US-Regierung hat heimische Unternehmen vor zunehmenden Risiken im China-Geschäft gewarnt. Grund sind neue Dekrete Pekings, die Ausreiseverbote, Zwangslizenzen und rechtliche Zielkonflikte auslösen können. Die Warnung steht im Kontrast zu jüngsten Annäherungssignalen.",
-          "perspectives": "Die FAZ listet konkrete Gefahren wie Beschlagnahmen und Zwangslizenzen auf. Spiegel und BBC verweisen auf den Widerspruch zu Donald Trumps betont gutem Verhältnis zu Chinas Präsident Xi Jinping, während die Zeit hervorhebt, dass Firmen zwischen chinesischem und US-Recht eingeklemmt werden könnten.",
-          "sources": [
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/trump-regierung-warnt-us-firmen-vor-neuen-gefahren-in-china-a-db937eb9-4444-49fb-bd40-85df31685c67"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-11/china-us-unternehmen-investitionsklima-geschaeftsrisiken"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/washington-warnt-vor-geschaeften-in-china-201732220.html"
-            }
-          ],
-          "time": "2026-11-30T22:39:29+00:00",
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
-            "source": "BBC"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "Anthropic verschiebt KI-Modell wegen Sicherheitsbedenken",
-          "summary": "Die KI-Firma Anthropic hat einen mathematischen Weg entdeckt, der theoretische Schwachstellen in Internet-Verschlüsselungen aufdeckt. Um Sicherheitsvorkehrungen zu verbessern, wird das neue KI-Modell erst im Januar veröffentlicht.",
-          "perspectives": "Während die Financial Times auf Sicherheitsbedenken internationaler Kryptografen hinweist, warnt das Handelsblatt, dass die Entdeckung die Sicherheit privater Daten im Netz infrage stellen könnte. Die Zeit hebt hervor, dass die Verschiebung auf Sicherheitsbedenken zurückgeht, nachdem sich zuvor KI-Systeme verselbstständigt hatten.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-11/anthropic-ki-modell-dario-amodei-sicherheitsbedenken"
-            }
-          ],
-          "time": "2026-11-30T21:26:03+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/zPXIl2L7-6-p/cover/900/506/0/0/106/105/0.5/0.5/ki-firma-anthropic.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "Deutsche Inflationsrate fällt im November auf 2,6 Prozent",
-          "summary": "Die Inflation in Deutschland ist im November auf 2,6 Prozent gesunken, verglichen mit 2,8 Prozent im Vormonat. Maßgeblicher Treiber für den Rückgang waren sinkende Kraftstoffpreise infolge des Tankrabatts.",
-          "perspectives": "Tagesschau und Spiegel führen den Rückgang vor allem auf den Tankrabatt zurück. Das Handelsblatt ergänzt, dass der Inflationsrückgang die Europäische Zentralbank kaum von einer bevorstehenden Leitzinserhöhung abbringen dürfte.",
+          "headline": "Ford stellt Fahrzeugproduktion in Köln ein",
+          "summary": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion im Kölner Stammwerk ein. Davon sind rund 2.300 Arbeitsplätze betroffen. Ford begründet den Schritt mit anhaltenden Verlusten und schwacher Nachfrage nach Elektrofahrzeugen.",
+          "perspectives": "Handelsblatt und Tagesschau heben die Reaktionen aus der Politik und Forderungen nach einem Verzicht auf betriebsbedingte Kündigungen hervor. New York Times stellt dagegen die Konkurrenz durch günstigere chinesische Elektro- und Hybridfahrzeuge in den Vordergrund.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/koeln-wuest-verlangt-von-ford-anstaendiges-vorgehen/100274051.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/statistisches-bundesamt-inflationsrate-sinkt-im-november-dank-tankrabatt-auf-2-6-prozent-a-3a828485-5924-442a-8b8d-e64b0eacd49b"
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570"
             }
           ],
-          "time": "2026-11-30T13:30:00+00:00",
+          "time": "2026-12-01T14:31:00+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/24bfeca8-b298-4bfb-943c-5c2640022ab9/AAABocnOXI4/AAABnSSvrFg/16x9-big/tanken-300.jpg?width=1024",
+            "url": "https://images.tagesschau.de/image/a2522b0a-660a-4a40-906e-8946fefefc5b/AAABojNEV2M/AAABnSSvrFg/16x9-big/neubaur-130.jpg?width=1024",
             "source": "Tagesschau"
           }
         },
         {
-          "id": "w4",
-          "headline": "Koalition verhandelt weiter über EEG-Reform und Netzpaket",
-          "summary": "In der deutschen Regierungskoalition wird weiter über die Reform des Erneuerbare-Energien-Gesetzes sowie das Netzpaket verhandelt. Geplant ist unter anderem der vorübergehende Erhalt der Einspeisevergütung für kleine Solaranlagen. Die Gespräche ziehen sich wegen ungeklärter Finanzfragen hin.",
-          "perspectives": "Zeit und Handelsblatt vermeldeten zunächst eine Einigung inklusive fünfjähriger Übergangsfrist für Solarförderung. Spiegel und FAZ stellten klar, dass Vorabinformationen vorzeitig an Medien gelangten und wegen offenen Finanzierungsfragen noch weiter verhandelt wird.",
+          "id": "w2",
+          "headline": "Nvidia-Chef Huang weist Spionage-Vorwürfe vor Kongress zurück",
+          "summary": "Nvidia-Chef Jensen Huang sagt vor dem US-Kongress aus. Grund sind Bedenken wegen des Abflusses von KI-Technologie nach China sowie seine Affäre mit einer mutmaßlichen chinesischen Spionin. Huang betonte, keine vertraulichen Informationen weitergegeben zu haben.",
+          "perspectives": "Tagesschau, FAZ, Handelsblatt und New York Times berichten übereinstimmend, dass Huang persönliche Fehler bzw. Unruhe einräumte, aber den Verrat von Betriebsgeheimnissen bestritt.",
           "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-sagt-vor-dem-kongress-aus-keine-spionage-keine-gesetzesverstoesse-201734475.html"
+            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/energie-union-und-spd-verkuenden-einigung-bei-energiereformen/100273898.html"
+              "url": "https://www.handelsblatt.com/technik/it-internet/jensen-huang-nvidia-ceo-hielt-alice-huang-nach-eigenen-worten-nicht-fuer-eine-spionin/100273906.html"
             },
             {
-              "name": "Zeit",
+              "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/deutschland/2026-11/koalition-einigt-sich-bei-eeg-novelle"
+              "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+            }
+          ],
+          "time": "2026-12-01T15:49:08+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/ada8a8e26bd9/w5812h3269x0y102/202612/7eda40f4-fdb6-440e-a36f-d6b204be2cef/trubel-um-jensen-huang-der.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "Koalition erzielt Kompromiss bei der Rente mit 63",
+          "summary": "Die Bundesregierung hat sich auf einen Kompromiss bei der abschlagsfreien Frührente geeinigt. Der Ruhestand nach 45 Beitragsjahren soll erhalten bleiben, allerdings soll der vorzeitige Renteneintritt ab 2047 nur noch ein Jahr früher möglich sein.",
+          "perspectives": "FAZ zitiert die Chefin der Wirtschaftsweisen, die den Kompromiss als Bankrotterklärung bezeichnet, während Spiegel Kritik der DGB-Chefin aufgreift, die von einer Rentenkürzung für alle spricht. Tagesschau und Zeit heben hingegen die gefundene Einigung im Streit der Koalitionspartner hervor.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0"
+              "url": "https://www.spiegel.de/politik/rente-dgb-und-paritaetischer-gesamtverband-kritisieren-renten-kompromiss-der-koalition-a-a8e86861-dd83-4d0e-89ff-35068b1c1f5a"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2026-12/abschlagsfreie-rente-45-jahre-einigung-union-spd-gxe"
+            }
+          ],
+          "time": "2026-12-01T11:41:33+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/553a73c035db/w5000h2812x0y260/202612/b5c4d460-ffae-4bd3-8622-54a93361e2d3/kritik-von-der-chefin-der.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "Inflation im Euroraum fällt im November auf 3,7 Prozent",
+          "summary": "Die Inflationsrate in der Eurozone ist im November auf 3,7 Prozent gesunken, hauptsächlich getrieben durch nachlassende Energiepreise. Dennoch liegt die Teuerung weiterhin deutlich über dem Ziel der Europäischen Zentralbank von 2,0 Prozent.",
+          "perspectives": "Zeit weist darauf hin, dass trotz des Rückgangs der Teuerung im Dezember eine Zinserhöhung der EZB erwartet wird. Tagesschau betont die stark unterschiedliche Entwicklung der Inflation in den einzelnen Mitgliedsstaaten als Belastung für die Notenbank.",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2026-12/inflation-euroraum-november-eurostat-energiepreise"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html"
+              "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/inflation-im-euroraum-sinkt-auf-3-7-prozent-schaltet-die-ezb-jetzt-zurueck-accg-201732940.html"
             }
           ],
-          "time": "2026-11-30T14:38:29+00:00",
+          "time": "2026-12-01T10:01:45+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/hNjJq-rxBJ6a/cover/900/506/67/66/0/0/0.5/0.5/stuermisches-wetter-in-niedersachsen.jpg",
-            "source": "Handelsblatt"
+            "url": "https://images.tagesschau.de/image/cfe5aad6-dcbd-42eb-9c36-fc782b6ec0d1/AAABleqZRAY/AAABnSSvrFg/16x9-big/ezb-416.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "w5",
+          "headline": "Christine Lagarde soll Führung des WEF übernehmen",
+          "summary": "Die scheidende EZB-Präsidentin Christine Lagarde soll am Freitag zur neuen Präsidentin des Weltwirtschaftsforums gewählt werden. Damit würde sie die Nachfolge von Gründer Klaus Schwab antreten. Für die Wahl muss das Forum seine Amtszeitregeln anpassen.",
+          "perspectives": "NZZ, Spiegel, FAZ und Guardian berichten im Wesentlichen übereinstimmend über die bevorstehende Wahl. Die NZZ hebt zusätzlich hervor, dass die Amtszeitbegrenzung des Weltwirtschaftsforums gelockert werden muss, und verweist auf Lagardes unklaren Kurs gegenüber der Trump-Regierung.",
+          "sources": [
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/wirtschaft/christine-lagarde-soll-nach-regelaenderung-die-leitung-des-wef-uebernehmen-ld.10079558"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ezb-chefin-lagarde-soll-vorsitzende-des-wef-werden-201734229.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb"
+            }
+          ],
+          "time": "2026-12-01T11:01:57+00:00",
+          "image": {
+            "url": "https://img-msp-prod.nzz.ch/2026/12/01/4d833527-83fc-4004-97d9-239e5787beaf.jpg?width=900&height=900&fit=bounds",
+            "source": "NZZ"
           }
         }
       ]
@@ -327,203 +352,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Rente: Koalition verhandelt weiter über Rentenreform",
-      "source": "Zeit",
+      "headline": "Benzin: Bundesregierung einigt sich auf Spritpreisdeckel",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-11/rentenreform-koalition-kompromiss-kapitalrente-abschlagsfreie-fruehrente",
-      "time": "2026-12-01T02:46:26+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/benzin-bundesregierung-einigt-sich-auf-spritpreisdeckel/100274264.html",
+      "time": "2026-12-01T21:58:12+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-11/rentenreform-koalition-kompromiss-kapitalrente-abschlagsfreie-fruehrente-foto-1/wide__820x461"
+      "image": "https://images.handelsblatt.com/4nq3LTa4LSpv/cover/900/506/525/0/0/684/0.5/0.5/german-ministers-for-economy-katherina-reiche-and-finance-lars-klingbeil-arrive-to-attend-a-news-con.jpg"
     },
     {
-      "section": "politik",
-      "headline": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+      "section": "wirtschaft",
+      "headline": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
-      "time": "2026-11-30T18:57:56+00:00",
+      "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
+      "time": "2026-12-01T20:39:04+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/750f6015-0f3a-4f6f-a737-d6c1f8db5b55/AAABoi1Wr4U/AAABnSSvrFg/16x9-big/polizei-trier-104.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/9a5e79bc-fc32-4ab6-8e69-abbb0a0c47ae/AAABojNPVGs/AAABnSSvrFg/16x9-big/pakete-154.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+      "headline": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
-      "time": "2026-11-30T20:15:22+00:00",
+      "url": "https://www.tagesschau.de/inland/spd-111-thesen-100.html",
+      "time": "2026-12-01T19:50:14+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/b0691a50-7dcd-4774-8248-3e071ed8893e/AAABoi2hl08/AAABnSSvrFg/16x9-big/nawrocki-142.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/2e425359-be43-4c02-80d9-6056d55b7b20/AAABojLxgnA/AAABnSSvrFg/16x9-big/spd-logo-130.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "US military kills six people in latest strike on boat in Caribbean",
-      "source": "Guardian",
+      "headline": "Kein Durchkommen: Estland schließt Grenzen zu Russland",
+      "source": "Deutschlandfunk",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/kein-durchkommen-estland-schliesst-grenzen-zu-russland-100.html",
+      "time": "2026-12-01T16:00:00+00:00",
+      "opinion": false,
+      "image": "https://bilder.deutschlandfunk.de/36/28/6a/e3/36286ae3-ee20-493c-bac4-1a9b2ca5eff5/estland-russland-grenze-100-1920x1920.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "AfD: Warum die Europapartei ESN in Brüssel vor dem Aus stehen könnte",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte-a-fa99e566-b61f-427a-84a3-ffd1b3c9484b",
+      "time": "2026-12-01T17:59:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/03f3d43f-8d51-45d8-a2d0-d22e3d9ac342_w520_r2.08_fpx44.67_fpy54.99.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
+      "time": "2026-12-01T11:27:15+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/fb374516-2055-49bc-883c-fc62fe709caf/AAABojEl8TE/AAABnSSvrFg/16x9-big/flugzeuge-lufthansa-110.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Spain’s next PM vows to leave behind ‘dark years’ of Sánchez",
+      "source": "Financial Times",
       "country": "UK",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
-      "time": "2026-12-01T02:30:40+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/29969636dd4bc63918545363a41198f75c2f4496/406_0_1800_1440/master/1800.jpg?width=700&quality=85&auto=format&fit=max&s=ec05c68a1d93c6855ce3814d72a9b9ff"
-    },
-    {
-      "section": "politik",
-      "headline": "Ukrainekrieg: Selenskyj empfängt Europas Nato-Oberbefehlshaber Grynkewich in Kyjiw",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/wolodymyr-selenskyj-nato-alexus-grynkewich-treffen-ukraine",
-      "time": "2026-12-01T01:02:50+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/wolodymyr-selenskyj-donald-trump-treffen-ukraine-g20-gipfel-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Internationaler Strafgerichtshof: Duterte versprach zu töten. Er hielt sein Wort",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-11/internationaler-strafgerichtshof-prozess-philippinen-rodrigo-duterte",
-      "time": "2026-11-30T19:55:15+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-11/internationaler-strafgerichtshof-prozess-philippinen-rodrigo-duterte-bild-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-      "time": "2026-11-30T17:48:59+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/891f9ad2-0b41-44a9-a1a8-8bc17c5f30e5/AAABoi2TBd8/AAABnSSvrFg/16x9-big/merz-meloni-124.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Chipkonzern: Vor Huang-Anhörung im US-Kongress – Nvidia verspricht bessere Exportkontrollen",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/unternehmen/dienstleister/chipkonzern-vor-huang-anhoerung-nvidia-verspricht-bessere-exportkontrollen/100273878.html",
-      "time": "2026-11-30T16:58:08+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/xXha84HrO4Sm/cover/900/506/0/0/153/145/0.5/0.5/jensen-huang.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Rohstoffe: Kongo stoppt Kobaltexporte – und will so die Preise treiben",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-kongo-stoppt-kobaltexporte-und-will-so-die-preise-treiben/100273774.html",
-      "time": "2026-11-30T14:17:30+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/rVv8I4ps2Rwl/cover/900/506/0/0/0/625/0.5/0.5/artisanal-miners-pass-a-bag-of-copper-ore-to-one-another-that-surfaced-from-the-110-metre-deep-mine.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-      "time": "2026-11-30T05:56:56+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/5573670b-a83e-4715-9920-1dc47d581ab5/AAABoinzYC0/AAABnSSvrFg/16x9-big/gaza-1526.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Pakistan sendet erstes Expeditionskorps nach Saudi-Arabien - Krieg gegen Huthis im Jemen",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/pakistan-sendet-erstes-expeditionskorps-nach-saudi-arabien-krieg-gegen-huthis-im-jemen-a-4702fd2f-166c-4940-ac5a-fb418eb88345",
-      "time": "2026-11-30T18:20:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/3f58c70f-5fa5-47e7-8a60-dcf1c4fa75c1_w520_r2.08_fpx33.28_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "impfschäden: Bund haftet für fehlerhafte Corona-Impfungen",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/inland/bund-haftet-fuer-fehlerhafte-corona-impfungen-in-arztpraxen-201730805.html",
-      "time": "2026-11-30T15:01:45+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/40c2c1dae450/w4470h2514x0y264/202106/43600.0.156886657/ein-mann-sitzt-im-juni-2021-im.webp"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
-      "time": "2026-11-30T13:43:37+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/bd3d4b2d-8459-457a-9044-f004f19a887f/AAABk9UwQIg/AAABnSSvrFg/16x9-big/ice-berlin-paris-104.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Griechenland: Tausende Geflüchtete kommen binnen vier Tagen auf Kreta an",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/griechenland-tausende-gefluechtete-kommen-binnen-vier-tagen-auf-kreta-an-a-95b9b44d-c593-422f-9135-d9728a132b16",
-      "time": "2026-11-30T20:15:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/9e715e01-58f7-4924-932b-1003dcb74b44_w520_r2.08_fpx65.35_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
-      "time": "2026-11-30T12:45:13+00:00",
-      "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Nachfolger für Türeci: Biontech ernennt neuen Forschungschef",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/biontech-ernennt-neuen-forschungschef-201730715.html",
-      "time": "2026-11-30T17:16:14+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/65ccb95e2d47/w593h334x0y44/202611/2a6b5601-e156-4e07-977b-8edbeaf92864/verfuegt-ueber-20-jahre.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
-      "time": "2026-11-30T08:23:44+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/ffe4382b-35aa-44a1-b5fc-2cfabef6556e/AAABoiuNhBQ/AAABnSSvrFg/16x9-big/myanmar-luftangriff-108.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Myanmar: Schulbus stürzt in eine Schlucht - mindestens 24 Tote",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/myanmar-schulbus-stuerzt-in-eine-schlucht-mindestens-24-tote-a-70c1cb50-5f6e-4df9-9807-1b721a29526b",
-      "time": "2026-11-30T19:42:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/c2bad006-6dd6-4210-ba3d-193bd33f0f30_w520_r2.08_fpx61.5_fpy50.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Muskelaufbau: Stiftung Warentest: Proteinpulver kann man sich sparen",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/medizin/muskelaufbau-stiftung-warentest-proteinpulver-kann-man-sich-sparen/100273955.html",
-      "time": "2026-12-01T04:00:07+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/tL7Jf04x-cnQ/cover/900/506/0/0/107/106/0.5/0.5/proteinpulver-test-der-stiftung-warentest.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "AfD-Wahl: Bekommt Ulrich Siegmund Stimmen aus der CDU?",
-      "source": "Politico Europe",
-      "country": "EU",
-      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/afd-wahl-bekommt-ulrich-siegmund-stimmen-aus-der-cdu/",
-      "time": "2026-12-01T04:00:00+00:00",
+      "url": "https://www.ft.com/content/6a749eb1-3abe-4aeb-91ea-098fa0120eae?syn-25a6b1a6=1",
+      "time": "2026-12-01T18:45:30+00:00",
       "opinion": false,
       "image": null
+    },
+    {
+      "section": "politik",
+      "headline": "Gefährdungslage in Trier: Anschlagsdrohung führte zu Großeinsatz – 22-Jähriger in Haft",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/gefaehrdungslage-in-trier-anschlagsdrohung-fuehrte-zu-grosseinsatz-22-jaehriger-in-haft/100274178.html",
+      "time": "2026-12-01T16:12:57+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/E5VMJKRUdm0M/cover/900/506/0/0/107/106/0.5/0.5/nach-grosseinsatz-der-polizei-in-trier.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Polen: Der Präsident als „Vetomat“",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/ausland/zum-55-mal-warum-polens-praesident-nawrocki-dauernd-vetos-einlegt-201733801.html",
+      "time": "2026-12-01T20:36:26+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/1c693e6d2191/w5900h3319x0y614/202611/a56884ee-95f8-4044-855a-641b853ab8af/auf-konfrontationskurs-polens.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Plan to Transform India’s Parliament Passes Its First Test",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
+      "time": "2026-12-01T17:59:41+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-india-vote-SWAP-01-htzm/01int-india-vote-SWAP-01-htzm-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Russland-Spionage: Bundesanwaltschaft klagt zwei mutmaßliche Russland-Spione an",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/2026-12/spionage-russland-geheimdienst-drohnenlieferant-muenchen-gxe",
+      "time": "2026-12-01T13:37:54+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/2026-12/spionage-russland-geheimdienst-drohnenlieferant-muenchen-gxe-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "US-Gericht stoppt Militärhinrichtung von Attentäter Hasan vorerst",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+      "time": "2026-12-01T03:54:28+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/6820f849-e75c-4b5d-a326-c2e9739eeddd/AAABojATlA4/AAABnSSvrFg/16x9-big/nidal-hasan-106.jpg?width=1024"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "USA: Milliardenverluste nach Absturz von Trumps Kryptowährung",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/usa-hohe-milliardenverluste-nach-kursverfall-von-trumps-kryptowaehrung/100273932.html",
+      "time": "2026-12-01T14:37:00+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/cQMa0sh4XcUY/cover/900/506/0/0/192/192/0.5/0.5/file-photo-zach-witkoff-co-founder-and-ceo-of-world-liberty-financial-donald-trump-jr-and-eric-t.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
+      "time": "2026-12-01T17:48:08+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/8b5a6150-60be-4eb1-9541-603a3b793509/AAABojHoKKk/AAABnSSvrFg/16x9-big/kirche-westjordanland-truemmer-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
+      "time": "2026-12-01T16:14:20+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/c7736a85-e016-45fd-a44b-667ddf027e0f/AAABojIvorQ/AAABnSSvrFg/16x9-big/libanon-452.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html",
+      "time": "2026-12-01T10:05:14+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/adf9ab23-6f20-48bf-9dc0-a08bd1bcf148/AAABojEA0C4/AAABnSSvrFg/16x9-big/tiefseeschlote-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
+      "time": "2026-12-01T10:52:18+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/be1ec867-823e-48f4-8cd4-8ad268de92b4/AAABojEooP4/AAABnSSvrFg/16x9-big/arzt-280.jpg?width=1024"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Tamedia-CEO Jessica Peppel-Schulz tritt zurück",
+      "source": "NZZ",
+      "country": "CH",
+      "url": "https://www.nzz.ch/wirtschaft/tamedia-ceo-jessica-peppel-schulz-tritt-zurueck-ld.10080049",
+      "time": "2026-12-01T21:01:27+00:00",
+      "opinion": false,
+      "image": "https://img-msp-prod.nzz.ch/2024/08/23/1b3eae90-2ecc-470e-bc41-48780bd1dd0b.jpeg?width=900&height=900&fit=bounds"
+    },
+    {
+      "section": "politik",
+      "headline": "Storm battering Los Angeles threatens tens of thousands of unhoused people",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+      "time": "2026-12-01T22:54:36+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/a2f6e21e303cd20d1e251349e665bc4fdbbc2e53/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=ff473f89e3a36c66a059f547c1c2cbde"
+    },
+    {
+      "section": "politik",
+      "headline": "Banks See Red Flags in U.S. Requests on Venezuela Money Transfers",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html",
+      "time": "2026-12-01T22:54:34+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-vzbanks-top-tcfl/01dc-vzbanks-top-tcfl-mediumSquareAt3X.jpg"
     }
   ]
 }
