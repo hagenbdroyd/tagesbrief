@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T05:11:34+01:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T01:59:22+01:00",
   "notice": null,
   "aiModel": "gemini-3.6-flash",
-  "push": "Ford stellt Autoproduktion in Köln bis 2028 ein – 2.300 Stellen betroffen",
+  "push": "Börsenlegende Warren Buffett im Alter von 96 Jahren gestorben",
   "breaking": [],
   "sections": [
     {
@@ -12,200 +12,147 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Koalition einigt sich auf Kompromiss bei der Rente",
-          "summary": "Union und SPD haben sich auf einen Kompromiss zur abschlagsfreien Frührente nach 45 Beitragsjahren geeinigt. Diese soll zwar erhalten bleiben, das Eintrittsalter wird jedoch schrittweise angehoben. Ab 2047 soll ein Ruhestand nur noch ein Jahr früher möglich sein.",
-          "perspectives": "Tagesschau und Zeit berichten unter Berufung auf Regierungskreise über die Einigung, Spiegel beruft sich auf eigene Informationen. FAZ hebt Kritik aus der Rentenkommission hervor, wonach die Vorsitzende des Sachverständigenrats den Kompromiss als „Bankrotterklärung“ bezeichnet.",
+          "headline": "Russischer Angriff beschädigt deutsche Botschaft in Kiew",
+          "summary": "Bei schweren russischen Angriffe auf Kiew ist auch die deutsche Botschaft beschädigt worden. Nach ukrainischen Angaben gab es landesweit zahlreiche Tote. Zudem schlug eine Drohne nahe der Nationaloper der ukrainischen Hauptstadt ein.",
+          "perspectives": "Bei den Opferzahlen melden die Quellen unterschiedliche Angaben: Tagesschau berichtet von mindestens acht Toten in Kiew, während BBC von 25 Opfern in der gesamten Ukraine spricht. FAZ hebt hervor, dass an der deutschen Botschaft nur Sachschaden entstand und niemand verletzt wurde. Guardian betont den Tod eines Mitglieds des Nationalorchesters.",
           "sources": [
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+            },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/abschlagsfreie-rente-45-jahre-einigung-union-spd-gxe"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724"
+              "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html"
+              "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html"
             }
           ],
-          "time": "2026-12-01T10:15:00+00:00",
+          "time": "2026-12-02T15:00:31+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/ec49eb48-4bdc-49be-8524-43c946ae3270/AAABojIGAZs/AAABnSSvrFg/16x9-big/schweitzer-196.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+            "source": "BBC"
           }
         },
         {
           "id": "p2",
-          "headline": "Russische Raketenangriffe treffen Kiew und Dnipro-Brücke",
-          "summary": "Russland hat mehrere ukrainische Städte mit ballistischen Raketen und Marschflugkörpern angegriffen. In Kiew kamen mindestens fünf Menschen ums Leben, zudem wurden wichtige Brücken beschädigt. Auch die Residenz des britischen Botschafters in Kiew erlitt Schäden.",
-          "perspectives": "BBC und Spiegel berichten von mindestens fünf Toten in Kiew, BBC nennt zudem mehr als 50 Verletzte. Financial Times hebt hervor, dass Andy Burnham den Angriff auf die Botschafterresidenz verurteilte. BBC betont zudem den Angriff auf eine wichtige Brücke.",
+          "headline": "NATO-Außenminister uneins über Abschuss russischer Raketen",
+          "summary": "Die NATO-Außenminister beraten in Brüssel über Reaktionen auf russische Luftraumverletzungen. US-Außenminister Rubio warnte vor einer Ausweitung des Ukrainekriegs auf Bündnisgebiet. Eine Einigung zum präventiven Abschuss russischer Flugkörper über der Ukraine gelang jedoch nicht.",
+          "perspectives": "FAZ berichtet, dass Deutschland zur Zurückhaltung mahnt, während Tagesschau das Ringen um eine gemeinsame Linie betont. BBC hebt Rubios düstere Warnungen hervor, und NZZ ergänzt, dass Rubio polnische Abschüsse über der Ukraine als unbedenklich erachtet.",
           "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html"
-            },
             {
               "name": "BBC",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte-a-b7cb120f-fe12-4674-a37e-182cd8b5e241"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1"
-            }
-          ],
-          "time": "2026-12-01T14:08:00+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/22165990-976a-4538-9307-ebcf5ba919e1/AAABojG-I8g/AAABnSSvrFg/16x9-big/ukraine-angriffe-kiew-140.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "Oppositionsführer Eisenkot steht vor Regierungsbildung in Israel",
-          "summary": "Israels Oppositionsführer Gadi Eisenkot hat weitere Koalitionsabkommen geschlossen und steht kurz vor einer Regierungsbildung. Der amtierende Premierminister Benjamin Netanyahu gerät dadurch zunehmend unter Druck. US-Präsident Trump erklärte, er sei mit Eisenkot auf derselben Wellenlänge.",
-          "perspectives": "Zeit betont, dass Eisenkot trotz des neuen Abkommens noch keine parlamentarische Mehrheit erreicht hat. Guardian hebt Trumps direkte Gespräche und Unterstützung für Eisenkot hervor. New York Times und Spiegel berichten über den bevorstehenden Machtwechsel und den Druck auf Netanyahu.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/2026-12/gadi-eisenkot-israel-koalition-militaerchef"
-            }
-          ],
-          "time": "2026-12-01T15:17:00+00:00",
-          "image": {
-            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
-            "source": "New York Times"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Nordkoreas Machthaber Kim Jong Un zu Staatsbesuch in Peking",
-          "summary": "Chinas Staatschef Xi Jinping hat den nordkoreanischen Diktator Kim Jong Un in Peking empfangen. Es ist Kims erster offizieller Staatsbesuch in China. Beide Seiten sagten sich enge Unterstützung zu und berieten über bilaterale Fragen.",
-          "perspectives": "Tagesschau und Guardian heben hervor, dass es sich um Kims ersten offiziellen Staatsbesuch in China handelt, während NZZ von einem ersten Gespräch berichtet. New York Times betont die Annäherung Xis an Kim vor dem Hintergrund von Nordkoreas Ausrichtung auf Russland. Guardian verweist auf Beratungen zu gemeinsamen Anliegen wenige Stunden nach Kims Ankunft.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+              "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
             },
             {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/international/kim-jong-un-trifft-xi-jinping-wirtschaftliche-zusammenarbeit-im-fokus-ld.10079714"
-            }
-          ],
-          "time": "2026-12-01T14:45:02+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/f1c8afa3-60fd-4d7e-a92d-587840b12065/AAABojL1K5M/AAABnSSvrFg/16x9-big/kim-xi-110.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Mindestens 100 Tote nach Bootsunglück vor Mauretanien",
-          "summary": "Vor der Küste Mauretaniens ist ein aus dem Senegal stammendes Migrantenboot mit hunderten Menschen an Bord gekentert. Das Schiff befand sich auf dem Weg zu den spanischen Kanaren. Die Behörden befürchten zahlreiche Opfer unter den Insassen.",
-          "perspectives": "Tagesschau, New York Times und FAZ berichten von mindestens 100 befürchteten oder bestätigten Toten. BBC nennt mit Berufung auf Offizielle eine höhere Zahl von mehr als 220 Verstorbenen. New York Times verweist darauf, dass hunderte Migranten an Bord waren.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
+              "url": "https://www.nzz.ch/international/us-aussenminister-rubio-warnt-vor-metastasierung-des-krieges-polnische-abschuesse-ueber-der-ukraine-erachtet-er-aber-als-unbedenklich-ld.10080717"
             },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+              "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ausland/bootsunglueck-vor-mauretanien-mehr-als-100-migranten-ertrunken-201734824.html"
+              "url": "https://www.faz.net/aktuell/politik/ukraine/nato-streit-soll-die-allianz-russische-raketen-ueber-der-ukraine-abschiessen-201736902.html"
             }
           ],
-          "time": "2026-12-01T15:57:56+00:00",
+          "time": "2026-12-02T14:52:18+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-mauritania-boat-bmjq/01int-mauritania-boat-bmjq-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+            "source": "BBC"
           }
         },
         {
-          "id": "p6",
-          "headline": "Chuck Schumer setzt sich als US-Senatsmehrheitsführer durch",
-          "summary": "Die Demokraten im US-Senat haben Chuck Schumer erneut zu ihrem Anführer gewählt. In einer Kampfabstimmung setzte sich der 76-Jährige gegen seinen herausfordernden Parteikollegen Chris Van Hollen durch. Damit übernimmt Schumer die Rolle des Senatsmehrheitsführers.",
-          "perspectives": "Tagesschau und NZZ ordnen den Sieg Schumers als Erfolg der moderaten Kräfte über den linken Flügel der Partei ein. New York Times hebt hervor, dass Van Hollen von Progressiven unterstützt wurde. Spiegel verweist auf die Kampfabstimmung bei der Führungswahl.",
+          "id": "p3",
+          "headline": "US-Supreme-Court verhandelt über Verbot von Sturmgewehren",
+          "summary": "Der Oberste Gerichtshof der USA verhandelt über bundesstaatliche Verbote von halbautomatischen Gewehren wie dem AR-15. Die Richter zeigten sich gespalten bei der Frage der Vereinbarkeit mit dem zweiten Verfassungszusatz. Die Entscheidung hat erhebliche Bedeutung für das US-Waffenrecht.",
+          "perspectives": "New York Times verweist auf Gesetze in Connecticut nach dem Amoklauf an der Sandy-Hook-Grundschule. Financial Times stellt die juristische Gespaltenheit des Gerichts in den Mittelpunkt, während BBC die Rolle von AR-15-Gewehren bei vielen Massenerschießungen hervorhebt.",
+          "sources": [
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1"
+            }
+          ],
+          "time": "2026-12-02T20:12:36+00:00",
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+            "source": "BBC"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Gericht erlaubt Hinrichtung des Fort-Hood-Attentäters",
+          "summary": "Ein US-Berufungsgericht hat die Aussetzung der Hinrichtung des Attentäters Nidal Hasan aufgehoben. Hasan war wegen der Erschießung von 13 Menschen im Jahr 2009 auf der Militärbasis Fort Hood verurteilt worden. Die Bürgerrechtsorganisation ACLU kündigte umgehend Berufung an.",
+          "perspectives": "Spiegel und Handelsblatt ordnen die Entscheidung politisch ein (Erfolg für das Weiße Haus bzw. die Trump-Regierung). New York Times berichtet sachlich über die Aufhebung des Hinrichtungsstopps und hebt den geplanten Schritt der ACLU zum Supreme Court hervor.",
           "sources": [
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/demokraten-waehlen-chuck-schumer-zum-senatsmehrheitsfuehrer-ld.10079777"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html"
+              "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e"
+              "url": "https://www.spiegel.de/ausland/fort-hood-gericht-erlaubt-hinrichtung-von-attentaeter-nidal-hasan-a-c45a0445-ea7c-4232-b92c-3d6aae849b47"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/todesstrafe-gericht-erlaubt-militaerhinrichtung-in-texas-wieder/100274602.html"
             }
           ],
-          "time": "2026-12-01T16:10:00+00:00",
+          "time": "2026-12-02T23:51:57+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-senate-promo-lfqp/01dc-senate-promo-lfqp-mediumSquareAt3X.jpg",
+            "url": "https://static01.nyt.com/images/2026/12/02/multimedia/00dc-hasan-HFO-lqzc/00dc-hasan-HFO-lqzc-mediumSquareAt3X.jpg",
             "source": "New York Times"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Merkel warnt vor AfD-Ministerpräsident in Sachsen-Anhalt",
+          "summary": "Altkanzlerin Angela Merkel hat vor der anstehenden Wahl in Sachsen-Anhalt vor dem AfD-Politiker Ulrich Siegmund gewarnt. Eine Wahl Siegmunds zum Ministerpräsidenten stellt laut Merkel einen tiefgreifenden Einschnitt dar. Sie forderte die CDU auf, diese Wahl nicht zu unterstützen.",
+          "perspectives": "Zeit stellt Merkels Aussage heraus, dass eine AfD-Regierung ein politischer „Einschnitt“ wäre. Spiegel berichtet, dass Merkel fordert, niemand und vor allem niemand aus der CDU solle die Wahl Siegmunds unterstützen.",
+          "sources": [
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-warnt-vor-wahl-von-afd-politiker-ulrich-siegmund-a-175eb7df-32df-418f-90df-2a685f493107"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/angela-merkel-afd-ulrich-siegmund-sachsen-anhalt-cdu"
+            }
+          ],
+          "time": "2026-12-02T23:45:17+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/b349f0a4-b62c-418a-8bc5-7a1200be44ed_w520_r2.08_fpx39_fpy39.jpg",
+            "source": "Spiegel"
           }
         }
       ]
@@ -216,108 +163,9 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Ford stellt Autoproduktion in Köln bis 2028 ein",
-          "summary": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion im Kölner Stammwerk bis 2028 vollständig ein. Davon sind rund 2.300 Arbeitsplätze betroffen. Das Unternehmen begründet den Schritt mit anhaltenden Verlusten und dem schwierigen Marktumfeld.",
-          "perspectives": "Spiegel, Tagesschau und Guardian nennen übereinstimmend den Abbau von 2.300 Stellen. New York Times stellt das Erstarken chinesischer Elektro- und Hybridanbieter als Hauptgrund dar. Guardian verweist auf die stockende Umstellung auf Elektrofahrzeuge. Guardian und New York Times betonen das Ende einer fast 100-jährigen Produktionsgeschichte.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
-            }
-          ],
-          "time": "2026-12-01T12:52:57+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/1f4f3752-0954-41eb-85e4-eb4819664efc/AAABojEL5-4/AAABnSSvrFg/16x9-big/ford-186.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "Inflation in der Eurozone fällt im November auf 3,7 Prozent",
-          "summary": "Die Inflationsrate im Euroraum ist im November auf 3,7 Prozent gesunken. Hauptgrund dafür ist eine Entspannung an den Energiemärkten. Dennoch liegt die Teuerung weiterhin deutlich über dem Zielwert der Europäischen Zentralbank von zwei Prozent.",
-          "perspectives": "Financial Times, Tagesschau, Zeit und FAZ berichten übereinstimmend über den Rückgang auf 3,7 Prozent. Tagesschau verweist darauf, dass die unterschiedliche Teuerung in den Mitgliedsstaaten die EZB belaste. Zeit erwartet trotz des Rückgangs eine EZB-Zinserhöhung im Dezember, während FAZ fragt, ob die EZB einen Gang zurückschaltet.",
-          "sources": [
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/inflation-euroraum-november-eurostat-energiepreise"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/inflation-im-euroraum-sinkt-auf-3-7-prozent-schaltet-die-ezb-jetzt-zurueck-accg-201732940.html"
-            }
-          ],
-          "time": "2026-12-01T10:01:45+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/cfe5aad6-dcbd-42eb-9c36-fc782b6ec0d1/AAABleqZRAY/AAABnSSvrFg/16x9-big/ezb-416.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "Nvidia-Chef Huang weist Spionage-Vorwürfe vor US-Kongress ab",
-          "summary": "Nvidia-Chef Jensen Huang hat vor einer Befragung im US-Kongress Stellung zu Vorwürfen um eine Affäre und Chipsektorenschmuggel bezogen. Er bestritt, Geschäftsgeheimnisse an seine Partnerin weitergegeben zu haben. Das Unternehmen habe stets alle Gesetze befolgt.",
-          "perspectives": "FAZ und Handelsblatt zitieren Huang mit der Aussage, er habe nicht geglaubt, seine Partnerin sei eine Spionin. Guardian hebt hervor, dass Abgeordnete ihm „vorsätzliche Blindheit“ vorwarfen. Handelsblatt verweist darauf, dass Huang Reue vor allem seiner Ehefrau gegenüber beteuerte.",
-          "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-sagt-vor-dem-kongress-aus-keine-spionage-keine-gesetzesverstoesse-201734475.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/technik/it-internet/jensen-huang-nvidia-ceo-hielt-alice-huang-nach-eigenen-worten-nicht-fuer-eine-spionin/100273906.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html"
-            }
-          ],
-          "time": "2026-12-01T16:03:15+00:00",
-          "image": {
-            "url": "https://media0.faz.net/image/ada8a8e26bd9/w5812h3269x0y102/202612/7eda40f4-fdb6-440e-a36f-d6b204be2cef/trubel-um-jensen-huang-der.webp",
-            "source": "FAZ"
-          }
-        },
-        {
-          "id": "w4",
-          "headline": "US-Börsenlegende Warren Buffett im Alter von 96 Jahren gestorben",
-          "summary": "Der US-amerikanische Großinvestor Warren Buffett ist im Alter von 96 Jahren gestorben. Das teilte seine Holdinggesellschaft Berkshire Hathaway mit. Buffett galt als einer der erfolgreichsten Investoren der Welt.",
-          "perspectives": "New York Times, Tagesschau und Zeit beziehen sich auf eine Mitteilung von Berkshire Hathaway. Guardian zitiert zusätzlich seinen Sohn Howard, wonach Buffett friedlich entschlafen sei.",
+          "headline": "Star-Investor Warren Buffett stirbt im Alter von 96 Jahren",
+          "summary": "Der US-Investor Warren Buffett ist im Alter von 96 Jahren gestorben. Als Kopf der Holding Berkshire Hathaway erlangte er Weltruhm. Führungskräfte aus Politik und Wirtschaft würdigten seinen Einfluss und sein gesellschaftliches Engagement.",
+          "perspectives": "New York Times verweist auf seinen finanziellen Scharfsinn und seine bodenständige Philosophie. BBC hebt sein Versprechen heraus, den Großteil seines Vermögens zu spenden. Tagesschau stellt seinen bescheidenen Lebensstil trotz eines Milliardenvermögens in den Vordergrund.",
           "sources": [
             {
               "name": "New York Times",
@@ -325,25 +173,152 @@
               "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
             },
             {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+            },
+            {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html"
-            },
+              "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
+            }
+          ],
+          "time": "2026-12-02T06:46:37+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
+            "source": "New York Times"
+          }
+        },
+        {
+          "id": "w2",
+          "headline": "Nvidia-Chef Huang wegen Chip-Schmuggel im Kongress befragt",
+          "summary": "Nvidia-Chef Jensen Huang wurde im US-Kongress zum mutmaßlichen Schmuggel von KI-Chips nach China befragt. Auch seine Beziehung zu einer angeblichen chinesischen Spionin war Thema der Anhörung. Abgeordnete reagierten verärgert auf die Ausführungen des Vorstands-Chefs.",
+          "perspectives": "FAZ und BBC berichten, dass Abgeordnete Huang „absichtliche Blindheit“ vorwarfen. Tagesschau meldet, dass sich Huang bei zentralen Punkten auf Erinnerungslücken berief. Guardian berichtet über Äußerungen von Trumps Justizminister Todd Blanche sowie Huangs Anhörung zu einer Affäre mit einer mutmaßlichen chinesischen Spionin.",
+          "sources": [
             {
               "name": "Guardian",
               "country": "UK",
-              "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-dem-us-kongress-chipschmuggel-und-spionageaffaere-belasten-nvidia-chef-201737445.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html"
+            }
+          ],
+          "time": "2026-12-02T06:32:51+00:00",
+          "image": {
+            "url": "https://i.guim.co.uk/img/media/669df37266e65b6503af33afca00f4904ee72442/204_0_3179_2543/master/3179.jpg?width=700&quality=85&auto=format&fit=max&s=dac0d5d5cbb37cbd269af817adb25452",
+            "source": "Guardian"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "Bundeskabinett beschließt verschärften Spritpreisdeckel",
+          "summary": "Die Bundesregierung hat eine nachgeschärfte Obergrenze für Kraftstoffpreise auf den Weg gebracht, die ab Januar auch Autobahntankstellen betrifft. Damit sollen starke Preissprünge an Zapfsäulen abgefedert werden. Fachleute erwarten jedoch nur eine sehr geringe Entlastung.",
+          "perspectives": "Spiegel hebt hervor, dass Autobahntankstellen mit einem Aufschlag einbezogen werden. Handelsblatt zitiert Experten, wonach die Ersparnis im Durchschnitt 10 bis 15 Euro pro Autofahrer betreffe. Tagesschau verweist auf RWI-Berechnungen, wonach der Deckel die Preise nur minimal verringere, während FAZ auf Befürchtungen vor Lieferengpässen hinweist.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/video/politik/kraftstoffe-bundeskabinett-einigt-sich-auf-spritpreisdeckel/100274542.html"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/spritpreisdeckel-ab-januar-so-funktioniert-das-neue-kraftstoffhoechstpreisgesetz-201737844.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/service/spritpreisdeckel-neue-regelung-der-koalition-umfasst-nun-doch-autobahntankstellen-a-14b7509d-9a59-4b0c-8767-d68245330c82"
+            }
+          ],
+          "time": "2026-12-02T09:15:00+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/3ef213fc0b8d/w4252h2392x0y23/202205/43600.0.985167786/shell-tankstelle-auf-der.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "Ford stellt Automobilproduktion in Deutschland komplett ein",
+          "summary": "Der US-Konzern Ford stellt seine Autoproduktion in Köln ein und baut bis 2028 keine Fahrzeuge mehr in Deutschland. Damit endet die fast 100-jährige Produktion am Standort Köln. Ursachen sind anhaltende Verluste sowie sinkende Marktanteile in Europa.",
+          "perspectives": "NZZ verweist auf rote Zahlen seit über zehn Jahren und eine Drittelung des Marktanteils. FAZ interpretiert die Schließung als negatives Vorzeichen für den britischen Automarkt und verweist auf Belastungen durch E-Auto-Quoten.",
+          "sources": [
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/wirtschaft/henry-ford-und-konrad-adenauer-legten-den-grundstein-fuer-die-ford-produktion-in-koeln-jetzt-gehen-am-traditionsstandort-die-lichter-aus-ld.10079875"
+            },
+            {
+              "name": "Deutschlandfunk",
+              "country": "DE",
+              "url": "https://www.deutschlandfunk.de/auto-industrie-ford-schliesst-koeln-werk-100.html"
+            },
+            {
+              "name": "Deutsche Welle",
+              "country": "DE",
+              "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ford-in-koeln-schliesst-warum-grossbritannien-jetzt-zittert-201737326.html"
+            }
+          ],
+          "time": "2026-12-02T13:24:36+00:00",
+          "image": {
+            "url": "https://img-msp-prod.nzz.ch/2026/12/02/cbfc606d-a7b1-4432-aee7-c5ce1fa57627.jpg?width=900&height=900&fit=bounds",
+            "source": "NZZ"
+          }
+        },
+        {
+          "id": "w5",
+          "headline": "Bundeskabinett beschließt Gesetz für „Gebäudetyp E“",
+          "summary": "Das Bundeskabinett hat das Gesetz zum „Gebäudetyp E“ gebilligt, das das Bauen in Deutschland durch vereinfachte Vorgaben verbilligen soll. Durch reduzierten Wohnkomfort sollen Bauprojekte schneller und günstiger umgesetzt werden. Die Regierung rechnet mit Milliarden-Einsparungen.",
+          "perspectives": "Zeit nennt konkrete Details wie dünnere Wände und niedrigere Decken als Sparfaktoren. Tagesschau hebt hervor, dass der Gebäudetyp E Bauen wieder günstiger und rentabler machen soll. Handelsblatt berichtet, dass die Baubranche zwar Erleichterungen begrüßt, sich aber stärkere Entlastungen erhofft hatte.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/regierung-entlastung-von-77-milliarden-euro-der-neue-gebaeudetyp-e-kommt/100274374.html"
             },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/us-investor-warren-buffett-gestorben"
+              "url": "https://www.zeit.de/wirtschaft/2026-12/gebaeudetyp-e-gesetz-kabinett-bauen-gxe"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html"
             }
           ],
-          "time": "2026-12-01T23:27:39+00:00",
+          "time": "2026-12-02T11:30:24+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://images.handelsblatt.com/zgXOKtA645yJ/cover/900/506/0/0/312/312/0.5/0.5/dpatopbilder-02.12.2026-berlin-stefanie-hubig-spd-bundesministerin-der-justiz-und-fuer-verbrau.jpg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -352,203 +327,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden",
-      "source": "Tagesschau",
+      "headline": "Syria general, Assad adviser extradited to France on war crime charges",
+      "source": "Deutsche Welle",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html",
-      "time": "2026-12-02T03:56:58+00:00",
+      "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821",
+      "time": "2026-12-02T20:23:00+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/d23ed88f-b943-4057-b95a-2ebf8c1360fa/AAABojSkZ2E/AAABnSSvrFg/16x9-big/tankstelle-406.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "White House Confirms Lutnick Will Testify, Reversing Earlier Refusal",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-      "time": "2026-12-02T03:51:03+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg"
+      "image": null
     },
     {
       "section": "politik",
-      "headline": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
-      "time": "2026-12-02T03:46:02+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-sweden-government-01-zwvq/30int-sweden-government-01-zwvq-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Asien: Indiens Wirtschaft boomt – dennoch kritisiert Premier Modi die Industrie",
+      "headline": "Digitalisierung: EU-Einigung: Fahrzeugschein auf Handy reicht künftig EU-weit",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/indien-die-wirtschaft-boomt-dennoch-kritisiert-premier-modi-die-industrie/100273970.html",
-      "time": "2026-12-02T03:31:02+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/digitalisierung-eu-einigung-fahrzeugschein-auf-handy-reicht-kuenftig-eu-weit/100274593.html",
+      "time": "2026-12-02T23:39:51+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/vrxAwSJz8TaR/cover/900/506/0/0/228/227/0.5/0.5/indias-prime-minister-narendra-modi-speaks-during-the-meeting-of-the-leaders-of-the-quad-in-manila.jpg"
+      "image": "https://images.handelsblatt.com/XmmixmNIZU66/cover/900/506/0/0/107/106/0.5/0.5/digitaler-fahrzeugschein-ist-auf-einem-smartphone-zu-sehen.jpg"
     },
     {
       "section": "politik",
-      "headline": "Gefährdungslage: Terror angedroht? Weitere Ermittlungen in Trier",
+      "headline": "Epstein-Skandal: Kongress treibt Epstein-Aufarbeitung mit neuem Gesetz voran",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/gefaehrdungslage-terror-angedroht-weitere-ermittlungen-in-trier/100274298.html",
-      "time": "2026-12-02T03:00:33+00:00",
+      "url": "https://www.handelsblatt.com/politik/international/epstein-skandal-kongress-treibt-epstein-aufarbeitung-mit-neuem-gesetz-voran/100274561.html",
+      "time": "2026-12-02T21:36:33+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/y1SHRaNYx0GF/cover/900/506/0/0/107/106/0.5/0.5/nach-grosseinsatz-der-polizei-in-trier.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Künstliche Intelligenz: Googles Krebs-KI besteht ersten Labortest",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-googles-krebs-ki-besteht-ersten-labortest/100274291.html",
-      "time": "2026-12-02T02:58:15+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/DsgR7NQnjIkB/cover/900/506/0/0/313/312/0.5/0.5/google-and-alphabet-ceo-sundar-pichai.jpg"
+      "image": "https://images.handelsblatt.com/6weKJtwiEjVl/cover/900/506/0/0/107/106/0.5/0.5/epstein-skandal.jpg"
     },
     {
       "section": "politik",
-      "headline": "Silvester: Dobrindt erwartet kein Böllerverbot in Deutschland",
+      "headline": "Krieg im All: Bundesregierung plant laut Medienbericht Milliardenpaket für Weltraumwaffen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/politik/krieg-im-all-bundesregierung-plant-laut-medienbericht-milliardenpaket-fuer-weltraumwaffen-a-6c9bb8e5-cca3-47dd-9e5d-4c3fba237556",
+      "time": "2026-12-02T19:38:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/baa6654d-72f0-47fc-94aa-51f5f254e112_w520_r2.08_fpx62.96_fpy50.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Satzungsreform: Gericht erklärt Grünen-Satzung für ungültig",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/boellerverbot-alexander-dobrindt-sprengstoffgesetz-silvester",
-      "time": "2026-12-02T02:43:56+00:00",
+      "url": "https://www.zeit.de/politik/2026-12/satzungsreform-gruene-urabstimmung-parteiengesetz-lg-berlin",
+      "time": "2026-12-02T19:00:11+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/2026-12/drohnenshow-fuer-boellerverbot-bild/wide__820x461"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "US-Zölle: BMW zahlt knapp 24 Millionen Dollar Strafe wegen umgangener US-Zölle",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/bmw-usa-zollumgehung-minth-china-mexiko",
-      "time": "2026-12-02T02:13:50+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/bmw-usa-zollumgehung-minth-china-mexiko-foto-1/wide__820x461"
+      "image": "https://img.zeit.de/politik/2026-12/satzungsreform-gruene-urabstimmung-parteiengesetz-lg-berlin-foto-1/wide__820x461"
     },
     {
       "section": "politik",
-      "headline": "Marschflugkörper in Polen: Nato sucht Antworten auf russische Angriffe",
+      "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "time": "2026-12-02T18:23:29+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o",
+      "time": "2026-12-02T17:17:36+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+      "time": "2026-12-02T16:56:00+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=700&quality=85&auto=format&fit=max&s=649c848efecc4a5fc7f6fd985a782504"
+    },
+    {
+      "section": "politik",
+      "headline": "Türkei und Syrien: Syrien öffnet Botschaft in Ankara nach Jahren der Unterbrechung wieder",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/syrien-botschaft-ankara-tuerkei-asaad-al-schaibani",
+      "time": "2026-12-02T16:53:26+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/ausland/2026-12/syrien-botschaft-ankara-tuerkei-asaad-al-schaibani-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
+      "time": "2026-12-02T16:24:08+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/5bff7921-ad35-4b9d-a774-2d35a9ef7426/AAABojc2cdc/AAABnSSvrFg/16x9-big/gaza-1536.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
+      "time": "2026-12-02T15:18:13+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/f4b3065e-4bd7-4d19-8780-cc3fa092e6cd/AAABojdEQAk/AAABnSSvrFg/16x9-big/erde-weltall-108.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Infektionswelle: Zwölf Todesfälle – Masern-Ausbruch in den USA weitet sich aus",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/marschflugkoerper-in-polen-nato-sucht-antworten-auf-russische-angriffe/100274284.html",
-      "time": "2026-12-02T01:10:05+00:00",
+      "url": "https://www.handelsblatt.com/video/politik/infektionswelle-zwoelf-todesfaelle-masern-ausbruch-in-den-usa-weitet-sich-aus/100274521.html",
+      "time": "2026-12-02T15:12:15+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/K77SKM3Ncdms/cover/900/506/0/0/107/106/0.5/0.5/nato-aussenministertreffen.jpg"
+      "image": null
     },
     {
       "section": "politik",
-      "headline": "Jeffrey Epstein: US-Abgeordnete stimmen für Gesetz zur Herausgabe von Epstein-Akten",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/jeffrey-epstein-repraesentantenhaus-gesetz-dokumente-thomas-massie-mike-johnson",
-      "time": "2026-12-02T00:28:12+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/2026-12/us-rep-massie-holds-a-press-conference-about-his-resolution-to-impeach-secretary-of-defense-hegseth-in-washington-dc-bild/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Trump Removes Longtime Sanctions on Azerbaijan",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-      "time": "2026-12-02T00:03:52+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-trump-azerbaijan-gctz/01dc-trump-azerbaijan-gctz-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
-      "time": "2026-12-01T20:39:04+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/9a5e79bc-fc32-4ab6-8e69-abbb0a0c47ae/AAABojNPVGs/AAABnSSvrFg/16x9-big/pakete-154.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/spd-111-thesen-100.html",
-      "time": "2026-12-01T19:50:14+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/2e425359-be43-4c02-80d9-6056d55b7b20/AAABojLxgnA/AAABnSSvrFg/16x9-big/spd-logo-130.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "French ISIS Propagandist Sentenced to 16 Years in Prison",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
-      "time": "2026-12-01T19:24:18+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/01/world/01int-france-islamic-state-001/01int-france-islamic-state-001-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Schisma: Vatikan bestätigt die Exkommunikation der Piusbruderschaft",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/vatikan-bestaetigt-die-exkommunikation-der-piusbruderschaft-201735289.html",
-      "time": "2026-12-01T16:50:22+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/32b185ef3aaf/w5027h2828x0y95/202612/5df37c88-77b6-4a5a-8c58-7b180995b4ab/die-bischofsweihe-der.webp"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Späte Genugtuung für Klaus Schwab: Christine Lagarde soll am Freitag neue WEF-Präsidentin werden",
+      "headline": "Duterte plädiert vor dem Internationalen Strafgerichtshof auf unschuldig",
       "source": "NZZ",
       "country": "CH",
-      "url": "https://www.nzz.ch/wirtschaft/christine-lagarde-soll-nach-regelaenderung-die-leitung-des-wef-uebernehmen-ld.10079558",
-      "time": "2026-12-01T16:05:27+00:00",
+      "url": "https://www.nzz.ch/international/rodrigo-duterte-plaediert-unschuldig-prozess-in-den-haag-gestartet-ld.10080528",
+      "time": "2026-12-02T14:38:33+00:00",
       "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/01/4d833527-83fc-4004-97d9-239e5787beaf.jpg?width=900&height=900&fit=bounds"
+      "image": "https://img-msp-prod.nzz.ch/2026/12/02/c95213cf-9bc7-4c3f-97cb-83a7856018d6.jpg?width=900&height=900&fit=bounds"
     },
     {
       "section": "politik",
-      "headline": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
+      "headline": "Innenminister wollen leichtere Abschiebung Obdachloser",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
-      "time": "2026-12-01T15:07:16+00:00",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html",
+      "time": "2026-12-02T12:12:22+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/71eba695-fadd-4f39-80ab-e8cc9d94f3c6/AAABojIXHGY/AAABnSSvrFg/16x9-big/siegmund-178.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Nord-Stream-Anschlag: Kroatien liefert gesuchten Ukrainer vorerst nicht aus",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/nord-stream-anschlag-kroatien-liefert-ukrainer-vorerst-nicht-nach-deutschland-aus-201733487.html",
-      "time": "2026-12-01T14:59:05+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/dea605b8175f/w3561h2003x277y244/202608/43601.0.2452361819/taucher-und-stuntman-wolodymyr.webp"
+      "image": "https://images.tagesschau.de/image/5452cac5-07e3-43cc-823d-00b84c006605/AAABojb3Yws/AAABnSSvrFg/16x9-big/obdachloser-134.jpg?width=1024"
     },
     {
       "section": "wirtschaft",
-      "headline": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
-      "source": "Tagesschau",
+      "headline": "Auf hoher See: Bundesregierung will Rückgabe von Windprojekten erleichtern",
+      "source": "FAZ",
       "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
-      "time": "2026-12-01T11:27:15+00:00",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesregierung-will-rueckgabe-von-windprojekten-erleichtern-201738019.html",
+      "time": "2026-12-02T13:44:32+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/fb374516-2055-49bc-883c-fc62fe709caf/AAABojEl8TE/AAABnSSvrFg/16x9-big/flugzeuge-lufthansa-110.jpg?width=1024"
+      "image": "https://media0.faz.net/image/f664466ebd9a/w6144h3456x0y320/202609/43601.0.2560276234/windpark-in-der-naehe-von.webp"
     },
     {
       "section": "politik",
-      "headline": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion",
-      "source": "Tagesschau",
+      "headline": "Festnahme in Herford: Mann soll Messerangriff mit Livestream geplant haben",
+      "source": "FAZ",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html",
-      "time": "2026-12-01T10:05:14+00:00",
+      "url": "https://www.faz.net/aktuell/politik/inland/com-netzwerk-polizei-nimmt-person-in-herford-fest-accg-201737266.html",
+      "time": "2026-12-02T10:58:31+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/adf9ab23-6f20-48bf-9dc0-a08bd1bcf148/AAABojEA0C4/AAABnSSvrFg/16x9-big/tiefseeschlote-100.jpg?width=1024"
+      "image": "https://media0.faz.net/image/3320597d3400/w6144h3456x0y174/202612/0be6d665-b38b-4981-afe9-ed3cd5ee2837/die-bundesanwaltschaft-in.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+      "time": "2026-12-02T10:18:44+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+      "time": "2026-12-02T04:11:43+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/1ae2a0aab6989f977aa4df091815908e72c31e67/317_0_2766_2212/master/2766.jpg?width=700&quality=85&auto=format&fit=max&s=1cffc0671434dc3178803715c4970477"
+    },
+    {
+      "section": "politik",
+      "headline": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
+      "time": "2026-12-03T00:52:04+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/074da7ab19b25c422c59c7857f5bb30283005c77/0_0_4397_3518/master/4397.jpg?width=700&quality=85&auto=format&fit=max&s=c61f53f5f86f4808a2de35f954561bee"
+    },
+    {
+      "section": "politik",
+      "headline": "Watchdog finds ICE training ‘ineffective’ after sharp cuts for hiring spree",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+      "time": "2026-12-03T00:49:03+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/c242581a7a6c664037398ab9d9e8137ceb0a539c/800_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=6fd273bbe5e2355c61732b5f2a83ea8b"
     }
   ]
 }
