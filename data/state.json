@@ -1,5 +1,41 @@
 {
-  "updatedAt": "2026-12-04T07:12:27+01:00",
+  "updatedAt": "2026-12-04T10:12:33+01:00",
   "morningPush": "2026-12-04",
-  "breaking": []
+  "breaking": [
+    {
+      "id": "e2026120410120",
+      "time": "2026-12-04T08:58:57+00:00",
+      "pushedAt": "2026-12-04T10:12:33+01:00",
+      "headline": "Tote bei Unfall in russischem Atomforschungszentrum",
+      "summary": "Bei einem Zwischenfall im russischen Atomforschungszentrum Sarow sind mindestens fünf Menschen ums Leben gekommen. Laut Behördenangaben besteht keine Gefahr für Mensch und Umwelt.",
+      "reason": "Schweres Unglück mit Todesopfern in einer bedeutenden Atomanlage.",
+      "sources": [
+        {
+          "name": "Tagesschau",
+          "country": "DE",
+          "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"
+        },
+        {
+          "name": "NZZ",
+          "country": "CH",
+          "url": "https://www.nzz.ch/international/mehrere-tote-nach-vorfall-in-russischem-atomforschungszentrum-ld.10082931"
+        },
+        {
+          "name": "BBC",
+          "country": "UK",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+        },
+        {
+          "name": "Handelsblatt",
+          "country": "DE",
+          "url": "https://www.handelsblatt.com/politik/international/russland-fuenf-tote-bei-zwischenfall-in-russischem-atomforschungsinstitut/100275038.html"
+        }
+      ],
+      "image": {
+        "url": "https://images.tagesschau.de/image/d65e2531-586d-4e56-909b-a4e002301d9f/AAABokBAR7Q/AAABnSSvrFg/16x9-big/russland-nischni-nowgorod-100.jpg?width=1024",
+        "source": "Tagesschau"
+      },
+      "model": "gemini-3.6-flash"
+    }
+  ]
 }
