@@ -1,9 +1,9 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T04:31:40+01:00",
+  "generatedAt": "2026-12-04T05:11:33+01:00",
   "notice": null,
-  "aiModel": "gemini-3.6-flash",
-  "push": "Nvidia-Chef Huang im US-Senat wegen Chip-Schmuggel und Affäre bedrängt",
+  "aiModel": "gemini-3.8-flash",
+  "push": "US-Senat befragt Nvidia-Chef Huang – Trump geht auf Distanz",
   "breaking": [],
   "sections": [
     {
@@ -12,60 +12,47 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Edmundo González nach Venezuela zurückgekehrt",
-          "summary": "Der frühere Oppositionspolitiker Edmundo González ist nach Venezuela zurückgekehrt. Er erklärt, er wolle zur Demokratisierung des Landes beitragen.",
-          "perspectives": "Die Zeit bezeichnet González als früheren Präsidentschaftskandidaten und berichtet über sein Vorhaben, die Demokratie im Land voranzubringen. Die New York Times beschreibt ihn hingegen als Gewinner der Präsidentschaftswahl 2024.",
-          "sources": [
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/edmundo-gonzalez-venezuela-nicolas-maduro-exil-spanien"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
-            }
-          ],
-          "time": "2026-12-04T02:36:54+00:00",
-          "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/edmundo-gonzalez-venezuela-nicolas-maduro-exil-spanien-foto-1/wide__820x461",
-            "source": "Zeit"
-          }
-        },
-        {
-          "id": "p2",
-          "headline": "US-Demokraten bauen Mehrheit im Repräsentantenhaus aus",
-          "summary": "Nach einer Neuauszählung in Minnesota steht fest, dass der Demokrat Jake Johnson einen Sitz im Repräsentantenhaus gewonnen hat. Damit kommen die Demokraten auf 260 Sitze. Dies stellt den stärksten Stand der Partei seit 1990 dar.",
-          "perspectives": "Das Handelsblatt hebt hervor, dass die genaue Mehrheit auch einen Monat nach den Midterms noch nicht feststeht. Die New York Times betont den Einzelsieg des ehemaligen Mathelehrers Jake Johnson gegen einen republikanischen Amtsinhaber.",
+          "headline": "US-Senat befragt Nvidia-Chef Huang zu China-Affäre",
+          "summary": "Nvidia-Chef Jensen Huang musste vor einem Ausschuss des US-Senats zu Vorwürfen und einer Affäre im eigenen Unternehmen aussagen. Huang räumte ein, die geopolitische Bedeutung seines Unternehmens unterschätzt zu haben und dass Hochleistungschips illegal nach China gelangten. US-Präsident Trump distanzierte sich schrittweise.",
+          "perspectives": "Die Berichterstattung setzt unterschiedliche Schwerpunkte. Die New York Times und das Handelsblatt heben hervor, dass Donald Trump erstmals öffentlich Grenzen seiner Unterstützung andeutete und Senatsermittlungen guthieß. Die FAZ stellt Huangs persönliches Eingeständnis heraus, die geopolitische Tragweite unterschätzt zu haben. Zeit Online betont das offizielle Einräumen Huangs, dass Hochleistungschips über Lieferkettenlecks illegal nach China gelangten.",
           "sources": [
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/parlamentswahlen-demokraten-im-repraesentantenhaus-so-stark-wie-zuletzt-1990/100274950.html"
+              "url": "https://www.handelsblatt.com/technik/it-internet/affaere-jensen-huang-us-senatoren-treiben-nvidia-chef-huang-in-die-ecke/100274938.html"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html"
             },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
+              "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/jensen-huang-nvidia-alice-huang-china"
             }
           ],
-          "time": "2026-12-04T02:06:31+00:00",
+          "time": "2026-12-03T22:16:34+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/im9anRRppLLN/cover/900/506/0/0/103/102/0.5/0.5/kapitol.jpg",
+            "url": "https://images.handelsblatt.com/BDCCcUdaH6Uz/cover/900/506/0/0/107/106/0.5/0.5/nvidia-chef-huang-beim-bankenausschuss-des-us-senats.jpg",
             "source": "Handelsblatt"
           }
         },
         {
-          "id": "p3",
-          "headline": "Spannungen nach Drohneneinschlag in Kiew",
-          "summary": "Nach der Beschädigung der deutschen Botschaft in Kiew durch eine russische Drohne wirft Wadephul Moskau die bewusste Inkaufnahme von Schäden vor. Der estnische Außenminister droht Russland im Falle eines Angriffs mit der Schließung der Ostsee.",
-          "perspectives": "Die Zeit berichtet über Wadephuls Kritik sowie die Reaktion des russischen Botschafters in Berlin. Die FAZ greift die Aussagen des russischen Botschafters Netschajew zu fehlenden Beweisen sowie die Drohung Estlands auf. Der Spiegel berichtet ebenfalls über die Drohung des estnischen Außenministers, die Ostsee bei einem russischen Angriff abzuriegeln.",
+          "id": "p2",
+          "headline": "Nach Drohnenschäden in Kiew: Berlin sagt Flugabwehr zu",
+          "summary": "Nach schweren russischen Luftangriffen auf Kiew und Drohnenschäden an der deutschen Botschaft hat Berlin den russischen Botschafter einbestellt. Außenminister Wadephul warf Moskau vor, die Schäden bewusst in Kauf genommen zu haben, was Russland bestreitet. Die Bundesregierung kündigte zusätzliche Lieferungen von Flugabwehrraketen an die Ukraine an.",
+          "perspectives": "Während Tagesschau und Spiegel betonen, Wadephul sehe in dem Angriff eine gezielte Inkaufnahme ziviler wie diplomatischer Opfer, verweist die FAZ auf die Reaktion des russischen Botschafters, der jede Beweislage für eine russische Drohne bestreitet. Die FAZ berichtet zudem über scharfe Drohungen des estnischen Außenministers, die Ostsee im Falle einer weiteren Eskalation abzuriegeln.",
           "sources": [
             {
-              "name": "Spiegel",
+              "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/estland-will-ostsee-bei-russischem-angriff-abriegeln-a-f18205c3-4f19-4db0-a3c8-bceec0c3d648"
+              "url": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-deutschland-verstaerkt-nach-drohnenvorfall-hilfe-fuer-ukraine/100274960.html"
             },
             {
               "name": "FAZ",
@@ -73,22 +60,27 @@
               "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russischer-botschafter-wirft-deutschland-eskalationskurs-vor-faz-110683325.html"
             },
             {
-              "name": "Zeit",
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/deutsche-botschaft-kyjiw-drohnenangriff-russland"
+              "url": "https://www.spiegel.de/politik/ukraine-wadephul-kritisiert-russland-nach-beschaedigung-deutscher-botschaft-a-31aa9743-5178-41f9-8fec-1305d9e0cc4e"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html"
             }
           ],
-          "time": "2026-12-03T17:57:27+00:00",
+          "time": "2026-12-03T19:04:50+00:00",
           "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/cf15b976-e143-4928-a027-7f0a5f0869d7_w520_r2.08_fpx32.66_fpy54.99.jpg",
-            "source": "Spiegel"
+            "url": "https://images.handelsblatt.com/UdDpZ8zKY6IG/cover/900/506/0/0/82/82/0.5/0.5/selenskyj-vor-einer-patriot-startrampe.jpg",
+            "source": "Handelsblatt"
           }
         },
         {
-          "id": "p4",
-          "headline": "SPD und Grüne einigen sich auf Gegenkandidatin",
-          "summary": "SPD und Grüne in Sachsen-Anhalt schlagen Petra Grimm-Benne für die Wahl zum Ministerpräsidenten vor. Sie tritt gegen den AfD-Politiker Ulrich Siegmund an.",
-          "perspectives": "Handelsblatt, Tagesschau und Spiegel berichten sachlich über die Einigung auf Grimm-Benne als Gegenkandidatin. Die Zeit verweist zusätzlich auf Kritik aus der CDU, die der Politikerin fehlende lagerübergreifende Strahlkraft vorwirft. Das Handelsblatt bezeichnet Grimm-Benne als Sozialministerin, während der Spiegel sie als Arbeitsministerin nennt.",
+          "id": "p3",
+          "headline": "Sachsen-Anhalt: SPD und Grüne stellen Gegenkandidatin auf",
+          "summary": "Vor der Wahl des Ministerpräsidenten in Sachsen-Anhalt haben sich SPD und Grüne auf Sozialministerin Petra Grimm-Benne als Gegenkandidatin gegen AfD-Kandidat Ulrich Siegmund geeinigt. Aus der CDU regt sich Kritik an diesem Schritt. Zudem klagen die Grünen vor Gericht gegen den Stimmzettel, der keine Nein-Stimme vorsieht.",
+          "perspectives": "Zeit Online hebt hervor, dass CDU-Politiker der SPD-Politikerin fehlende lagerübergreifende Strahlkraft vorhalten. Tagesschau und Spiegel fokussieren sich auf den gemeinsamen Vorstoß von SPD und Grünen, um einen ersten AfD-Regierungschef zu verhindern. Die FAZ widmet sich dagegen vor allem dem Rechtsstreit der Grünen gegen das Wahlverfahren ohne Nein-Option.",
           "sources": [
             {
               "name": "Zeit",
@@ -96,14 +88,14 @@
               "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-kritik-cdu"
             },
             {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/inland/streit-um-den-stimmzettel-vor-ministerpraesidentenwahl-in-sachsen-anhalt-201740642.html"
+            },
+            {
               "name": "Tagesschau",
               "country": "DE",
               "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalts-sozialministerin-soll-gegen-siegmund-antreten/100274911.html"
             },
             {
               "name": "Spiegel",
@@ -118,15 +110,20 @@
           }
         },
         {
-          "id": "p5",
-          "headline": "Internationale Truppe bereitet Einsatz in Gaza vor",
-          "summary": "Eine internationale Stabilisierungstruppe soll in den kommenden 60 Tagen bis zu 500 Soldaten in den Gazastreifen verlegen. Die Einheit soll das Gebiet entmilitarisieren und für Sicherheit sorgen.",
-          "perspectives": "Die Tagesschau verweist auf eine mehr als einjährige Vorbereitungszeit des Einsatzes. Der Guardian beschreibt die US-Militärpläne kritisch als vage formuliert, während der Spiegel betont, dass die Truppe nicht alle im UN-Mandat vorgesehenen Aufgaben erfüllen darf.",
+          "id": "p4",
+          "headline": "Gaza: Internationale Friedenstruppe vor erstem Einsatz",
+          "summary": "Eine internationale Stabilisierungstruppe für den Gazastreifen bereitet sich auf ihren ersten Einsatz vor. Binnen 60 Tagen sollen bis zu 500 Soldaten in das Gebiet verlegt werden, um für Demilitarisierung und Sicherheit zu sorgen. Laut Guardian bringt der Einsatz jedoch keine winterliche Entlastung für die Palästinenser.",
+          "perspectives": "Tagesschau und Spiegel berichten, dass das Mandat hinter früheren Plänen zurückbleibt und die Soldaten nicht alle vorgesehenen Befugnisse erhalten werden. Der Guardian kritisiert, dass der Einsatz von 500 Soldaten keine direkte humanitäre Hilfe gegen die winterliche Notlage bringe. Die FAZ bettet die Vorbereitung der Truppe in die parallel laufenden Versuche einer israelischen Regierungsbildung ein.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
               "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-regierungsbildung-in-israel-steht-offenbar-unmittelbar-bevor-faz-200583539.html"
             },
             {
               "name": "Guardian",
@@ -144,6 +141,39 @@
             "url": "https://images.tagesschau.de/image/7dcda94e-1426-4815-a895-648b00c2df71/AAABoj7NNHg/AAABnSSvrFg/16x9-big/jasper-jeffers-100.jpg?width=1024",
             "source": "Tagesschau"
           }
+        },
+        {
+          "id": "p5",
+          "headline": "Streit in Norwegen: Nobelpreis-Komiteechef verliert Amt",
+          "summary": "Kurz vor der Verleihung des Friedensnobelpreises hat Norwegens regierende Arbeiterpartei den bisherigen Komiteevorsitzenden Jørgen Watne Frydnes abgesetzt und ihm eine zweite Amtszeit verwehrt. Kritiker fürchten um die Unabhängigkeit des Gremiums. US-Präsident Donald Trump wertete die Entscheidung als Beleg für politische Einflussnahme.",
+          "perspectives": "Die NZZ und die New York Times betonen den beispiellosen Charakter des Vorgangs und den drohenden Reputationsschaden für das renommierte Komitee unmittelbar vor der Preisvergabe. Der Guardian und die Zeit heben hervor, dass Donald Trump den Personalwechsel umgehend nutzte, um das Gremium als politisch kontrolliert anzuprangern.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/friedensnobelpreis-donald-trump-joergen-watne-frydnes-norwegen"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/norwegens-arbeiterpartei-loest-eklat-um-nobelkomitee-chef-aus-ld.10082223"
+            }
+          ],
+          "time": "2026-12-03T15:28:35+00:00",
+          "image": {
+            "url": "https://img.zeit.de/politik/ausland/2026-12/friedensnobelpreis-donald-trump-joergen-watne-frydnes-norwegen-foto-1/wide__820x461",
+            "source": "Zeit"
+          }
         }
       ]
     },
@@ -153,42 +183,37 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Nvidia-Chef Huang vor US-Senat unter Druck",
-          "summary": "Nvidia-Chef Jensen Huang musste in einer dreistündigen Senatsanhörung zu illegal nach China gelangten KI-Chips und seiner unangemeldeten Affäre Stellung beziehen.",
-          "perspectives": "Die NZZ berichtet, dass Huang eingeräumt habe, Nvidias Rolle in der Weltpolitik nicht klar begriffen zu haben. Der Spiegel und die BBC heben seine Affäre mit einer mutmaßlichen chinesischen Spionin hervor. Das Handelsblatt verweist zudem darauf, dass US-Präsident Donald Trump von Huang abrückt.",
+          "headline": "KI-Sicherheitsbedenken: Bitcoin bricht zweistellig ein",
+          "summary": "Nach Warnungen vor künftigen KI-Angriffen auf moderne Verschlüsselungsverfahren ist der Kryptomarkt eingebrochen. Laut Zeit Online fiel der Kurs um fast zwölf Prozent, die New York Times berichtet von einem Tiefstand seit mehr als zwei Jahren.",
+          "perspectives": "Zeit Online berichtet von einem Kurssturz um fast zwölf Prozent und nennt Erkenntnisse des KI-Konzerns Anthropic als Auslöser. New York Times und Handelsblatt betonen dagegen die Warnungen von US-Behörden und Geheimdiensten wie der NSA vor Bedrohungen für Verschlüsselungssysteme.",
           "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/technik/it-internet/affaere-jensen-huang-us-senatoren-treiben-nvidia-chef-huang-in-die-ecke/100274938.html"
+              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-warnung-vor-ki-sicherheitsrisiken/100274841.html"
             },
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/nvidia-ceo-jensen-huang-harte-befragung-zu-chip-exporten-in-den-senat-ld.10081065"
-            },
-            {
-              "name": "Spiegel",
+              "name": "Zeit",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48"
+              "url": "https://www.zeit.de/geld/2026-12/bitcoin-absturz-ki-verschluesselung-anthropic"
             }
           ],
-          "time": "2026-12-03T18:30:00+00:00",
+          "time": "2026-12-03T15:02:46+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/BDCCcUdaH6Uz/cover/900/506/0/0/107/106/0.5/0.5/nvidia-chef-huang-beim-bankenausschuss-des-us-senats.jpg",
-            "source": "Handelsblatt"
+            "url": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-nov-biz-promos-bitcoin/2026-nov-biz-promos-bitcoin-mediumSquareAt3X.png",
+            "source": "New York Times"
           }
         },
         {
           "id": "w2",
-          "headline": "UniCredit beantragt Votum gegen Commerzbank-Vorstand",
-          "summary": "Die italienische Großbank UniCredit fordert auf der außerordentlichen Hauptversammlung der Commerzbank ein Misstrauensvotum gegen den gesamten Vorstand. Die Commerzbank kritisierte den Antrag als unnötige Eskalation im Übernahmekampf.",
-          "perspectives": "Die Tagesschau und die FAZ betonen den weiter steigenden Druck der Großbank auf die Führung der Commerzbank. Das Handelsblatt berichtet ergänzend, dass aus Branchenkreisen bereits Gespräche über Aufhebungsverträge laufen sollen.",
+          "headline": "Commerzbank: UniCredit will Misstrauensvotum gegen Vorstand",
+          "summary": "Die italienische Großbank UniCredit verschärft den Druck im Übernahmekampf und will bei einer außerordentlichen Hauptversammlung der Commerzbank ein Misstrauensvotum gegen das gesamte Führungsgremium erzwingen. Die Commerzbank kritisierte das Vorhaben als unnötige Eskalation. Hinter den Kulissen sollen bereits Verhandlungen über Aufhebungsverträge laufen.",
+          "perspectives": "Tagesschau und FAZ berichten über die offizielle Einreichung des Antrags und die Zuspitzung des Übernahmekampfs vor dem Aktionärstreffen. Das Handelsblatt berichtet exklusiv, dass zwischen den Parteien bereits Vorgespräche über Auflösungsverträge für Vorstände geführt werden, während die NZZ den Vorstoß knapp in ihren Wirtschaftsmeldungen zusammenfasst.",
           "sources": [
             {
               "name": "NZZ",
@@ -219,58 +244,63 @@
         },
         {
           "id": "w3",
-          "headline": "Bitcoin-Kurs bricht nach KI-Warnungen ein",
-          "summary": "Sicherheitswarnungen von US-Behörden und Tech-Konzernen bezüglich KI-Gefahren für gängige Verschlüsselungen haben am Kryptomarkt zu Panikverkäufen geführt. Der Kurs des Bitcoin fiel im Handelsverlauf deutlich unter die Marke von 51.000 Dollar.",
-          "perspectives": "Während der Spiegel von einem Kurseinbruch um mehr als elf Prozent und die Zeit von fast zwölf Prozent spricht, beziffert das Handelsblatt den Tagesverlust des Bitcoin auf bis zu 15 Prozent. Die New York Times nennt US-Behörden als Auslöser, während Die Zeit auf Berichte des KI-Konzerns Anthropic verweist.",
+          "headline": "Dunkelflaute treibt deutsche Börsenstrompreise auf Rekordhoch",
+          "summary": "Wegen einer anhaltenden Dunkelflaute mit sehr geringer Wind- und Sonnenstromerzeugung sind die Preise an der Strombörse massiv gestiegen. Am Donnerstagnachmittag kletterte der Großhandelspreis in der Spitze auf fast einen Euro pro Kilowattstunde beziehungsweise fast 1.000 Euro pro Megawattstunde. Endverbraucher mit flexiblen Tarifen sind besonders betroffen.",
+          "perspectives": "Der Spiegel nennt den Großhandelspreis von rund 99,4 Cent pro Kilowattstunde und weist darauf hin, dass ähnlich hohe Niveaus bislang nur bei technischen Störungen erreicht wurden. Die FAZ hebt die Spitzenpreise von fast 1.000 Euro hervor, während die Tagesschau Verbraucher mit dynamischen Tarifen warnt, auf ihren Verbrauch zu achten.",
           "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/geld/2026-12/bitcoin-absturz-ki-verschluesselung-anthropic"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-faellt-auf-zwei-jahres-tief/100274676.html"
-            },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/bitcoin-kurs-bricht-ein-weil-ki-die-verschluesselung-knacken-koennte-a-1eefff8c-17b2-47b7-95ba-a3720c149033"
+              "url": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/dunkelflaute-treibt-strompreis-auf-hoechsten-wert-seit-jahren-accg-201740433.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
             }
           ],
-          "time": "2026-12-03T13:17:00+00:00",
+          "time": "2026-12-03T11:05:25+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-nov-biz-promos-bitcoin/2026-nov-biz-promos-bitcoin-mediumSquareAt3X.png",
-            "source": "New York Times"
+            "url": "https://cdn.prod.www.spiegel.de/images/f6a9cd99-6b23-4d30-90c9-ff8a87b28307_w520_r2.08_fpx64.66_fpy55.jpg",
+            "source": "Spiegel"
           }
         },
         {
           "id": "w4",
-          "headline": "EU verhandelt über Befreiung von E-Auto-Zöllen",
-          "summary": "Ab dem 1. Januar drohen in Großbritannien Zölle in Höhe von zehn Prozent auf europäische Elektroautos. Die EU-Kommission versucht derzeit, diese Regelung abzuwenden, da das Königreich der wichtigste Exportmarkt für europäische E-Fahrzeuge ist.",
-          "perspectives": "Die Zeit gibt an, dass die Briten mehr als ein Drittel aller europäischen Elektroautos kaufen. Das Handelsblatt bestätigt, dass Großbritannien der größte Exportmarkt ist, verweist jedoch vor allem auf die verbleibende kurze Frist bis Januar.",
+          "headline": "UBS-Report: Zahl der Milliardäre weltweit auf neuem Rekordhoch",
+          "summary": "Laut einer Auswertung der Schweizer Großbank UBS gibt es weltweit mittlerweile mehr als 3.000 Milliardäre, die zusammen fast 20 Billionen US-Dollar besitzen. Hauptantrieb für den Vermögensanstieg war vor allem der weltweite KI-Boom. Deutschland stellt mit knapp 200 Milliardären die meisten Superreichen in Europa.",
+          "perspectives": "Die NZZ hebt hervor, dass im vergangenen Jahr 383 Milliardäre hinzukamen, und unterscheidet zwischen den USA, wo Technologiegründer dominieren, und Europa mit überwiegend vererbten Vermögen. BBC und Tagesschau betonen das Rekord-Gesamtvermögen von nahezu 20 Billionen Dollar, während der Spiegel Deutschlands Spitzenplatz innerhalb Europas unterstreicht.",
           "sources": [
             {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit"
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
             },
             {
-              "name": "Handelsblatt",
+              "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/brexit-folge-eu-kommission-will-britische-zoelle-auf-e-autos-abwenden/100274945.html"
+              "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/wirtschaft/383-neue-milliardaere-in-einem-jahr-der-ki-boom-fuehrt-zu-einem-rekord-an-superreichen-ld.10081166"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/milliardaere-zahl-steigt-auf-rekordhoch-deutschland-ist-spitzenreiter-in-europa-a-ed0970ff-3fea-4406-b93b-fab2041bce5a"
             }
           ],
-          "time": "2026-12-04T00:55:22+00:00",
+          "time": "2026-12-03T11:42:00+00:00",
           "image": {
-            "url": "https://img.zeit.de/wirtschaft/2026-12/exportzoelle-e-autos-grossbritannien-eu-kommission-brexit-foto-1/wide__820x461",
-            "source": "Zeit"
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+            "source": "BBC"
           }
         }
       ]
@@ -279,43 +309,23 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Bürokratie-Meldeportal: Meldeportal: 31.000 bürokratische Ärgernisse, aber kaum Folgen",
-      "source": "Handelsblatt",
+      "headline": "Venezuela: Oppositionspolitiker Edmundo González ist wieder in Venezuela",
+      "source": "Zeit",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/buerokratie-meldeportal-31.000-buerokratische-aergernisse-aber-kaum-folgen/100274072.html",
-      "time": "2026-12-04T03:00:20+00:00",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/edmundo-gonzalez-venezuela-nicolas-maduro-exil-spanien",
+      "time": "2026-12-04T03:19:54+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/K0BkklXnnEob/cover/900/506/0/0/197/198/0.5/0.5/archiv-26.06.2026-berlin-in-schoeneberger-rathaus-weist-ein-schild-auf-das-buergeramt-mit-standesa.jpg"
+      "image": "https://img.zeit.de/politik/ausland/2026-12/edmundo-gonzalez-venezuela-nicolas-maduro-exil-spanien-foto-1/wide__820x461"
     },
     {
       "section": "wirtschaft",
-      "headline": "Frührente unter Druck: Was der Kompromiss zur „Rente mit 63“ kostet",
-      "source": "FAZ",
+      "headline": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
+      "source": "Zeit",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/rente-mit-63-kompromiss-kostet-die-rentenversicherung-dreimal-mehr-201740494.html",
-      "time": "2026-12-03T20:29:47+00:00",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
+      "time": "2026-12-04T03:27:42+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/3a1a51d253e7/w6000h3375x0y313/202612/06f17f58-2483-4837-af5b-e0002d50d682/alexander-schweitzer-spd.webp"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
-      "time": "2026-12-03T16:41:49+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/312bcbc8-69c2-4a9f-98c6-2aec63f82bbc/AAABojxo-Hw/AAABnSSvrFg/16x9-big/luxusyachten-monaco-100.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Strompreis steigt auf Rekordhoch",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
-      "time": "2026-12-03T11:05:25+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/0123d509-4f6a-4abe-a7ae-d7d4fc60a135/AAABnXbc5sE/AAABnSSvrFg/16x9-big/stromzaehler-134.jpg?width=1024"
+      "image": "https://img.zeit.de/wirtschaft/2026-12/exportzoelle-e-autos-grossbritannien-eu-kommission-brexit-foto-1/wide__820x461"
     },
     {
       "section": "wirtschaft",
@@ -329,33 +339,33 @@
     },
     {
       "section": "politik",
-      "headline": "Egon Krenz: Russischer Freundschaftsorden für den letzten DDR-Staatschef",
-      "source": "FAZ",
+      "headline": "Pedro Sánchez: Polizei in Spanien fordert Ermittlungen gegen abgewählten Regierungschef",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/kremlchef-putin-verleiht-egon-krenz-den-russischen-freundschaftsorden-201743073.html",
-      "time": "2026-12-03T21:33:07+00:00",
+      "url": "https://www.spiegel.de/ausland/pedro-sanchez-polizei-in-spanien-fordert-ermittlungen-gegen-abgewaehlten-regierungschef-a-a6fdc6fd-2645-4e03-8d5d-8a7348d16050",
+      "time": "2026-12-03T08:40:00+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/9e2524302ebc/w4397h2473x0y128/202612/dee5f263-499d-4749-88b1-02f41c4e117e/der-89-jaehrige-krenz-war-1989.webp"
+      "image": "https://cdn.prod.www.spiegel.de/images/2355063f-c264-48f4-9c0f-39e1b307a4bd_w520_r2.08_fpx47.31_fpy46.94.jpg"
     },
     {
       "section": "politik",
-      "headline": "USA: Gericht in Washington stoppt Sportverbot für Transmädchen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/maedchen-schulsport-washington-transgender-gesetz",
-      "time": "2026-12-04T02:20:31+00:00",
+      "headline": "Indien vergrössert sein Parlament deutlich, damit die Männer trotz Frauenquote ihre Sitze behalten können",
+      "source": "NZZ",
+      "country": "CH",
+      "url": "https://www.nzz.ch/international/indiens-parlament-soll-groesser-werden-damit-die-maenner-trotz-neuer-frauenquote-ihre-sitze-behalten-koennen-ld.10079622",
+      "time": "2026-12-03T14:27:40+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/maedchen-schulsport-washington-transgender-gesetz-foto-1/wide__820x461"
+      "image": "https://img-msp-prod.nzz.ch/2026/11/30/881e388c-a821-45f4-9c94-b6540476ff09.jpg?width=900&height=900&fit=bounds"
     },
     {
       "section": "politik",
-      "headline": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine",
-      "source": "Tagesschau",
+      "headline": "Himalaja: Nepal erklärt drei Monate nach Sturzflut fast 4000 Vermisste für tot",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html",
-      "time": "2026-12-03T15:23:11+00:00",
+      "url": "https://www.spiegel.de/ausland/himalaja-nepal-erklaert-drei-monate-nach-sturzflut-fast-4000-vermisste-fuer-tot-a-b36ca9a9-ba13-4183-b208-1d2c7dee35fc",
+      "time": "2026-12-03T09:50:00+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/6ef0534d-fc9b-4e78-bc70-9f0b2a6d569a/AAABoj0ECTs/AAABnSSvrFg/16x9-big/linnemann-226.jpg?width=1024"
+      "image": "https://cdn.prod.www.spiegel.de/images/429624e5-33d2-4359-83b5-dbe1690beee5_w520_r2.08_fpx48.67_fpy45.jpg"
     },
     {
       "section": "politik",
@@ -369,63 +379,43 @@
     },
     {
       "section": "politik",
-      "headline": "New York City to ban fast e-bikes after fatal crashes",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
-      "time": "2026-12-04T00:19:25+00:00",
+      "headline": "Donald Trump genehmigt US-Militärhilfen an Syrien",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/donald-trump-genehmigt-us-militaerhilfen-an-syrien-a-73e5a18c-a50c-4111-9bbd-156c3a28f939",
+      "time": "2026-12-03T06:24:00+00:00",
       "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0671/live/a9b7dad0-ef65-11f1-8d3a-df41663ad6e4.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/a7e7f0c4-1d2c-4e7e-a3e0-73e26f60fc32_w520_r2.08_fpx61.09_fpy49.99.jpg"
     },
     {
       "section": "politik",
-      "headline": "Syrian navy chief and military officers killed in Saudi Arabia",
-      "source": "Financial Times",
-      "country": "UK",
-      "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
-      "time": "2026-12-03T18:57:27+00:00",
+      "headline": "EU-Migrationspolitik: Deutschland will erneut kaum Asylbewerber über EU-Verteilung aufnehmen",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/2026-12/eu-asylverteilung-deutschland-2027-bundesregierung",
+      "time": "2026-12-03T18:00:44+00:00",
       "opinion": false,
-      "image": null
+      "image": "https://img.zeit.de/politik/2026-12/eu-asylverteilung-deutschland-2027-bundesregierung-foto-1/wide__820x461"
     },
     {
       "section": "politik",
-      "headline": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-      "time": "2026-12-04T03:04:00+00:00",
+      "headline": "Parlamentswahlen: Demokraten im Repräsentantenhaus so stark wie zuletzt 1990",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/parlamentswahlen-demokraten-im-repraesentantenhaus-so-stark-wie-zuletzt-1990/100274950.html",
+      "time": "2026-12-04T02:48:42+00:00",
       "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/fe8e90921e63cd5b1b1a0c56014f33b0aebdf808/100_0_2801_2242/master/2801.jpg?width=700&quality=85&auto=format&fit=max&s=8e398d20d8ba6482ce2877c5a519b769"
+      "image": "https://images.handelsblatt.com/im9anRRppLLN/cover/900/506/0/0/103/102/0.5/0.5/kapitol.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Finanzaufsicht: Bafin billigt Prospekt für israelische Staatsanleihen",
-      "source": "Handelsblatt",
+      "headline": "Streit über EEG und Netzpaket: Energie-Chaostage in der Union",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/finanzaufsicht-bafin-billigt-prospekt-fuer-israelische-staatsanleihen/100274705.html",
-      "time": "2026-12-03T13:48:33+00:00",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f",
+      "time": "2026-12-03T20:25:00+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/7smTD1KKPLpS/cover/900/506/0/0/111/111/0.5/0.5/bafin.jpeg"
-    },
-    {
-      "section": "politik",
-      "headline": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
-      "time": "2026-12-03T11:35:05+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/a3348195-8f81-4b00-bffe-95e1e8ba4d8d/AAABojtcG3w/AAABnSSvrFg/16x9-big/nepal-sturzflut-122.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "E-Autobauer: Tesla droht wegen Rassismus-Vorwürfen Millionen-Strafe in den USA",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/e-autobauer-tesla-droht-wegen-rassismus-vorwuerfen-millionen-strafe-in-den-usa/100274925.html",
-      "time": "2026-12-03T20:33:15+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/dpzitw5s-7Ne/cover/900/506/0/0/133/133/0.5/0.5/this-photo-shows-the-tesla-plant-tuesday-may-12-2020-in-fremont-calif.-tesla-ceo-elon-musk-has-e.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/42247f4e-b69b-4ae7-8d12-daca75143128_w520_r2.08_fpx42_fpy45.jpg"
     },
     {
       "section": "wirtschaft",
@@ -439,6 +429,76 @@
     },
     {
       "section": "politik",
+      "headline": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
+      "time": "2026-12-03T09:11:48+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/88e443e6-ce65-4c18-87c7-7b5f587635a0/AAABojrUf3Y/AAABnSSvrFg/16x9-big/epstein-gesetz-100.jpg?width=1024"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Robotaxis: Musk: Tesla sollen 2027 überall autonom fahren können",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/technik/it-internet/robotaxis-musk-tesla-sollen-2027-ueberall-autonom-fahren-koennen/100274971.html",
+      "time": "2026-12-04T03:50:19+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/E0dsABX8PEVy/cover/900/506/0/0/107/106/0.5/0.5/tesla-cybercab.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Bafin genehmigt Vertrieb israelischer Staatsanleihen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/wirtschaft/bafin-genehmigt-vertrieb-israelischer-staatsanleihen-a-aeb26f39-4741-4a8d-a535-754616768832",
+      "time": "2026-12-03T14:42:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/b68eaacf-2f76-4a80-856d-36193e7e6af5_w520_r2.08_fpx33.81_fpy48.97.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html",
+      "time": "2026-12-03T15:23:11+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/6ef0534d-fc9b-4e78-bc70-9f0b2a6d569a/AAABoj0ECTs/AAABnSSvrFg/16x9-big/linnemann-226.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "time": "2026-12-03T13:55:56+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=700&quality=85&auto=format&fit=max&s=d175a7fb8c675293e23f80287b33d0c1"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Zwei Todesfälle: Ford ruft 700.000 Autos in den USA zurück",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/ford-ruft-in-den-usa-700-000-bronco-suv-zurueck-accg-201740125.html",
+      "time": "2026-12-03T08:24:42+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/188a94f06941/w5500h3094x0y235/202612/ecef32f6-1a1c-4274-93ee-f88302311bcf/ein-ford-bronco-sport-auf.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "China seeks to regulate relationships between humans and robots",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+      "time": "2026-12-03T18:53:03+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+    },
+    {
+      "section": "politik",
       "headline": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
       "source": "Tagesschau",
       "country": "DE",
@@ -446,36 +506,6 @@
       "time": "2026-12-03T06:26:18+00:00",
       "opinion": false,
       "image": "https://images.tagesschau.de/image/c8896b43-45b9-46d9-8cfe-f10a2f01ae68/AAABojqAvTA/AAABnSSvrFg/16x9-big/digitaler-fahrzeugschein-104.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Indien vergrössert sein Parlament deutlich, damit die Männer trotz Frauenquote ihre Sitze behalten können",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/international/indiens-parlament-soll-groesser-werden-damit-die-maenner-trotz-neuer-frauenquote-ihre-sitze-behalten-koennen-ld.10079622",
-      "time": "2026-12-03T14:27:40+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/11/30/881e388c-a821-45f4-9c94-b6540476ff09.jpg?width=900&height=900&fit=bounds"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Börse: KI-Firma Anthropic rückt in Nasdaq 100 auf",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-ki-firma-anthropic-rueckt-in-nasdaq-100-auf/100274952.html",
-      "time": "2026-12-04T03:10:58+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/rO9-NkB4HROA/cover/900/506/0/0/0/303/0.5/0.5/dario-amodei-beim-anthropic-boersengang.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Private Krankenversicherung: Gestiegene Leistungsausgaben: Mehr als jeder zweite Privatversicherte muss 2027 deutlich mehr zahlen",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/pkv-mehr-als-jeder-zweite-privatversicherte-muss-2027-deutlich-mehr-zahlen/100274029.html",
-      "time": "2026-12-04T03:00:17+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/M-I0CHIfyAiF/cover/900/506/0/0/74/551/0.5/0.5/middle-aged-senior-frau-sitzen-mit-laptop-und-papier-dokument-pensive-aeltere-reife-dame-lesen-papie.jpg"
     }
   ]
 }
