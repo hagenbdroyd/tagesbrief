@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T05:11:32+01:00",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:11:34+01:00",
   "notice": null,
   "aiModel": "gemini-3.8-flash",
-  "push": "US-Kampfjet stürzt bei Hormus ab – Pilot gerettet, Ursache unklar",
+  "push": "Erste US-Militärhinrichtung seit Jahrzehnten: Attentäter Hasan erschossen",
   "breaking": [],
   "sections": [
     {
@@ -12,19 +12,151 @@
       "items": [
         {
           "id": "p1",
-          "headline": "US-Kampfjet stürzt nahe Straße von Hormus ab",
-          "summary": "Ein US-Kampfflugzeug vom Typ F-16 ist nahe der Straße von Hormus abgestürzt. Laut Donald Trump und US-Behörden überlebte der Pilot und konnte gerettet werden. Die genaue Absturzursache – etwa feindliches Feuer oder ein Defekt – ist bislang unklar.",
-          "perspectives": "Der Spiegel berichtet, dass der Pilot von einer Wasserdrohne gerettet wurde, während die New York Times hervorhebt, dass er weniger als eine Stunde im Wasser trieb. Die Tagesschau betont die Ungewissheit, ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelte. Die New York Times verweist zudem explizit auf die Frage eines iranischen Raketentreffers.",
+          "headline": "Erste US-Militärhinrichtung seit 1961 an Fort-Hood-Attentäter",
+          "summary": "In den USA ist der Attentäter von Fort Hood, Nidal Hasan, durch ein Erschießungskommando hingerichtet worden. Er hatte 2009 auf dem US-Militärstützpunkt in Texas 13 Menschen erschossen. Es ist die erste Hinrichtung durch das US-Militär seit Jahrzehnten.",
+          "perspectives": "FAZ und BBC nennen unterschiedliche Vergleichsdaten: Laut FAZ wählte das Militär diese Exekutionsform erstmals seit 1945, während BBC von der ersten Militärhinrichtung seit 1961 spricht. New York Times berichtet über die Hinrichtung Hasans durch ein Erschießungskommando in Texas. Zeit zitiert US-Präsident Trump, der die Hinrichtung als Akt der Gerechtigkeit bezeichnete, sowie Hasans Pflichtverteidiger, der Trump eine Aushöhlung des Rechtsstaates vorwarf.",
           "sources": [
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
+              "url": "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-usa-erschliessungskommando-donald-trump"
             },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+              "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/fort-hood-attentaeter-hingerichtet-201747974.html"
+            }
+          ],
+          "time": "2026-12-05T19:27:40+00:00",
+          "image": {
+            "url": "https://img.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-usa-erschliessungskommando-donald-trump-foto-1/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "p2",
+          "headline": "Sachsen-Anhalt: CDU wählt Sepp Müller nach Wahldebakel zum Landeschef",
+          "summary": "Drei Monate nach der Niederlage bei der Landtagswahl in Sachsen-Anhalt hat die CDU Sepp Müller zum neuen Landesvorsitzenden gewählt. Im Vorfeld der anstehenden Wahl des Ministerpräsidenten warnte die CDU-Spitze vor Stimmen für AfD-Kandidat Ulrich Siegmund. Bei einer Wahl Siegmunds droht der Bruch der Landeskoalition mit der SPD.",
+          "perspectives": "Zeit berichtet über die strikten Warnungen von CDU-Generalsekretärin Hoppermann an die Landtagsabgeordneten, während Tagesschau die Wahl als Bewährungsprobe für die Fraktion bezeichnet. Spiegel stellt die parteiinternen Spannungen in den Vordergrund, unter denen Müller sich nur mit Mühe durchgesetzt habe und sogar die Abwahl von Bundeschef Merz verlangt worden sei. Handelsblatt hebt die Sorge vor einem drohenden Koalitionsbruch durch die SPD hervor.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd/100275345.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-ulrich-siegmund-ministerpraesident-karin-prien-cdu"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/politik/deutschland/sepp-mueller-neuer-cdu-chef-in-sachsen-anhalt-kann-er-seine-partei-retten-a-b9b42a01-248f-4ddc-b59c-088657d468d4"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
+            }
+          ],
+          "time": "2026-12-05T14:08:03+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/AXRFWaL8jdmq/cover/900/506/0/0/213/395/0.5/0.5/deutscher-bundestag-111.-plenarsitzung-generaldebatte-bundeskanzler-friedrich-merz-cdu-und-finanzm.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "p3",
+          "headline": "Pakistan: Acht Tote bei Angriff auf Kupfermine in Belutschistan",
+          "summary": "In der pakistanischen Provinz Belutschistan haben bewaffnete Angreifer ein Camp des Bergbauprojekts Reko Diq gestürmt und Geiseln genommen. Sicherheitskräfte beendeten die Geiselnahme; dabei wurden acht Arbeiter getötet, darunter drei Ausländer. Pakistan wirft dem Nachbarland Indien vor, hinter dem Überfall zu stecken.",
+          "perspectives": "Deutsche Welle nennt als Nationalitäten der getöteten Ausländer zwei Australier und einen Südafrikaner und meldet zudem den Tod eines Soldaten sowie der sieben Angreifer. Guardian berichtet über die Verurteilung des Angriffs durch Australiens Premierminister Albanese. New York Times betont, dass das Minenprojekt zur Hälfte einem kanadischen Unternehmen gehört. Tagesschau verweist auf den Vorwurf Pakistans gegen Indien.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+            },
+            {
+              "name": "Deutsche Welle",
+              "country": "DE",
+              "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501"
+            }
+          ],
+          "time": "2026-12-05T20:01:00+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/4003fab3-dfdf-41b9-a2d1-0a65c71dada0/AAABoklO_Xo/AAABnSSvrFg/16x9-big/pakistan-soldaten-104.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Parteitag der Grünen: Führungsspitze im Amt bestätigt",
+          "summary": "Franziska Brantner und Felix Banaszak sind auf dem Bundesparteitag der Grünen als Parteivorsitzende wiedergewählt worden. Die Partei beschloss zudem die Forderung nach einer Vermögensteuer ab 100 Millionen Euro. Dabei setzte sich die Grüne Jugend gegen einen moderateren Kurs der Parteiführung durch.",
+          "perspectives": "FAZ nennt detaillierte Ergebnisse von rund 80 und 82 Prozent der Delegiertenstimmen für die Vorsitzenden. Spiegel stellt die Niederlage des Parteivorstands gegen die Grüne Jugend bei der Vermögensteuer in den Vordergrund, während Zeit über die Wiederwahl der Parteispitze für zwei weitere Jahre berichtet. Handelsblatt verweist ergänzend auf Beschlüsse für Krisen-Preisdeckel bei Nahrung und Energie.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-gruene-bestaetigen-banaszak-und-brantner-an-der-parteispitze-faz-110093143.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/politik/deutschland/berlin-gruene-jugend-setzt-hoehere-vermoegensteuer-gegen-parteispitze-durch-a-2474a4ca-ecb7-46c4-a49b-4d2cd7ceb0c0"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-gruene-wollen-krisen-preisdeckel-und-vermoegenssteuer/100273880.html"
+            }
+          ],
+          "time": "2026-12-05T16:57:50+00:00",
+          "image": {
+            "url": "https://img.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe-foto-1/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "US-Kampfjet stürzt bei Straße von Hormus ab – Pilot gerettet",
+          "summary": "In der Straße von Hormus ist ein amerikanischer F-16-Kampfjet abgestürzt. Der Pilot konnte gerettet werden. Das US-Militär untersucht die Absturzursache, wobei auch Eigenbeschuss durch ein anderes US-Flugzeug geprüft wird.",
+          "perspectives": "NZZ und Tagesschau berichten übereinstimmend, dass die iranische Armee von Eigenbeschuss spreche; NZZ meldet zudem, dass iranische Medien eine vorherige Abschussmeldung zurückgezogen hätten. New York Times nennt ein anderes US-Flugzeug als führende Theorie der Ermittler. BBC zitiert US-Präsident Trump mit den Worten, der Pilot sei wohlauf und niemand wisse bisher genau, was geschehen sei.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
             },
             {
               "name": "Tagesschau",
@@ -32,175 +164,15 @@
               "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
             },
             {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/us-kampfjet-f-16-nahe-strasse-von-hormus-abgestuerzt-pilot-wohlauf-a-6a1b65a5-a148-4bd6-b8ae-50dc2bc7156c"
-            }
-          ],
-          "time": "2026-12-05T01:07:00+00:00",
-          "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/iran-strasse-von-hormus-f16-kampfjet-absturz-bild-2/wide__820x461",
-            "source": "Zeit"
-          }
-        },
-        {
-          "id": "p2",
-          "headline": "Fünf Tote nach Explosion in russischer Atomanlage",
-          "summary": "Bei einem Brand und einer Explosion im russischen Atomforschungszentrum Sarow sind fünf Menschen getötet worden. Behörden erklärten, der Zwischenfall habe sich in einem nicht-nuklearen Produktionsbereich ereignet und stelle keine Gefahr dar. Beobachter und Aktivisten bezweifeln die offiziellen Beschwichtigungen.",
-          "perspectives": "Laut BBC versicherten Notfallbehörden, es gebe keine Bedrohung, während Politico Europe den Kreml mit der Aussage zitiert, alles sei unter Kontrolle. Tagesschau und Deutsche Welle stellen demgegenüber offene Fragen und Zweifel von Experten an der Glaubwürdigkeit heraus. Die Deutsche Welle betont zudem, dass der Vorfall laut Fachleuten nicht mit Tschernobyl vergleichbar sei.",
-          "sources": [
-            {
-              "name": "Deutsche Welle",
-              "country": "DE",
-              "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
-            },
-            {
-              "name": "Politico Europe",
-              "country": "EU",
-              "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/"
-            }
-          ],
-          "time": "2026-12-04T18:13:57+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/eb1f0a78-c920-4cf0-9be4-857258d0648e/AAABokD-nqI/AAABnSSvrFg/16x9-big/satellitenbild-sarow-100.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "Ex-Trump-Berater John Bolton zu sechs Monaten Haft verurteilt",
-          "summary": "Ein US-Bundesgericht hat den früheren Nationalen Sicherheitsberater John Bolton zu sechs Monaten Gefängnis verurteilt. Er hatte unbefugt vertrauliche Notizen über Regierungsgespräche an Angehörige weitergegeben. Das Urteil besiegelt den juristischen Absturz des einstigen Top-Beraters.",
-          "perspectives": "Die Financial Times berichtet als einzige Quelle in dieser Auswahl, dass das US-Justizministerium eine fünfjährige Haftstrafe gefordert hatte. Die NZZ hebt hervor, dass Bolton sich vor Gericht reumütig zeigte und so der Höchststrafe entging. Die New York Times hebt vor allem Boltons tiefen Fall und seinen früheren Bruch mit Donald Trump hervor, während die BBC die Weitergabe von Tagebucheinträgen an seine Familie schildert.",
-          "sources": [
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
-            },
-            {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/international/ehemaliger-trump-berater-john-bolton-zu-sechs-monaten-haft-verurteilt-ld.10083575"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1"
+              "url": "https://www.nzz.ch/international/iran-krieg-bahrain-geraet-erneut-unter-iranischen-beschuss-ld.10021246"
             }
           ],
-          "time": "2026-12-04T18:36:42+00:00",
+          "time": "2026-12-05T09:26:08+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
-            "source": "BBC"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Supreme Court billigt Militärhinrichtung für Fort-Hood-Attentäter",
-          "summary": "Der US-Supreme-Court hat den Eilantrag des Fort-Hood-Attentäters Nidal Hasan abgewiesen und dessen Exekution freigegeben. Hasan soll am Samstag von einem Erschießungskommando getötet werden. Er hatte 2009 auf einem texanischen Militärstützpunkt 13 Menschen erschossen.",
-          "perspectives": "Handelsblatt und Spiegel betonen übereinstimmend, dass es sich um die erste Hinrichtung durch die US-Armee seit 65 Jahren handelt. BBC und Tagesschau schildern Hasans bis zuletzt unternommene juristische Versuche, das Erschießungskommando abzuwenden. Alle Quellen stellen die Vorgänge und den geplanten Ablauf übereinstimmend sachlich dar.",
-          "sources": [
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/todesstrafe-fuer-massaker-erstmals-seit-65-jahren-militaerhinrichtung-in-usa-steht-an/100275254.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/fort-hood-attentaeter-supreme-court-erlaubt-hinrichtung-von-nidal-hasan-a-b68b74e6-b28d-4544-bc01-77178176a312"
-            }
-          ],
-          "time": "2026-12-04T20:17:00+00:00",
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-            "source": "BBC"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Gegenkandidatur gegen AfD-Bewerber in Sachsen-Anhalt",
-          "summary": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt schlagen SPD und Grüne Sozialministerin Petra Grimm-Benne vor. Sie tritt gegen den AfD-Politiker Ulrich Siegmund an, um einen Wahlsieg der AfD zu verhindern. Das Bündnis Sahra Wagenknecht und Teile der CDU lehnen die Personalie jedoch ab.",
-          "perspectives": "Die FAZ thematisiert vor allem die Frage, ob sich die SPD mit dem Schritt bereits von der Koalition verabschiedet hat. Tagesschau und Spiegel stellen Grimm-Bennes Antreten gegen den rechtsextremen Bewerber heraus, wobei die Tagesschau ihren Appell an die demokratische Mitte sowie die Ablehnung durch BSW und Teile der CDU hervorhebt.",
-          "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/inland/wie-die-moegliche-wahl-von-ulrich-siegmund-schwarz-rot-spaltet-201742380.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sozialministerin-grimm-benne-tritt-gegen-afd-mann-siegmund-an-a-0235764e-68f1-4e65-ae9a-d25aae42e3e8"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html"
-            }
-          ],
-          "time": "2026-12-04T13:55:14+00:00",
-          "image": {
-            "url": "https://media0.faz.net/image/bab719c39ba8/w6000h3375x0y189/202612/cf4cff2b-a7f6-4dfc-b75a-375a2527e444/wann-wird-die-arbeit-der.webp",
-            "source": "FAZ"
-          }
-        },
-        {
-          "id": "p6",
-          "headline": "London und Paris weisen russische Fälschungsvorwürfe zurück",
-          "summary": "Großbritannien und Frankreich haben angebliche Gesprächsprotokolle zwischen Andy Burnham und Emmanuel Macron als Fälschung zurückgewiesen. Moskau hatte behauptet, die Staaten planten die Einnahme russischen Territoriums. London und Paris sprachen von einer plumpen Desinformation des Kremls.",
-          "perspectives": "Die Financial Times hebt hervor, dass Moskau die Botschafter einbestellte und mit Vergeltung drohte; die BBC berichtet ebenfalls über die Einbestellung. BBC und FAZ heben den Vorwurf hervor, Russland habe einen „neuen Tiefpunkt“ erreicht, während der Guardian von „plumper Desinformation“ spricht. Die FAZ betont zudem, dass der Kreml laut London und Paris von Friedensbemühungen ablenken wolle.",
-          "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-london-und-paris-sprechen-nach-mutmasslichem-fake-telefonat-von-neuem-tiefpunkt-faz-110683325.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1"
-            }
-          ],
-          "time": "2026-12-04T17:04:25+00:00",
-          "image": {
-            "url": "https://media0.faz.net/image/7c3ccab9bc61/w3000h1687x0y0/202609/43601.0.2502113385/andy-burnham-und-emmanuel.webp",
-            "source": "FAZ"
+            "url": "https://static01.nyt.com/images/2026/12/05/multimedia/05DC-PILOT-htcl/05DC-PILOT-htcl-mediumSquareAt3X.jpg",
+            "source": "New York Times"
           }
         }
       ]
@@ -211,75 +183,47 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Nvidia verschiebt Quartalsbericht wegen Kontrollschwächen",
-          "summary": "Der Chiphersteller Nvidia muss die Vorlage seines Quartalsberichts wegen Mängeln in der Finanzkontrolle verschieben. Auslöser sind Untersuchungen rund um Vorstandschef Jensen Huang und mutmaßliche Verstöße gegen US-Exportauflagen.",
-          "perspectives": "Das Handelsblatt berichtet konkret, dass Nvidia eine Verletzung von US-Exportauflagen bei Lieferungen in Taiwan prüft und eine fünftägige Nachfrist nutzen will. Die Financial Times betont, dass ein unpassender Führungston an der Spitze Zweifel an der Berichterstattung nährt. Die FAZ hebt hervor, dass das Unternehmen die Kontrollschwächen direkt mit privaten Affären Huangs verknüpft.",
+          "headline": "Mercedes-Benz sichert deutsche Werke gegen Mehrarbeit der Belegschaft",
+          "summary": "Mercedes-Benz und die Arbeitnehmerseite haben sich auf ein Sparpaket geeinigt. Um Werksschließungen in Deutschland abzuwenden, wird die Wochenarbeitszeit der Beschäftigten vorübergehend ohne Lohnausgleich von 35 auf 37,5 Stunden erhöht. Damit endet ein monatelanger Konflikt.",
+          "perspectives": "Handelsblatt und Spiegel betonen, dass mit der Einigung die tarifliche 35-Stunden-Woche vorübergehend geopfert werde. Bei der Dauer des Streits weichen die Angaben ab: Während Tagesschau von Streit 'seit Wochen' spricht, tobt der Konflikt laut Spiegel 'seit Monaten'. Financial Times hebt eine Investitionszusage des Autobauers von sieben Milliarden Euro in Fahrzeug- und Komponentenwerke hervor, die in den deutschen Medienberichten unerwähnt bleibt. Tagesschau stellt die zuvor geäußerten Ängste der Belegschaft vor Standortschließungen in den Fokus.",
           "sources": [
             {
               "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1"
+              "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/autobranche-mercedes-verabschiedet-sich-voruebergehend-von-der-35-stunden-woche/100275302.html"
             },
             {
-              "name": "FAZ",
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-gibt-erhebliche-schwaechen-in-interner-kontrolle-zu-accg-201746756.html"
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae"
             }
           ],
-          "time": "2026-12-05T00:23:15+00:00",
+          "time": "2026-12-05T16:40:00+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/6ZywXY0a06j9/cover/900/506/0/0/244/244/0.5/0.5/imago-images-0887652477.jpg",
-            "source": "Handelsblatt"
+            "url": "https://images.tagesschau.de/image/54a01eb4-b336-4d73-8b88-51df854cc8b9/AAABoK5E5BE/AAABnSSvrFg/16x9-big/mercedes-230.jpg?width=1024",
+            "source": "Tagesschau"
           }
         },
         {
           "id": "w2",
-          "headline": "US-Arbeitsmarkt verzeichnet unerwarteten Stellenabbau",
-          "summary": "In den USA sind im November überraschend 6.000 Arbeitsplätze außerhalb der Landwirtschaft weggefallen. Ökonomen hatten im Vorfeld mit einem Stellenaufbau von etwa 90.000 Jobs gerechnet. Die Daten dämpfen die Konjunkturerwartungen vor der anstehenden Zinsentscheidung der Notenbank.",
-          "perspectives": "Handelsblatt, Guardian und Financial Times heben übereinstimmend den unerwarteten Verlust von 6.000 Jobs hervor; die konkrete Markterwartung von plus 90.000 neuen Stellen nennt dabei das Handelsblatt. Der Guardian berichtet exklusiv über deutliche Abwärtskorrekturen der Vormonate um 78.000 Stellen. Die New York Times stellt heraus, dass die Arbeitslosenquote trotz Stellenabbau sank, weil das Arbeitskräfteangebot schrumpfte.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-wall-street-experte-koch-us-arbeitsmarkt-unerwartet-schwach/100275199.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
-            }
-          ],
-          "time": "2026-12-04T13:41:07+00:00",
-          "image": {
-            "url": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
-            "source": "New York Times"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "Bitcoin stürzt nach KI-Verschlüsselungssorgen ab",
-          "summary": "Der Kurs des Bitcoin ist drastisch eingebrochen und verzeichnete erhebliche Verluste. Auslöser waren Berichte und Warnungen, wonach künftige KI-Technologien gängige kryptografische Schutzverfahren aushebeln könnten. Die Furcht vor einer Entwertung digitaler Vermögenswerte führte zu Panikverkäufen.",
-          "perspectives": "Bei den Kurstiefs nennen die Medien unterschiedliche Schwellen: Das Handelsblatt berichtet von einem zwischenzeitlichen Fall unter 43.000 Dollar, die Zeit meldet einen Rutsch unter 45.000 Dollar, während die Financial Times den Fall unter 50.000 Dollar hervorhebt. Die New York Times verweist im Unterschied zu europäischen Medien darauf, dass Warnungen von US-Bundesbehörden den Kurssturz befeuert haben.",
+          "headline": "Bitcoin-Einbruch: Sorgen vor KI-Risiken belasten Kryptomarkt",
+          "summary": "Der Kurs des Bitcoin ist stark eingebrochen und zeitweise unter 42.000 US-Dollar gefallen. Auslöser sind Befürchtungen, Fortschritte in der Künstlichen Intelligenz könnten die kryptografische Sicherheit der Digitalwährung untergraben. Große Branchenakteure suchen nun nach Abwehrmaßnahmen.",
+          "perspectives": "Financial Times berichtet über ein Absacken unter 42.000 Dollar, während Handelsblatt meldet, der Kurs sei zeitweise sogar unter 41.000 Dollar gefallen. Zeit spricht von einem Kursverlust von 25 Prozent innerhalb einer Woche, Spiegel hingegen von einem Minus von zwei Dritteln binnen eines Jahres. Spiegel erwähnt zudem, dass die Kryptobörse Binance gegensteuern will.",
           "sources": [
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/geld/2026-12/bitcoin-kurs-absturz-faellt-angst-verschluesselung-ki"
+              "url": "https://www.zeit.de/geld/2026-12/bitcoin-kurs-absturz-krise-ki-sicherheit"
             },
             {
               "name": "Financial Times",
@@ -292,48 +236,66 @@
               "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html"
             },
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/bitcoin-kurs-rauscht-noch-weiter-in-die-tiefe-a-e17252b0-2979-4ea0-b979-ff6ef84b47f2"
             }
           ],
-          "time": "2026-12-04T09:34:51+00:00",
+          "time": "2026-12-05T10:03:00+00:00",
           "image": {
-            "url": "https://img.zeit.de/geld/2026-12/bitcoin-kurs-absturz-panikwelle-verschluesselung-ki-foto-1/wide__820x461",
+            "url": "https://img.zeit.de/wirtschaft/geldanlage/2026-12/bitcoin-kurs-absturz-krise-ki-sicherheit-bild/wide__820x461",
             "source": "Zeit"
           }
         },
         {
-          "id": "w4",
-          "headline": "Christine Lagarde wird Chefin des Weltwirtschaftsforums",
-          "summary": "Die scheidende Präsidentin der Europäischen Zentralbank, Christine Lagarde, übernimmt künftig die Leitung des Weltwirtschaftsforums in Davos. Die Personalentscheidung folgt auf ihren bereits angekündigten vorzeitigen Rückzug bei der EZB.",
-          "perspectives": "Die New York Times berichtet, dass Lagarde das Amt voraussichtlich im März antreten wird. Die Deutsche Welle betont, dass die Ernennung noch der formalen Zustimmung ihres derzeitigen Arbeitgebers EZB bedarf. Der Spiegel hebt Lagardes frühere Karriereetappen als französische Ministerin und IWF-Chefin hervor.",
+          "id": "w3",
+          "headline": "Nvidia verschiebt Quartalsbericht nach Kongress-Anhörung von Huang",
+          "summary": "Der US-Chiphersteller Nvidia verschiebt die Veröffentlichung seines Quartalsberichts. Das Unternehmen will zuvor interne Kontrollen und die Einhaltung von Exportauflagen nach Taiwan prüfen. Zuvor war Vorstandschef Jensen Huang im US-Kongress zu mutmaßlichen Kontakten zu einer chinesischen Spionin befragt worden.",
+          "perspectives": "Tagesschau hebt hervor, dass Huang im Repräsentantenhaus 138-mal geantwortet habe, sich nicht erinnern zu können. Spiegel stellt die Prüfung interner Kontrollen und die Einhaltung von US-Lieferregeln nach Taiwan heraus. New York Times berichtet über vom CIA-Direktor Ratcliffe bestätigte Verbindungen Alice Huangs zum chinesischen Geheimdienst sowie über dessen Äußerungen zu Chinas Bemühungen um Nvidia-Chips.",
           "sources": [
-            {
-              "name": "Deutsche Welle",
-              "country": "DE",
-              "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521"
-            },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
+              "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768"
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435"
             },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
+            }
+          ],
+          "time": "2026-12-05T07:28:20+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/05/14/multimedia/05dc-spy-chip/14dc-cia-cuba-tgzb-mediumSquareAt3X.jpg",
+            "source": "New York Times"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "OpenAI und Anthropic ziehen Schutz vor Quanten-Entschlüsselung vor",
+          "summary": "Die KI-Entwickler OpenAI und Anthropic beschleunigen die Einführung neuer Sicherheitsvorkehrungen für ihre Modelle. Tests hatten zuvor Schwachstellen in den kryptografischen Verschlüsselungen aufgedeckt. Der Umstieg auf sogenannte Post-Quanten-Verfahren soll nun bis Mitte 2027 abgeschlossen sein.",
+          "perspectives": "Handelsblatt nennt als Zeitziel für den Abschluss der Maßnahmen das Ende der ersten Jahreshälfte 2027. Guardian berichtet, dass die Sicherheitsvorkehrungen sowohl für kommerziell verfügbare als auch für interne Modelle vorgezogen werden. Beide Medien verweisen übereinstimmend auf zuvor in Tests entdeckte Schwachstellen in der Datenverschlüsselung.",
+          "sources": [
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/von-frankfurt-nach-davos-ezb-chefin-lagarde-uebernimmt-spitze-von-weltwirtschaftsforum/100275213.html"
+              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-beschleunigen-wechsel-zu-post-quanten-verschluesselung/100275362.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
             }
           ],
-          "time": "2026-12-04T17:39:42+00:00",
+          "time": "2026-12-05T19:15:21+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/02/multimedia/00biz-lagarde-wef-zkbm/00biz-lagarde-wef-zkbm-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://images.handelsblatt.com/ulubn8IMXDU7/cover/900/506/0/0/107/107/0.5/0.5/ki-apps-smartphone.jpg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -341,204 +303,204 @@
   ],
   "more": [
     {
-      "section": "wirtschaft",
-      "headline": "Tech: TSMC investiert weitere 100 Milliarden Dollar in den USA",
-      "source": "Handelsblatt",
+      "section": "politik",
+      "headline": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
+      "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html",
-      "time": "2026-12-04T22:01:14+00:00",
+      "url": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
+      "time": "2026-12-05T16:01:48+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/CdLdpH8nLRXc/cover/900/506/0/0/180/181/0.5/0.5/us-president-trump-attends-groundbreaking-ceremony-for-tsmc-semi.jpg"
+      "image": "https://images.tagesschau.de/image/1bdd494e-aadd-4d90-9981-e2646072df50/AAABokbwreM/AAABnSSvrFg/16x9-big/feuer-autobahntunnel-china-100.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Parteitag: Abstimmung bis 1.09 Uhr – Grüne kippen vier Punkte ihrer Parteireform",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-gruene-muessen-teile-der-neuen-parteistruktur-rueckabwickeln/100275251.html",
-      "time": "2026-12-05T02:30:47+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/pdvWqzhw9QkC/cover/900/506/0/0/313/312/0.5/0.5/berlin-bundesdelegiertenkonferenz-buendnis-90-die-gruenen-berlin-bundesdelegiertenkonferenz-buendni.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Regierungskoalition: Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
+      "headline": "Venezuela: Wagenkolonne von Venezuelas Oppositionsführerin Machado angegriffen",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/einkommensteuerreform-lars-klingbeil-union-reichensteuer-bundestag",
-      "time": "2026-12-05T02:43:44+00:00",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/venezuela-maria-corina-machado-angriff-opposition-edmundo-gonzalez-delcy-rodriguez",
+      "time": "2026-12-06T03:34:18+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/einkommensteuerreform-lars-klingbeil-union-reichensteuer-bundestag-foto-1/wide__820x461"
+      "image": "https://img.zeit.de/politik/ausland/2026-12/venezuela-maria-corina-machado-angriff-opposition-edmundo-gonzalez-delcy-rodriguez-foto-1/wide__820x461"
     },
     {
       "section": "politik",
-      "headline": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
-      "time": "2026-12-05T02:03:03+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/5b6bd547-02a9-48ea-abe6-da98d0c21ebf/AAABokPamSU/AAABnSSvrFg/16x9-big/havanna-kapitol-100.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
-      "time": "2026-12-04T07:49:50+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/f7b64fbc-cb65-4980-ae39-2b9f4bb0080f/AAABoj_XDAA/AAABnSSvrFg/16x9-big/gonzalez-urrutia-100.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "US-Gericht erlaubt Schließung des Kennedy Centers",
+      "headline": "Ukraine-Krieg: Russland greift laut Wolodymyr Selenskyj vor Weihnachtsbaum in Saporischschja an",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/us-gericht-erlaubt-schliessung-des-kennedy-centers-a-afeb3cfc-e343-448e-ad1a-384e22ab3ea7",
-      "time": "2026-12-05T03:33:00+00:00",
+      "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631",
+      "time": "2026-12-06T02:24:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/6ef1bf4e-1d6a-474c-b2c8-d9f15886268f_w520_r2.08_fpx33.34_fpy50.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
-      "time": "2026-12-04T11:34:42+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/06c21c46-89a0-4370-8ecb-9efca664d67e/AAABoj_UD20/AAABnSSvrFg/16x9-big/ultranet-100.jpg?width=1024"
+      "image": "https://cdn.prod.www.spiegel.de/images/5d7d38cc-0a2b-4c2e-8cf1-18252406e739_w520_r2.08_fpx55_fpy63.jpg"
     },
     {
       "section": "politik",
-      "headline": "Gesundheit: Linnemann plant „Sieben-Tage-Garantie“ für dringende Facharzttermine",
-      "source": "Handelsblatt",
+      "headline": "New York: Tausende protestieren nach tödlicher U-Bahn-Attacke",
+      "source": "FAZ",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/video/politik/gesundheit-linnemann-plant-sieben-tage-garantie-fuer-dringende-facharzttermine/100275076.html",
-      "time": "2026-12-04T14:45:00+00:00",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/protest-nach-toedlicher-u-bahn-attacke-in-new-york-accg-201748534.html",
+      "time": "2026-12-06T04:00:34+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/5839848dac6f/w7008h3942x0y334/202612/9baca829-5f4a-4608-8f67-aa28a7cbde39/liang-jie-cai-starb-nach-einem.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+      "time": "2026-12-05T07:12:53+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/6317d85d-77b2-4d57-91f0-b6d08f6d3813/AAABokTQ6L0/AAABnSSvrFg/16x9-big/mike-waltz-118.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Künstliche Intelligenz: MI6-Chefin warnt vor »katastrophalen« KI-Risiken",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/kuenstliche-intelligenz-britische-geheimdienstchefin-sieht-katastrophale-risiken-a-6e7e62b7-b69e-4109-a7a8-8afdd47aca2b",
+      "time": "2026-12-05T16:34:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/bd36e49c-e394-44dc-8df4-566c51e0a65d_w520_r2.08_fpx38.68_fpy44.98.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
+      "time": "2026-12-05T09:44:55+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/eb36915d-cecf-4021-af59-61a2f682fc9c/AAABokF1iik/AAABnSSvrFg/16x9-big/bsw-logo-116.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Mark Carney: Kanadas Premier erhält Karlspreis 2027",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/kanadas-mark-carney-karlspreis-als-zeichen-gegen-us-praesident-trump-a-63029b6c-e32b-498c-b063-b777dc0955ce",
+      "time": "2026-12-05T10:50:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/953d32e4-a861-46ac-9a14-6d72f22201e0_w520_r2.08_fpx61.61_fpy50.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Union will Nachbesserungen: Energiepaket der Koalition verzögert sich",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
+      "time": "2026-12-05T14:25:26+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/3c6ca730-6672-4fbd-ade8-f70e53b1d76a/AAABobAN73g/AAABnSSvrFg/16x9-big/solar-und-wind-energie-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "USA: Mann bei ICE-Einsatz in San Antonio angeschossen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/usa-mann-bei-ice-einsatz-in-san-antonio-angeschossen-a-ac2f5479-784b-4e86-94ef-3b4c43a23f5c",
+      "time": "2026-12-05T06:28:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/26564fd7-0077-44b1-a978-e5c746d67dde_w520_r2.08_fpx29.96_fpy46.99.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Trump benennt Berg und Wald nach Western-Star John Wayne",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
+      "time": "2026-12-05T18:50:56+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/883fb007-e2cd-482e-8119-7414ffc808fe/AAABokeLicA/AAABnSSvrFg/16x9-big/john-wayne-umbennung-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+      "time": "2026-12-06T03:03:40+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/f95c326e-a16f-4009-b6db-f4e4c2fafffa/AAABoklOpYI/AAABnSSvrFg/16x9-big/man-am-rollator-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Abschlagsfreie Frührente: Junge Union nennt Rentenkompromiss »einen Witz«",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/abschlagsfreie-fruehrente-rente-mit-63-union-alexander-schweitzer",
+      "time": "2026-12-06T02:28:54+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/abschlagsfreie-fruehrente-rente-mit-63-union-alexander-schweitzer-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html",
+      "time": "2026-12-05T09:57:56+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/1afc4ef3-978e-4497-8e37-33a863249458/AAABokVm9V4/AAABnSSvrFg/16x9-big/klingbeil-482.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
+      "source": "Politico Europe",
+      "country": "EU",
+      "url": "https://www.politico.eu/article/russia-sergey-lavrov-never-accept-ukraine-nato-membership/",
+      "time": "2026-12-05T15:04:29+00:00",
       "opinion": false,
       "image": null
     },
     {
       "section": "politik",
-      "headline": "Koalition einigt sich auf Änderungen an Pflegereform",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
-      "time": "2026-12-04T12:45:29+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/82ac5e3f-5053-4d08-b912-445e86ca3fcd/AAABokC1Prk/AAABnSSvrFg/16x9-big/pflege-798.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Wohnungsbau bekommt bundesweit Vorrang – auch vor Naturschutz",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/wohnungsbau-bekommt-bundesweit-vorrang-auch-vor-naturschutz-a-ededdea0-5a9d-46d8-ae41-92a27cd955f5",
-      "time": "2026-12-04T12:19:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/cdc16b73-cd17-48bd-9252-32684bf08925_w520_r2.08_fpx45.5_fpy49.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Donald Trump posthumously pardons jazz great Billie Holiday",
-      "source": "Guardian",
+      "headline": "Hezbollah says it is launching political movement to defend its existence",
+      "source": "BBC",
       "country": "UK",
-      "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
-      "time": "2026-12-05T02:04:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+      "time": "2026-12-05T18:55:01+00:00",
       "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/e86e89e8f73e67bbbd3124c28cc02eb53dc4c55f/216_0_2414_1930/master/2414.jpg?width=700&quality=85&auto=format&fit=max&s=c4e5a5e3f8fe0ac0844446e2fe762395"
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-      "time": "2026-12-04T16:07:03+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/58f3ba3b-8cc9-439c-8cc0-db63557765ca/AAABokE52OI/AAABnSSvrFg/16x9-big/schattenflotte-162.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Rassemblement National: Frankreich ermittelt gegen frühere Mitarbeiter von Marine Le Pen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/marine-le-pen-mitarbeiter-betrug-finanzierung-rn",
-      "time": "2026-12-05T02:46:12+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/2026-12/france-elections-bild/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "G20 in Miami: Wladimir Putin kommt nicht, Sergej Lawrow führt Russlands Delegation an",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/g20-in-miami-wladimir-putin-kommt-nicht-sergej-lawrow-fuehrt-russlands-delegation-an-a-c87b5740-967c-4661-8941-ab9a3c2fe461",
-      "time": "2026-12-04T17:20:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/dcbd01a7-0a0c-4b42-a8ca-940c24ffeecd_w520_r2.08_fpx60_fpy49.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Wehrdienst in Österreich: Österreich verlängert Wehrdienst auf neun Monate",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/wehrdienst-oesterreich-wehrpflicht-verlaengerung-zivildienst-9-monate",
-      "time": "2026-12-04T17:07:38+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/wehrdienst-oesterreich-wehrpflicht-verlaengerung-zivildienst-9-monate-foto-1/wide__820x461"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Unicredit: Commerzbank-Chefaufseher Weidmann lehnt vorzeitigen Rückzug des Aufsichtsrats ab",
+      "headline": "Halbleiter: SK-Hynix-Tochter Solidigm gibt Pläne für Chipfabrik in New York auf",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-chefaufseher-weidmann-lehnt-rueckzug-des-aufsichtsrats-ab/100275027.html",
-      "time": "2026-12-04T12:26:57+00:00",
+      "url": "https://www.handelsblatt.com/technik/forschung-innovation/halbleiter-sk-hynix-tochter-solidigm-gibt-plaene-fuer-chipfabrik-in-new-york-auf/100275301.html",
+      "time": "2026-12-05T09:40:37+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/wS5JtGvCDcRe/cover/900/506/0/0/110/467/0.5/0.5/jens-weidmann.jpg"
+      "image": "https://images.handelsblatt.com/nSMC7uH9izh5/cover/900/506/0/0/314/313/0.5/0.5/file-photo-people-wait-in-a-line-to-experience-the-sk-hynix-booth-during-the-28th-semiconductor-exh.jpg"
     },
     {
       "section": "politik",
-      "headline": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+      "headline": "Barrow seeking third term in Gambia's presidential election",
       "source": "Deutsche Welle",
       "country": "DE",
-      "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708",
-      "time": "2026-12-04T17:30:00+00:00",
+      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951",
+      "time": "2026-12-05T10:56:00+00:00",
       "opinion": false,
       "image": null
     },
     {
       "section": "wirtschaft",
-      "headline": "Kazakh billionaire charged with $4bn fraud by SEC",
-      "source": "Financial Times",
-      "country": "UK",
-      "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
-      "time": "2026-12-04T19:22:10+00:00",
+      "headline": "Bayer erwartet Ausnahme bei US-Zöllen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f",
+      "time": "2026-12-05T07:06:00+00:00",
       "opinion": false,
-      "image": null
+      "image": "https://cdn.prod.www.spiegel.de/images/8b2875f9-5a7b-41bc-a6b7-d81c08320272_w520_r2.08_fpx60.76_fpy50.jpg"
     },
     {
       "section": "politik",
-      "headline": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-      "time": "2026-12-04T14:46:45+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/4311cbd4d8b29f2bece5e806ef6ff3e37ed739a4/318_0_3176_2541/master/3176.jpg?width=700&quality=85&auto=format&fit=max&s=80b86e1ed126acd15169d4258ffcddd1"
-    },
-    {
-      "section": "politik",
-      "headline": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
+      "headline": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
-      "time": "2026-12-04T06:36:33+00:00",
+      "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+      "time": "2026-12-06T03:58:54+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/a99847b6-c96c-4010-8c50-00ff739657f4/AAABokCe6mA/AAABnSSvrFg/16x9-big/vucic-156.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/3b2b5a37-95c1-42e5-b1bd-248076a4a53b/AAABokmBNjQ/AAABnSSvrFg/16x9-big/john-ratcliffe-106.jpg?width=1024"
     }
   ]
 }
