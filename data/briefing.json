@@ -1,9 +1,9 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:38:27+01:00",
-  "notice": "Die großen KI-Modelle waren überlastet, dieses Briefing stammt vom kleinen Ersatzmodell. Es kann ungenauer sein – prüf Wichtiges in den Quellen.",
-  "aiModel": "gemini-3.5-flash-lite",
-  "push": "Sachsen-Anhalt: Ulrich Siegmund als erster AfD-Ministerpräsident vereidigt",
+  "generatedAt": "2026-12-08T15:49:44+01:00",
+  "notice": "Der zweite Prüfdurchgang ist heute ausgefallen (KI-Kontingent aufgebraucht) – die Texte sind ungeprüft.",
+  "aiModel": "gemini-3.6-flash",
+  "push": "AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
   "breaking": [],
   "sections": [
     {
@@ -12,19 +12,52 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Drohender US-Shutdown: Trump droht mit Truppenabzug aus Europa",
-          "summary": "Angesichts des bevorstehenden Fristablaufs für einen neuen US-Haushalt hat US-Präsident Donald Trump gedroht, US-Truppen aus Europa abzuziehen. Nach Angaben der BBC bereitet sich auch das Pentagon darauf vor, im Falle eines Government Shutdowns die Truppen in Europa abzuziehen und die Ukraine-Hilfen zu stoppen, um Druck auf den Kongress auszuüben.",
-          "perspectives": "Die BBC berichtet detailliert über die internen Vorbereitungen des Pentagons zur Aussetzung von Ukraine-Hilfen und Truppenabzügen, während Tagesschau und Spiegel vor allem den Aufruf und die Drohung von US-Präsident Trump via Social Media in den Vordergrund stellen. Alle Quellen bewerten die Drohung als Druckmittel im festgefahrenen Haushaltsstreit vor der Frist.",
+          "headline": "Koalition verschiebt Rentenreform auf 2027",
+          "summary": "Die Koalition aus SPD, CDU und CSU hat den Zeitplan für die Rentenreform gekippt. Entgegen den Ankündigungen von Bundeskanzler Friedrich Merz wird das Reformpaket nicht mehr vor Weihnachten im Kabinett beschlossen. Die Beratungen sollen im nächsten Jahr fortgesetzt werden.",
+          "perspectives": "Tagesschau und Handelsblatt betonen, dass Kanzler Merz die Reform ursprünglich noch dieses Jahr durchsetzen wollte. Die Zeit zitiert SPD-Fraktionschef Miersch, wonach das Paket trotz der Verzögerung keineswegs abgesagt sei.",
           "sources": [
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
             },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/schwarz-rote-reformplaene-koalition-kippt-merz-zeitplan-zur-rente-reform-erst-2027/100275824.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/rentenreform-spd-cdu-kapitalrente-franziska-giffey-gxe"
+            }
+          ],
+          "time": "2026-12-08T10:31:47+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "p2",
+          "headline": "Trump droht bei US-Shutdown mit Truppenabzug aus Europa",
+          "summary": "US-Präsident Donald Trump droht den Demokraten im Haushaltsstreit mit gravierenden Konsequenzen. Sollte es bis Freitag zu einem Government Shutdown kommen, stellt er den Abzug von US-Truppen aus Europa und den Stopp aller Ukraine-Hilfen in Aussicht. Das Pentagon bereitet entsprechende Schritte vor.",
+          "perspectives": "Tagesschau und Spiegel berichten über Trumps öffentliche Drohungen im US-Haushaltsstreit. Das Handelsblatt und die BBC verweisen ergänzend auf ein internes Memo des US-Verteidigungsministeriums, wonach konkrete Notfallpläne für die Aussetzung der Ukraine-Hilfe vorbereitet werden.",
+          "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
               "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/video/politik/haushaltsstreit-us-shutdown-koennte-truppenabzug-aus-europa-und-stopp-der-ukraine-hilfen-nach-sich-ziehen/100276081.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
             },
             {
               "name": "Spiegel",
@@ -34,15 +67,15 @@
           ],
           "time": "2026-12-07T21:31:00+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-            "source": "BBC"
+            "url": "https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1024",
+            "source": "Tagesschau"
           }
         },
         {
-          "id": "p2",
-          "headline": "Israel: Eisenkot kündigt Regierungsbildung zur Ablösung Netanjahus an",
-          "summary": "Der israelische Oppositionsführer Gadi Eisenkot hat erklärt, eine Koalition zur Ablösung von Premierminister Benjamin Netanjahu gebildet zu haben. Eine Vertrauensabstimmung im Parlament könnte bereits in den kommenden Tagen anstehen, wobei die Mehrheitsverhältnisse und das Bündnis mit ultra-orthodoxen Parteien als äußerst wackelig gelten.",
-          "perspectives": "Die New York Times betont vor allem den Deal mit der ultra-orthodoxen Partei und die Priorisierung von Netanjahus Ablösung gegenüber der Wehrpflichtfrage. Die FAZ hebt im Gegensatz dazu hervor, dass es sich um eine hochriskante Minderheitsregierung handelt und die Stabilität der Koalition stark gefährdet ist.",
+          "id": "p3",
+          "headline": "Eisenkot kündigt neue Regierung in Israel an",
+          "summary": "Der israelische Oppositionsführer Gadi Eisenkot hat erklärt, eine neue Regierung zur Ablösung von Premierminister Benjamin Netanjahu bilden zu können. Dem Parlament verbleibt nun eine Woche für die Vertrauensabstimmung. Das Bündnis gilt aufgrund inhaltlicher Differenzen jedoch als fragil.",
+          "perspectives": "Die New York Times und die FAZ heben hervor, dass Eisenkots Zugeständnisse an ultraorthodoxe Parteien beim Wehrdienst seine Koalition belasten könnten. Die BBC betont die verbleibenden parlamentarischen Hürden vor der entscheidenden Abstimmung in der Knesset.",
           "sources": [
             {
               "name": "New York Times",
@@ -53,40 +86,50 @@
               "name": "FAZ",
               "country": "DE",
               "url": "https://www.faz.net/aktuell/politik/ausland/eisenkot-plant-notstandsregierung-was-sich-in-israel-aendern-koennte-201752521.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o"
             }
           ],
-          "time": "2026-12-08T05:28:42+00:00",
+          "time": "2026-12-07T19:41:02+00:00",
           "image": {
             "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
             "source": "New York Times"
           }
         },
         {
-          "id": "p3",
-          "headline": "US-Politik: Alexandria Ocasio-Cortez kündigt Senatskandidatur für 2028 an",
-          "summary": "Die US-Demokratin Alexandria Ocasio-Cortez hat ihre Kandidatur für den US-Senat im Jahr 2028 angekündigt. Der Schritt erfolgt, nachdem der bisherige demokratische Minderheitsführer Chuck Schumer seinen Rückzug für 2028 bekannt gegeben hatte. Gleichzeitig schließt die linke Politikerin damit eine eigene Präsidentschaftskandidatur aus.",
-          "perspectives": "Die Quellen berichten übereinstimmend über die Ankündigung und die damit verbundene Absage an eine mögliche Präsidentschaftskandidatur. Während die BBC und der Guardian die Nachfolge des ausscheidenden Chuck Schumer in den Vordergrund stellen, betont die Financial Times explizit den Ausschluss einer Präsidentschafts Ambition.",
+          "id": "p4",
+          "headline": "Ocasio-Cortez strebt US-Senatssitz für 2028 an",
+          "summary": "Die demokratische US-Abgeordnete Alexandria Ocasio-Cortez kandidiert 2028 für den US-Senat in New York. Sie strebt die Nachfolge von Chuck Schumer an, der seinen Rückzug angekündigt hatte. Eine Präsidentschaftskandidatur im selben Jahr ist damit ausgeschlossen.",
+          "perspectives": null,
           "sources": [
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/alexandria-ocasio-cortez-us-senat-new-york-chuck-schumer"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9"
             },
             {
               "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae"
+              "url": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1"
             },
             {
               "name": "Guardian",
               "country": "UK",
-              "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate"
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
             }
           ],
-          "time": "2026-12-08T13:19:33+00:00",
+          "time": "2026-12-08T14:13:31+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
-            "source": "BBC"
+            "url": "https://img.zeit.de/politik/ausland/2026-12/alexandria-ocasio-cortez-us-senat-new-york-chuck-schumer-foto-1/wide__820x461",
+            "source": "Zeit"
           }
         }
       ]
@@ -97,47 +140,14 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Tesla und SpaceX brechen Fusionsgespräche ab",
-          "summary": "Die Pläne für einen gigantischen Zusammenschluss von Tesla und SpaceX sind vom Tisch. Nach übereinstimmenden Angaben wurden die Fusionsgespräche beendet, da sich die Unternehmen wegen unterschiedlicher Vorstellungen bei der Bewertung nicht auf gemeinsame Bedingungen einigen konnten. Die Tesla-Aktie gab daraufhin deutlich nach.",
-          "perspectives": null,
+          "headline": "Firmenpleiten in Deutschland erreichen Höchststand seit 2012",
+          "summary": "Die Zahl der Unternehmensinsolvenzen in Deutschland ist in diesem Jahr auf mehr als 26.000 Fälle gestiegen. Dies stellt den höchsten Stand seit 2012 dar. Die Insolvenzwelle betrifft nahezu alle Wirtschaftszweige, besonders häufig jedoch jüngere Betriebe.",
+          "perspectives": "Die Tagesschau hebt hervor, dass der Anstieg fast alle Wirtschaftszweige gleichermaßen trifft. Spiegel und Zeit betonen den historischen Höchststand von über 26.000 Insolvenzen im Vergleich der letzten 14 Jahre.",
           "sources": [
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
-            },
-            {
-              "name": "FAZ",
+              "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-aktie-verliert-zehn-prozent-nach-gescheiterter-fusion-mit-spacex-accg-201752389.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/wirtschaft/musks-plaene-sind-gescheitert-tesla-bricht-die-fusionsgespraeche-mit-spacex-ab-ld.10085451"
-            }
-          ],
-          "time": "2026-12-07T14:43:22+00:00",
-          "image": {
-            "url": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-tesla-spacex-sub-kwcq/07biz-tesla-spacex-sub-kwcq-mediumSquareAt3X.jpg",
-            "source": "New York Times"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "Deutsche Firmeninsolvenzen steigen auf höchsten Stand seit 2012",
-          "summary": "Die Zahl der Firmenpleiten in Deutschland hat in diesem Jahr den höchsten Stand seit 2012 erreicht. Nach Angaben von Creditreform und weiteren Berichten mussten mehr als 26.000 Unternehmen Insolvenz anmelden. Hohe Kosten und schwierige Finanzierungsbedingungen belasten vor allem junge Firmen und gefährden Hunderttausende Arbeitsplätze.",
-          "perspectives": "Die Quellen berichten übereinstimmend über die Marke von mehr als 26.000 Insolvenzen und den historischen Vergleich zu 2012. Während das Handelsblatt und der Spiegel betonen, dass besonders junge Unternehmen und Branchen wie der Handel unter hohen Kosten leiden, legt die Zeit den Fokus auf die breiten wirtschaftlichen Folgen für Arbeitsplätze.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/auskunftei-creditreform-jahr-der-pleiten-mehr-als-26000-firmen-insolvent/100275978.html"
+              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html"
             },
             {
               "name": "Spiegel",
@@ -152,33 +162,56 @@
           ],
           "time": "2026-12-08T10:22:21+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/XtfiTJAYR0U5/cover/900/506/0/0/107/106/0.5/0.5/galeria-filiale-stuttgart.jpg",
+            "url": "https://images.tagesschau.de/image/b08ca6b8-b632-4557-8212-bb6bdcef563e/AAABoBQOVc0/AAABnSSvrFg/16x9-big/insolvenz-208.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "w2",
+          "headline": "Verfassungsgericht kippt Regelung zu Aktienverlusten",
+          "summary": "Das Bundesverfassungsgericht hat die beschränkte Verrechnung von Aktienverlusten mit anderen Einkünften für verfassungswidrig erklärt. Bisher konnten Verluste aus Aktienverkäufen steuerlich nur sehr eingeschränkt geltend gemacht werden. Der Gesetzgeber muss nun eine Neuregelung erarbeiten.",
+          "perspectives": "Die Tagesschau erläutert vor allem die rechtliche Begründung des Karlsruher Urteils. Das Handelsblatt hebt hervor, dass Anleger künftig leichter Steuervorteile nutzen können, der Gesetzgeber aber noch Zeit für die Umsetzung benötigt.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+            }
+          ],
+          "time": "2026-12-08T12:38:02+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/KegnU3VkGc6D/cover/900/506/0/0/0/0/0.5/0.5/bgh.jpg",
             "source": "Handelsblatt"
           }
         },
         {
           "id": "w3",
-          "headline": "Audi: Aufsichtsrat billigt US-Werk und verhandelt über Stellenabbau",
-          "summary": "Der Audi-Aufsichtsrat hat den Bau eines neuen Werks in den USA gebilligt, während gleichzeitig Gespräche über ein hartes Sparprogramm laufen. Nach Angaben der IG Metall fordert der Vorstand den Abbau von bis zu 12.500 Stellen und Gehaltskürzungen. Für das gefährdete Werk in Neckarsulm gibt es unter strengen Bedingungen eine Perspektive.",
-          "perspectives": null,
+          "headline": "Audi plant USA-Werk – Betriebsrat befürchtet Stellenabbau",
+          "summary": "Der Aufsichtsrat von Volkswagen hat den Bau des ersten Audi-Werks in den USA gebilligt. Parallel verhandelt die Markenleitung in Deutschland über umfassende Einsparungen. Nach Angaben der IG Metall stehen hierzulande bis zu 12.500 Arbeitsplätze auf der Kippe.",
+          "perspectives": "Tagesschau und Spiegel berichten über die Zusage für den US-Standort sowie Perspektiven für das Werk Neckarsulm. Financial Times und Spiegel heben den scharfen Konflikt mit dem Betriebsrat hervor, der die Sparpläne als Kahlschlag kritisiert.",
           "sources": [
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1"
-            },
             {
               "name": "Tagesschau",
               "country": "DE",
               "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html"
             },
             {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1"
+            },
+            {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974"
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9"
             }
           ],
-          "time": "2026-12-07T16:00:00+00:00",
+          "time": "2026-12-07T18:09:17+00:00",
           "image": {
             "url": "https://images.tagesschau.de/image/8935c8eb-e3bc-4f61-bab3-ac12b0060ccd/AAABolGyHN0/AAABnSSvrFg/16x9-big/audi-neckarsulm-104.jpg?width=1024",
             "source": "Tagesschau"
@@ -186,25 +219,35 @@
         },
         {
           "id": "w4",
-          "headline": "BVerfG: Beschränkte Verrechnung von Aktienverlusten ist verfassungswidrig",
-          "summary": "Das Bundesverfassungsgericht hat die bisherige steuerliche Regelung zur Verrechnung von Aktienverlusten gekippt. Werden Aktien mit Verlust verkauft, ist die steuerliche Anrechnung laut dem Gericht derzeit zu Unrecht eingeschränkt. Die Karlsruher Richter verlangen vom Gesetzgeber entsprechende Nachbesserungen.",
-          "perspectives": "Tagesschau und Handelsblatt bewerten das Urteil übereinstimmend als wichtige Erleichterung und Rechtssicherheit für Anleger. Das Handelsblatt hebt zusätzlich hervor, dass manche Investoren unter Umständen sogar rückwirkend von der Entscheidung profitieren könnten.",
+          "headline": "Tesla und SpaceX sagen geplante Fusion ab",
+          "summary": "Die Unternehmen Tesla und SpaceX haben Verhandlungen über einen Zusammenschluss beendet. Knackpunkt der Verhandlungen waren unterschiedliche Auffassungen über die Bewertung der beiden Firmen. Die Fusion hätte einen Konzern im Wert von 3,5 Billionen Dollar geschaffen.",
+          "perspectives": "Der Guardian und die BBC heben hervor, dass die Bewertung der zentrale Streitpunkt war. Die FAZ betont, dass die Aktie von Tesla in der Folge um rund zehn Prozent einbrach.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "FAZ",
               "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-aktie-verliert-zehn-prozent-nach-gescheiterter-fusion-mit-spacex-accg-201752389.html"
             },
             {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html"
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
             }
           ],
-          "time": "2026-12-08T09:08:04+00:00",
+          "time": "2026-12-07T14:50:45+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/675d8170-2620-4d0c-964c-b4e272201732/AAABobDD_dw/AAABnSSvrFg/16x9-big/rente-572.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://media0.faz.net/image/194b13b94f9c/w4367h2456x0y423/202612/b523df59-7f4f-4105-8d21-00bac4453568/rakete-starship-von-spacex-in.webp",
+            "source": "FAZ"
           }
         }
       ]
@@ -212,54 +255,84 @@
   ],
   "more": [
     {
-      "section": "wirtschaft",
-      "headline": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
-      "time": "2026-12-08T13:37:16+00:00",
-      "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg"
-    },
-    {
       "section": "politik",
-      "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-      "time": "2026-12-08T13:31:34+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
-      "time": "2026-12-08T13:26:32+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/839b71e5-0290-466d-a86d-8ff4a2b69918/AAABolUtp5o/AAABnSSvrFg/16x9-big/wiederaufbau-damaskus-100.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Bundesrat: Bundesländer wollen Aussichten für AfD-Verbot prüfen",
+      "headline": "Frankreich: Macron kommt bei Atomplänen voran: Acht neue Reaktoren in Planung",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bundeslaender-wollen-aussichten-fuer-afd-verbot-pruefen/100276006.html",
-      "time": "2026-12-08T13:22:42+00:00",
+      "url": "https://www.handelsblatt.com/politik/international/frankreich-macron-kommt-bei-atomkraft-voran-acht-neue-reaktoren-geplant/100274382.html",
+      "time": "2026-12-08T14:45:06+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/xyI9kN9Mfl5m/cover/900/506/294/0/99/279/0.5/0.5/manuel-hagel.jpg"
+      "image": "https://images.handelsblatt.com/NClBoBda6-2N/cover/900/506/0/0/0/627/0.5/0.5/president-macron-chairs-nuclear-policy-council-at-elysee-palace-paris-french-president-emmanuel-ma.jpg"
     },
     {
       "section": "politik",
-      "headline": "Sachsen-Anhalt: Boris Pistorius warnt nach Siegmund-Wahl vor Störung der Bundespolitik",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/ulrich-siegmund-afd-ministerpraesident-sachsen-anhalt-gxe",
-      "time": "2026-12-08T13:09:56+00:00",
+      "headline": "EU plans carve-outs on AI monitoring of workers’ ‘brain data’",
+      "source": "Politico Europe",
+      "country": "EU",
+      "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+      "time": "2026-12-08T14:17:01+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/ulrich-siegmund-afd-ministerpraesident-sachsen-anhalt-gxe-foto-1/wide__820x461"
+      "image": null
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Jahresbilanz veröffentlicht: Thyssenkrupp will als Nächstes Stahlsparte selbständig machen",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/thyssenkrupp-plant-spin-off-der-stahlsparte-aktie-bricht-ein-201755508.html",
+      "time": "2026-12-08T14:08:34+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/a416aa28769f/w8475h4767x0y521/202608/43601.0.2461595915/zukunftsplan-eigenstaendigkeit.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Handelspolitik: Vietnam umwirbt Trump im Zollstreit mit einem 86-stöckigen Wolkenkratzer in Hanoi",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/zollstreit-vietnam-umwirbt-trump-mit-einem-wolkenkratzer-in-hanoi/100275893.html",
+      "time": "2026-12-08T13:58:40+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/-r5voShpiHSR/cover/900/506/0/0/260/261/0.5/0.5/hanoi-hanoi-province-vietnam-2024-10-13-the-skyline-of-hanois-city-centre-is-reflected-on-the.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Exportstreit: Den Haag kämpft in Amerika für Chipmaschinenhersteller ASML",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/handelsstreit-den-haag-kaempft-in-amerika-fuer-chipmaschinenhersteller-asml-201754883.html",
+      "time": "2026-12-08T13:54:29+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/f2c4dbeb5014/w3264h1836x0y340/202610/43601.0.2669106727/zwischen-den-stuehlen-der.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Jugendschutz: Großbritannien plant Social-Media-Verbot für unter 16-Jährige",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/jugendschutz-grossbritannien-plant-social-media-verbot-fuer-unter-16-jaehrige/100276061.html",
+      "time": "2026-12-08T13:45:10+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/K2p4w-7iiTGn/cover/900/506/0/0/0/572/0.5/0.5/illustration-24.09.2026-sachsen-leipzig-ein-maedchen-haelt-ein-iphone-16-in-den-haenden-auf-desse.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Einstimmiges Votum: EVP suspendiert frühere serbische Regierungspartei",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/ausland/evp-suspendiert-fruehere-serbische-regierungspartei-201756228.html",
+      "time": "2026-12-08T13:35:17+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/9a1c7949f0eb/w6278h3531x596y1576/202606/43601.0.2276742873/der-evp-vorsitzende-manfred.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Ermittlungen: Rechtsradikaler wollte offenbar 16 Menschen töten",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/inland/ermittler-rechtsradikaler-plante-16-menschen-zu-toeten-201756206.html",
+      "time": "2026-12-08T13:32:21+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/6ba4531cc470/w6144h3456x0y354/202612/fa5e9021-8beb-4149-ad4a-8d9963d00ce7/eine-wissenschaftlerin-des.webp"
     },
     {
       "section": "wirtschaft",
@@ -273,143 +346,113 @@
     },
     {
       "section": "politik",
-      "headline": "Arbeitszeit: Nächstes Jahr so viele Arbeitstage wie seit 2004 nicht",
-      "source": "Handelsblatt",
+      "headline": "Pakistan attacks Afghan site after terror attack on mine project",
+      "source": "Deutsche Welle",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/konjunktur/arbeitszeit-naechstes-jahr-so-viele-arbeitstage-wie-seit-2004-nicht/100276051.html",
-      "time": "2026-12-08T13:01:10+00:00",
+      "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675",
+      "time": "2026-12-08T12:49:00+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/SljskLHz0Qaf/cover/900/506/370/0/211/210/0.5/0.5/ein-mann-mit-weihnachtsmuetze-am-arbeitsplatz.jpg"
+      "image": null
     },
     {
       "section": "wirtschaft",
-      "headline": "Ressource Wasser: WHO: 3,8 Millionen Leben durch Wasser-Maßnahmen gerettet",
+      "headline": "Autobauer: Volkswagen legt Finanzsparte VWFS und Bank zusammen",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/forschung-innovation/ressource-wasser-who-38-millionen-leben-durch-wasser-massnahmen-gerettet/100275913.html",
-      "time": "2026-12-08T12:56:13+00:00",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-volkswagen-legt-finanzsparte-vwfs-und-bank-zusammen/100276029.html",
+      "time": "2026-12-08T12:24:36+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/9ZQrtCW7hFZE/cover/900/506/0/0/154/154/0.5/0.5/un-mehr-sauberes-trinkwasser-und-toiletten-aber-qualitaet-duerft.jpg"
+      "image": "https://images.handelsblatt.com/5WVEkvFlAqfl/cover/900/506/0/0/105/104/0.5/0.5/the-volkswagen-ag-logo-on-top-of-the-headquarters-in-wolfsburg-germany-on-friday-nov.-27-2026.-e.jpg"
     },
     {
       "section": "politik",
-      "headline": "911 und Panamera betroffen: KBA: Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück",
-      "source": "Handelsblatt",
+      "headline": "Spionage für China?: Australier ließ offenbar Aktivisten aus Hongkong ausspähen",
+      "source": "FAZ",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/911-und-panamera-betroffen-kba-porsche-ruft-weltweit-mehr-als-51000-fahrzeuge-zurueck/100276039.html",
-      "time": "2026-12-08T12:31:40+00:00",
+      "url": "https://www.faz.net/aktuell/politik/ausland/australier-der-spionage-fuer-china-beschuldigt-accg-201754953.html",
+      "time": "2026-12-08T12:14:07+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/Kz4UIGKTDK-5/cover/900/506/0/0/107/106/0.5/0.5/automobilhersteller-porsche.jpg"
+      "image": "https://media0.faz.net/image/5ee92e5925ce/w5924h3332x0y194/202012/43600.0.61227496/das-mutmassliche-opfer-ted-hui.webp"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "time": "2026-12-08T11:01:22+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=700&quality=85&auto=format&fit=max&s=e1fe025dd76503aa6fd6027343e5ecf3"
     },
     {
       "section": "politik",
-      "headline": "AfD: Mehrere Bundesländer wollen Arbeitsgruppe zu Umgang mit Rechtsextremen einsetzen",
+      "headline": "Synagoge in Köln: Anklage in Schweden wegen Terrorplänen erhoben",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/inland/schweden-erhebt-anklage-wegen-terrorplaenen-gegen-synagogen-accg-201755299.html",
+      "time": "2026-12-08T10:20:35+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/c8e0e012a462/w6144h3456x0y320/202612/1526b22e-2983-49bb-8716-f555f79c3390/vor-dem-gebaeude-der-synagoge.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+      "time": "2026-12-08T10:18:52+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/19f04a24-921b-4ded-a512-1f93b839e8d2/AAABolTsOAU/AAABnSSvrFg/16x9-big/andrej-babis-144.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "EU nimmt Cloud-Sparten von Amazon und Microsoft in Digital Markets Act auf",
+      "source": "Politico Europe",
+      "country": "EU",
+      "url": "https://www.politico.eu/article/eu-nimmt-cloud-sparten-von-amazon-und-microsoft-in-digital-markets-act-auf/",
+      "time": "2026-12-08T09:53:22+00:00",
+      "opinion": false,
+      "image": null
+    },
+    {
+      "section": "politik",
+      "headline": "INTERVIEW - Völkerrechtler Philippe Sands zum Genozid-Urteil im Fall der Rohingya: «Wenn das kein Völkermord ist, ist nichts ein Völkermord»",
+      "source": "NZZ",
+      "country": "CH",
+      "url": "https://www.nzz.ch/international/voelkerrechtler-philippe-sands-was-das-genozid-urteil-gegen-myanmar-fuer-israel-bedeutet-ld.10075977",
+      "time": "2026-12-08T09:36:48+00:00",
+      "opinion": false,
+      "image": "https://img-msp-prod.nzz.ch/2026/12/07/b1d4b544-f6e6-406b-8f81-919efeb0d703.jpg?width=900&height=900&fit=bounds"
+    },
+    {
+      "section": "politik",
+      "headline": "Wadephul in China - Putin, Handel und viel Schnee",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+      "time": "2026-12-08T07:55:55+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/e8283933-be8a-4553-8f7e-f7282a675dc3/AAABolRyFao/AAABnSSvrFg/16x9-big/wadephul-458.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Iran: Mann nach Razzia bei Party offenbar von Polizei zu Tode geprügelt",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/politik/deutschland/afd-mehrere-bundeslaender-wollen-arbeitsgruppe-zu-umgang-mit-rechtsextremen-einsetzen-a-3696cf6a-2e25-4931-b6a9-5f11d3fe8f6e",
-      "time": "2026-12-08T12:30:00+00:00",
+      "url": "https://www.spiegel.de/ausland/iraner-nach-razzia-bei-party-offenbar-von-polizei-zu-tode-gepruegelt-a-e0023cee-991d-45f9-93dd-bea27c132663",
+      "time": "2026-12-08T01:09:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/2926f7a9-9f69-43f4-8f50-5c04bb27cf63_w520_r2.08_fpx62.67_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Facharzttermine: Kassen sollen Facharztbehandlungen nur noch bei Überweisung zahlen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/facharzt-ueberweisung-hausarztmodell-e-ueberweisung-gesetzliche-krankenversicherung-gxe",
-      "time": "2026-12-08T12:15:43+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/facharzt-ueberweisung-hausarztmodell-e-ueberweisung-gesetzliche-krankenversicherung-gxe-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "+++ Ukraine-Krieg +++: Russland-Sanktionen – EU plant Verbot von Kryptobörse KuCoin",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/ukraine-russland-sanktionen-eu-plant-verbot-von-kryptoboerse-kucoin/27982126.html",
-      "time": "2026-12-08T11:39:19+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/F68gVu7AHoiP/cover/900/506/0/0/0/625/0.5/0.5/13.07.2026-belgien-bruessel-ursula-von-der-leyen-praesidentin-der-europaeischen-kommission-eu-sp.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/e423f816-f825-4b00-a350-a10d86945879_w520_r2.08_fpx50.46_fpy54.96.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Ifo-Umfrage: Deutsche Unternehmen blicken skeptisch auf das kommende Geschäftsjahr",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/ifo-umfrage-unternehmen-konjunktur-erwartungen-2027-gxe",
-      "time": "2026-12-08T09:52:01+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/ifo-umfrage-unternehmen-konjunktur-erwartungen-2027-gxe-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+      "headline": "Erneut Hackerangriffe auf große Unternehmen",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
-      "time": "2026-12-08T08:06:21+00:00",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+      "time": "2026-12-08T00:48:33+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/d3d7a309-4516-4df9-8739-f1c3a3656973/AAABolSTiwc/AAABnSSvrFg/16x9-big/social-media-apps-104.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Industrieproduktion: Produktion in Deutschland ist im Oktober unerwartet stark gesunken",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/industrieproduktion-produktion-deutschland-autoindustrie-gxe",
-      "time": "2026-12-08T08:05:39+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/industrieproduktion-produktion-deutschland-autoindustrie-gxe-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
-      "time": "2026-12-08T07:17:33+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/bbaab05b-947d-4639-a80b-b6661cf7ff0f/AAABolSBVl4/AAABnSSvrFg/16x9-big/rutte-316.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "+++ Geschäftszahlen +++: Thyssenkrupp legt operativ zu – Dividende soll gleich bleiben",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
-      "time": "2026-12-09T06:20:00+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/zeLQ4byRSLG4/cover/900/506/0/0/314/313/0.5/0.5/archiv-09.12.2025-nordrhein-westfalen-essen-das-logo-steht-vor-der-konzernzentrale-von-thyssenk.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-      "time": "2026-12-08T13:35:09+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Deutschland Liveblog: Merz: Siegmunds Wahl ist eine „tiefe Zäsur“",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-merz-siegmunds-wahl-in-sachsen-anhalt-ist-tiefe-zaesur-faz-110093143.html",
-      "time": "2026-12-08T13:26:03+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/a206a472b202/w4249h2390x339y112/202612/9fe848e1-5d2f-46cf-aa9c-238f280b8da7/ulrich-siegmund-afd-neu.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Siegmund gewählt: Der Sündenfall von Magdeburg",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-als-ministerpraesident-ein-suendenfall-fuer-sachsen-anhalt-201754943.html",
-      "time": "2026-12-08T13:23:12+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/37e71b7e8f95/w5378h3025x0y537/202612/988381b2-400d-4931-a8f1-9ecfa7753bfc/ulrich-siegmund-wird-als.webp"
+      "image": "https://images.tagesschau.de/image/6a8cc718-660f-4879-b39d-e8fdb05d129e/AAABolMUvjQ/AAABnSSvrFg/16x9-big/munich-re-104.jpg?width=1024"
     }
   ]
 }
