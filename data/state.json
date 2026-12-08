@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:12:26+01:00",
+  "updatedAt": "2026-12-08T12:57:29+01:00",
   "morningPush": "2026-12-08",
   "breaking": [
     {
@@ -36,6 +36,41 @@
         "source": "New York Times"
       },
       "model": "gemini-3.7-flash"
+    },
+    {
+      "id": "e2026120812570",
+      "time": "2026-12-08T11:47:27+00:00",
+      "pushedAt": "2026-12-08T12:57:29+01:00",
+      "headline": "Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
+      "summary": "Der AfD-Politiker Ulrich Siegmund wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt. Damit übernimmt erstmals in der Geschichte der Bundesrepublik ein AfD-Politiker die Regierung eines Bundeslandes.",
+      "reason": "Machtwechsel in einem Bundesland (erstmals AfD-Ministerpräsident gewählt).",
+      "sources": [
+        {
+          "name": "New York Times",
+          "country": "US",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+        },
+        {
+          "name": "BBC",
+          "country": "UK",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+        },
+        {
+          "name": "Zeit",
+          "country": "DE",
+          "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live"
+        },
+        {
+          "name": "Handelsblatt",
+          "country": "DE",
+          "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-siegmund-zum-ersten-afd-ministerpraesident-gewaehlt/100137034.html"
+        }
+      ],
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg",
+        "source": "New York Times"
+      },
+      "model": "gemini-3.6-flash"
     }
   ]
 }
