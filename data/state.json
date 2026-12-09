@@ -1,42 +1,7 @@
 {
-  "updatedAt": "2026-12-08T12:57:29+01:00",
-  "morningPush": "2026-12-08",
+  "updatedAt": "2026-12-09T07:12:25+01:00",
+  "morningPush": "2026-12-09",
   "breaking": [
-    {
-      "id": "e2026120622120",
-      "time": "2026-12-06T19:28:00+00:00",
-      "pushedAt": "2026-12-06T22:12:24+01:00",
-      "headline": "Israel: Eisenkot verkündet Einigung auf Regierungsbildung",
-      "summary": "Oppositionsführer Gadi Eisenkot hat nach eigenen Angaben kurz vor Fristablauf eine Regierung geschmiedet. Gelingt ihm das anstehende Vertrauensvotum, würde er Ministerpräsident Benjamin Netanjahu ablösen.",
-      "reason": "Politik: Bevorstehender Machtwechsel und Ablösung des langjährigen Regierungschefs in Israel.",
-      "sources": [
-        {
-          "name": "New York Times",
-          "country": "US",
-          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government"
-        },
-        {
-          "name": "Guardian",
-          "country": "UK",
-          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
-        },
-        {
-          "name": "Tagesschau",
-          "country": "DE",
-          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
-        },
-        {
-          "name": "Spiegel",
-          "country": "DE",
-          "url": "https://www.spiegel.de/ausland/eisenkot-will-israel-mit-minderheitsregierung-fuehren-a-b1750150-7372-4e23-8e8c-f378ec6cf0ac"
-        }
-      ],
-      "image": {
-        "url": "https://static01.nyt.com/images/2026/12/06/multimedia/06israel-blog-promo-3PM/06israel-blog-header-01-pbfq-mediumSquareAt3X.jpg",
-        "source": "New York Times"
-      },
-      "model": "gemini-3.7-flash"
-    },
     {
       "id": "e2026120812570",
       "time": "2026-12-08T11:47:27+00:00",
