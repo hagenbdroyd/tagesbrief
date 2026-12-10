@@ -1,41 +1,36 @@
 {
-  "updatedAt": "2026-12-10T07:12:30+01:00",
+  "updatedAt": "2026-12-10T21:27:37+01:00",
   "morningPush": "2026-12-10",
   "breaking": [
     {
-      "id": "e2026120812570",
-      "time": "2026-12-08T11:47:27+00:00",
-      "pushedAt": "2026-12-08T12:57:29+01:00",
-      "headline": "Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
-      "summary": "Der AfD-Politiker Ulrich Siegmund wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt. Damit übernimmt erstmals in der Geschichte der Bundesrepublik ein AfD-Politiker die Regierung eines Bundeslandes.",
-      "reason": "Machtwechsel in einem Bundesland (erstmals AfD-Ministerpräsident gewählt).",
+      "id": "e2026121021270",
+      "time": "2026-12-10T20:16:00+00:00",
+      "pushedAt": "2026-12-10T21:27:37+01:00",
+      "headline": "Gadi Eisenkot löst Benjamin Netanjahu als Israels Premier ab",
+      "summary": "Die israelische Knesset hat der neuen Minderheitsregierung unter dem früheren Generalstabschef Gadi Eisenkot das Vertrauen ausgesprochen. Damit endet die Regierungszeit von Benjamin Netanjahu.",
+      "reason": "Regierungswechsel bzw. Sturz der Regierung in einem bedeutenden Land.",
       "sources": [
         {
           "name": "New York Times",
           "country": "US",
-          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
         },
         {
-          "name": "BBC",
-          "country": "UK",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+          "name": "NZZ",
+          "country": "CH",
+          "url": "https://www.nzz.ch/international/gadi-eisenkot-loest-benjamin-netanyahu-als-israels-ministerpraesident-ab-ld.10089165"
         },
         {
-          "name": "Zeit",
+          "name": "Spiegel",
           "country": "DE",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live"
-        },
-        {
-          "name": "Handelsblatt",
-          "country": "DE",
-          "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-siegmund-zum-ersten-afd-ministerpraesident-gewaehlt/100137034.html"
+          "url": "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384"
         }
       ],
       "image": {
-        "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg",
+        "url": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-update-zqcb/10israel-update-zqcb-mediumSquareAt3X.jpg",
         "source": "New York Times"
       },
-      "model": "gemini-3.6-flash"
+      "model": "gemini-3.7-flash"
     }
   ]
 }
