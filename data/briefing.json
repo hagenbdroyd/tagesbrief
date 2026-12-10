@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T05:11:31+01:00",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:11:46+01:00",
   "notice": null,
-  "aiModel": "gemini-3.7-flash",
-  "push": "Sachsen-Anhalt: Ulrich Siegmund zum ersten AfD-Ministerpräsidenten gewählt",
+  "aiModel": "gemini-3.8-flash",
+  "push": "Machtwechsel in Israel? Knesset entscheidet über Eisenkot-Regierung",
   "breaking": [],
   "sections": [
     {
@@ -12,128 +12,184 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Israels Opposition um Eisenkot steht vor Regierungsbildung",
-          "summary": "In Israel steht Oppositionsführer Gadi Eisenkot vor der Bildung einer Minderheitsregierung, nachdem er eine Einigung mit der ultraorthodoxen Partei Vereinigtes Thora-Judentum erzielen konnte. Premierminister Benjamin Netanjahu droht damit der Verlust der Regierungsmehrheit. Am Donnerstag könnte es in der Knesset bereits zur Vertrauensabstimmung kommen.",
-          "perspectives": "Laut der Tagesschau und der FAZ ruft der scheidende Premier Netanjahu bereits zu öffentlichen Protesten gegen die Regierungsübernahme auf. Der Guardian und die New York Times betonen den politischen Bruch, da die Thora-Partei ein langjähriger Verbündeter Netanjahus war, der nun die Ablösung des Premierministers vorantreibe. Die New York Times verweist zudem auf anhaltende Streitigkeiten um die Wehrpflicht von Religionsschülern.",
+          "headline": "Israel: Knesset stimmt über Machtwechsel und Eisenkot-Koalition ab",
+          "summary": "In Israel entscheidet das Parlament laut Tagesschau heute, laut Spiegel und New York Times am Donnerstag über eine Ablösung von Ministerpräsident Netanjahu bzw. eine neue Regierung. Oppositionsführer Eisenkot konnte sich vor der Abstimmung die Unterstützung der ultraorthodoxen Partei UTJ sichern. Eine mögliche Minderheitsregierung stünde jedoch vor schwierigen Herausforderungen.",
+          "perspectives": "Beim Abstimmungszeitpunkt weichen die Berichte ab: Die Tagesschau meldet eine Entscheidung am heutigen Tag, während Spiegel und New York Times von Donnerstag berichten. Die NZZ hebt hervor, dass Netanjahu sich nicht geschlagen gibt und seine Anhänger Verrat wittern. Der Spiegel betont, dass Eisenkot für das Bündnis den Ultraorthodoxen Zugeständnisse machen musste. Die New York Times stellt heraus, dass die Vereinbarung mit der ultraorthodoxen Partei den Weg für das Parlamentsvotum über die Koalition am Donnerstag geebnet hat.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html"
+              "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
             },
             {
-              "name": "FAZ",
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/das-ende-der-aera-netanyahu-ld.10087412"
+            },
+            {
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-13-verletzte-bei-huthi-angriff-auf-wolkenkratzer-in-riad-faz-200583539.html"
+              "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-ultraorthodoxe-treten-in-koalition-ein-abstimmung-am-donnerstag-a-530219c0-36bd-4198-a8ab-6b53348ccaef"
             },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
             }
           ],
-          "time": "2026-12-08T17:51:35+00:00",
+          "time": "2026-12-09T19:38:42+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/103a5312-9e7f-4337-bc5d-0969634185f1/AAABoliDDZA/AAABnSSvrFg/16x9-big/netanjahu-430.jpg?width=1024",
+            "url": "https://images.tagesschau.de/image/d7c72d40-c5eb-40df-a121-a415a1ce91bc/AAABol4hIaA/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-104.jpg?width=1024",
             "source": "Tagesschau"
           }
         },
         {
           "id": "p2",
-          "headline": "Huthi-Miliz trifft Wolkenkratzer in Riad – 13 Verletzte",
-          "summary": "Bei einem Angriff der jemenitischen Huthi-Miliz ist der Kingdom Tower in der saudi-arabischen Hauptstadt Riad beschädigt worden. Nach Behördenangaben wurden durch den Einschlag in das markante Wahrzeichen 13 Menschen verletzt. Es handelt sich um den dritten Angriff auf ein Wahrzeichen bzw. einen Wolkenkratzer in der Hauptstadt binnen einer Woche.",
-          "perspectives": "Handelsblatt, Guardian und New York Times beziffern die Zahl der Verletzten übereinstimmend mit 13 Personen (die Tagesschau nennt keine Zahl). Der Guardian hebt hervor, dass das Gebäude mit seiner charakteristischen Form eines umgekehrten Flaschenöffners getroffen wurde. Die New York Times stellt in den Vordergrund, dass die vom Iran unterstützten Rebellen weiterhin in der Lage sind, Ziele tief im saudi-arabischen Kernland zu treffen.",
+          "headline": "Nach Siegmund-Wahl: Merz unter Druck und Debatte um CDU-Stimmen",
+          "summary": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten nimmt dieser heute erstmals an der Ministerpräsidentenkonferenz teil. Bundeskanzler Merz gerät wegen des Verdachts auf CDU-Abweichler unter Druck und droht mit Parteiausschlüssen. Die SPD sieht die Bundeskoalition durch die Vorgänge zusätzlich belastet.",
+          "perspectives": "Der Guardian betont Merz' energische Zurückweisung jeglicher Spekulationen über Unterstützung aus den eigenen Reihen. Das Handelsblatt rückt Warnungen von Parteienforschern vor einem Autoritätsverlust des Kanzlers und einer Erosion der Brandmauer in den Fokus. Die Tagesschau thematisiert den diplomatischen Spagat der Länderchefs beim Treffen, während der Spiegel über den persönlichen Umgang von Grünen-Politiker Özdemir mit Siegmund berichtet.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+              "url": "https://www.spiegel.de/politik/cem-oezdemir-will-ulrich-siegmund-die-hand-geben-aber-nicht-seine-handynummer-a-e95c20cf-51df-4213-8653-018f6d756768"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/saudi-arabien-13-verletzte-bei-huthi-angriff-auf-wolkenkratzer-in-riad/100276184.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-machtuebernahme-setzt-merz-unter-druck/100276136.html"
             },
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
             }
           ],
-          "time": "2026-12-09T02:32:45+00:00",
+          "time": "2026-12-09T18:31:33+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/a9139c3f-9665-42c9-8592-f78793211c8a/AAABolibZZE/AAABnSSvrFg/16x9-big/kingdom-tower-100.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://cdn.prod.www.spiegel.de/images/8761c9c0-fcd1-4a4b-9cf6-10e08d98a007_w520_r2.08_fpx42.46_fpy45.jpg",
+            "source": "Spiegel"
           }
         },
         {
           "id": "p3",
-          "headline": "US-Senat billigt Trumps Nukleardeal mit Saudi-Arabien",
-          "summary": "Der US-Senat hat eine Initiative blockiert, die den Transfer von Atomtechnologie an Saudi-Arabien durch die Regierung von Donald Trump verhindern sollte. Damit ist der Weg für das umstrittene bilaterale Abkommen weitgehend frei. Kritiker befürchten ein atomares Wettrüsten im Nahen Osten.",
-          "perspectives": "Das Handelsblatt spricht von einem nur knapp abgewendeten Veto gegen Trumps Atomabkommen. Der Guardian betont hingegen, dass die Abstimmung das Abkommen mit Kronprinz Mohammed bin Salman praktisch besiegelt habe, welcher zuvor ein atomares Nachziehen bei einer iranischen Bombe angekündigt hatte. Die New York Times stellt die scharfen Warnungen der Demokraten vor der Demontage jahrzehntelanger Nichtverbreitungspolitik in den Fokus.",
+          "headline": "Bundestag beschließt Widerspruchsregelung bei Organspenden",
+          "summary": "Der Bundestag hat eine grundlegende Reform der Organspende in Deutschland beschlossen. Künftig gilt grundsätzlich jeder Bürger als Spender, es sei denn, es liegt ein ausdrücklicher Widerspruch vor. Die Neuregelung folgt auf eine jahrzehntelange parlamentarische Debatte.",
+          "perspectives": "Das Handelsblatt zitiert einen Patientenschützer, der von einem „Pseudosieg“ spricht, und verweist auf Stimmen, die Patientenrechte unzulässig umgangen sehen. Die FAZ stellt die historische Dimension nach jahrzehntelanger Debatte und die Verschiebung der parlamentarischen Mehrheiten heraus. Die Zeit berichtet sachlich über den Beschluss und die geplante Neuregelung.",
           "sources": [
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-blockiert-veto-gegen-trumps-atomabkommen-mit-saudi-arabien-nur-knapp/29669594.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/regelaenderung-beschlossen-patientenschuetzer-nennt-organspende-beschluss-pseudosieg/100276565.html"
             },
             {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/inland/fuer-mehr-organspenden-bundestag-beschliesst-widerspruchsregelung-201761328.html"
             },
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html"
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/bundestag-beschliesst-widerspruchsregelung-fuer-organspende"
             }
           ],
-          "time": "2026-12-08T23:47:22+00:00",
+          "time": "2026-12-09T19:54:50+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/KldHwnsZbymg/cover/900/506/0/0/201/200/0.5/0.5/urnnewsmldpa.com20090101261204-99-473578.jpg",
+            "url": "https://images.handelsblatt.com/Yc3WICUw3FE0/cover/900/506/0/0/107/106/0.5/0.5/organspende.jpg",
             "source": "Handelsblatt"
           }
         },
         {
           "id": "p4",
-          "headline": "Ocasio-Cortez strebt 2028 Senatssitz an – Pelosi tritt ab",
-          "summary": "Die US-Abgeordnete Alexandria Ocasio-Cortez hat ihre Kandidatur für den US-Senat im Jahr 2028 bekanntgegeben, wo sie den Sitz des ausscheidenden Chuck Schumer anstrebt. Gleichzeitig verabschiedet sich die frühere Sprecherin Nancy Pelosi nach fast vier Jahrzehnten aus dem Kongress.",
-          "perspectives": "BBC und Financial Times heben hervor, dass Ocasio-Cortez' Schritt das Präsidentschaftsrennen der Demokraten für 2028 völlig öffnet und Progressive ohne klaren nationalen Spitzenkandidaten zurücklässt. Die Zeit und der Guardian stellen Pelosis Abschiedsrede ins Zentrum, in der sie ihre Partei zu einem tiefgreifenden Wandel aufforderte.",
+          "headline": "US-Repräsentantenhaus billigt Übergangshaushalt gegen Shutdown",
+          "summary": "Das US-Repräsentantenhaus hat eine Übergangsfinanzierung verabschiedet, um einen Stillstand der Bundesbehörden abzuwenden. Da ein Gesetzespaket im Senat zuvor scheiterte, bleibt eine Gesamteinigung im US-Kongress vor Ablauf der Frist am Freitag offen. Strittig sind insbesondere Gelder für den Iran-Krieg.",
+          "perspectives": "Das Handelsblatt streicht heraus, dass vor allem der Streit um Finanzmittel für den Iran-Krieg eine Einigung erschwert. Der Guardian berichtet detailliert, dass vier Republikaner zusammen mit den Demokraten das Senatspaket blockiert haben. Die Financial Times betont, dass der Senat weiterhin auf ein umfassenderes Haushaltsabkommen pocht, während das Repräsentantenhaus nur eine Frist bis März anstrebt.",
           "sources": [
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1"
+            },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/nancy-pelosi-kongress-ruecktritt-repraesentantenhaus-usa"
+              "url": "https://www.zeit.de/politik/ausland/2026-12/us-haushaltsstreit-uebergangsbudget-shutdown-repraesentantenhaus"
             },
             {
               "name": "Guardian",
               "country": "UK",
-              "url": "https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech"
+              "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
             },
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1"
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/usa-us-repraesentantenhaus-billigt-uebergangshaushalt-senatspaket-scheitert/100276562.html"
             }
           ],
-          "time": "2026-12-09T00:48:47+00:00",
+          "time": "2026-12-10T00:37:34+00:00",
           "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/nancy-pelosi-kongress-ruecktritt-repraesentantenhaus-usa-foto-1/wide__820x461",
+            "url": "https://img.zeit.de/politik/ausland/2026-12/us-haushaltsstreit-uebergangsbudget-shutdown-repraesentantenhaus-foto-1/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Anschlagsversuch auf Kolumbiens Präsidenten per Drohne gemeldet",
+          "summary": "Kolumbiens Staatschef Abelardo de la Espriella hat erklärt, Ziel eines Attentats mit einer sprengstoffbeladenen Drohne geworden zu sein. Der Angriff habe seinem Hubschrauber in Pasto gegolten, forderte jedoch laut New York Times wenige Häuserblocks vom Landeplatz entfernt das Leben einer Frau. Die Detonation war zunächst für einen Haushaltsunfall gehalten worden.",
+          "perspectives": "Handelsblatt und NZZ betonen übereinstimmend, dass die Detonation zunächst als gewöhnlicher häuslicher Unfall eingestuft wurde. Die New York Times hebt hervor, dass die Explosion eine Frau wenige Häuserblocks vom Landeplatz entfernt tötete. Bei den Verantwortlichen widersprechen sich die Quellen: Der Spiegel berichtet, der Präsident mache eine Splittergruppe der Farc-Guerilla verantwortlich, während die NZZ meldet, er bezichtige Drogenbanden.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/explosion-in-pasto-kolumbiens-praesident-spricht-von-anschlagsversuch-mit-drohne/100276551.html"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/explodierende-drohne-kolumbiens-praesident-spricht-von-versuchtem-attentat-ld.10088213"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/kolumbien-praesident-berichtet-von-versuchtem-anschlag-auf-seinen-helikopter-a-703d83b1-eb40-4e13-89d8-85ba77732db1"
+            }
+          ],
+          "time": "2026-12-09T22:44:00+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/fZ8VipSNrxBb/cover/900/506/0/0/107/106/0.5/0.5/amtseinfuehrung-von-kolumbiens-neuem-praesidenten.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "p6",
+          "headline": "US-Repräsentantenhaus stimmt für Verkaufsverbot chinesischer Autos",
+          "summary": "Das US-Repräsentantenhaus hat für ein Gesetz gestimmt, das den Import und Verkauf chinesischer Autos in den Vereinigten Staaten untersagen soll. Die Abgeordneten begründen die Maßnahme mit der Bedrohung für die heimische Industrie. Der Gesetzentwurf muss noch vom Senat gebilligt werden.",
+          "perspectives": "Die New York Times verweist auf Kritik, wonach das protektionistische Gesetz die internationale Wettbewerbsfähigkeit von US-Herstellern beeinträchtigen könnte. Die Zeit legt den Fokus darauf, dass US-Abgeordnete chinesische Autos als Bedrohung für die heimische Industrie einstufen und deren Import verhindern wollen.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/connected-vehicle-security-act-usa-chinesische-autos-gesetz"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+            }
+          ],
+          "time": "2026-12-10T02:38:18+00:00",
+          "image": {
+            "url": "https://img.zeit.de/politik/ausland/2026-12/connected-vehicle-security-act-usa-chinesische-autos-gesetz-foto-1/wide__820x461",
             "source": "Zeit"
           }
         }
@@ -145,124 +201,96 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Karlsruhe kippt beschränkte Verlustverrechnung bei Aktien",
-          "summary": "Das Bundesverfassungsgericht hat die steuerlich beschränkte Verrechnung von Aktienverlusten für verfassungswidrig erklärt. Bislang durften diese Verluste nur mit Aktiengewinnen und nicht mit anderen Einkünften verrechnet werden. Der Gesetzgeber wurde verpflichtet, bis Ende 2027 eine Neuregelung zu beschließen.",
-          "perspectives": "FAZ, Handelsblatt und Tagesschau berichten übereinstimmend über den Beschluss des Verfassungsgerichts; die FAZ nennt dabei explizit die Frist bis Ende 2027 für den Gesetzgeber. Das Handelsblatt wertet das Urteil als gute Nachricht für Anleger, merkt aber an, dass sie noch Geduld brauchen.",
-          "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/finanzen/bundesverfassungsgericht-erklaert-verlustverrechnung-bei-aktien-fuer-verfassungswidrig-201755603.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
-            }
-          ],
-          "time": "2026-12-08T12:38:02+00:00",
-          "image": {
-            "url": "https://media0.faz.net/image/257227911f88/w6144h3456x0y0/202611/4a566dbe-efe4-4be3-b3fd-74b5c94c3ad6/hut-ab-das-verfassungsgericht.webp",
-            "source": "FAZ"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "Volkswagen senkt Jahresprognose und baut Stellen ab",
-          "summary": "Der Volkswagen-Konzern hat seine Umsatzprognose für 2026 um rund fünf Milliarden Euro gesenkt und erwartet eine operative Marge von etwa einem Prozent. Zeitgleich forciert das Management den Stellenabbau bei den Kernmarken. Bei der Tochter Audi droht ein Streit mit den Gewerkschaften über den Abbau tausender Arbeitsplätze.",
-          "perspectives": "Die Zeit und das Handelsblatt berichten über die erneute Korrektur der Prognose, wobei die Zeit den Umsatzrückgang um fünf Milliarden Euro und die operative Marge von rund einem Prozent beziffert. Das Handelsblatt hebt hervor, dass beim Stellenabbau Tempo herrsche und der Verkauf des Motorenbauers Everllence Geld einspüle. Der Guardian fokussiert sich auf Audi, wo der geplante Abbau von 12.500 Stellen zu einem Konflikt mit den Gewerkschaften führt.",
-          "sources": [
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/vw-prognose-umsatz-marge-motorenbauer-everllence"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/konzernumbau-volkswagen-korrigiert-prognose-erneut/100276149.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals"
-            }
-          ],
-          "time": "2026-12-08T15:27:35+00:00",
-          "image": {
-            "url": "https://img.zeit.de/wirtschaft/2026-12/vw-prognose-umsatz-marge-motorenbauer-everllence-foto-1/wide__820x461",
-            "source": "Zeit"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "Firmenpleiten in Deutschland auf Höchststand seit 2012",
-          "summary": "In Deutschland hat die Zahl der Unternehmensinsolvenzen im laufenden Jahr mehr als 26.000 Fälle erreicht. Dies ist der höchste Stand seit 2012. Laut FAZ sind 305.000 Beschäftigte von den Pleiten betroffen, wobei neben der Industrie auch personalintensive Dienstleister und Warenhäuser unter Druck geraten.",
-          "perspectives": "Spiegel und Zeit nennen übereinstimmend mehr als 26.000 Firmenpleiten, wobei der Spiegel auf den Höchststand seit 2012 und die Zeit auf den höchsten Stand seit 14 Jahren verweist (sowie auf die Verwundbarkeit junger Betriebe). Die FAZ stellt heraus, dass bundesweit 305.000 Beschäftigte betroffen sind. Die Tagesschau betont, dass der rasante Anstieg fast alle Branchen gleich hart trifft.",
-          "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/firmeninsolvenzen-auf-hoechststand-seit-2012-305-000-beschaeftigte-betroffen-201754850.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/unternehmensinsolvenzen-deutschland-creditreform-2026-gxe"
-            }
-          ],
-          "time": "2026-12-08T10:22:21+00:00",
-          "image": {
-            "url": "https://media0.faz.net/image/fc589616c556/w4500h2531x0y394/202612/64cbb172-3806-49c0-99bd-bea64dc1cbec/schon-zum-vierten-mal.webp",
-            "source": "FAZ"
-          }
-        },
-        {
-          "id": "w4",
-          "headline": "Trump erhöht Druck auf Fed vor anstehendem Zinsentscheid",
-          "summary": "US-Präsident Donald Trump fordert unmittelbar vor der Sitzung der Federal Reserve die weltweit niedrigsten Zinssätze. Zudem hat er sich in persönlichen Schreiben direkt an Fed-Gouverneure gewandt. An den Finanzmärkten wird ungeachtet des politischen Drucks mehrheitlich mit einer Zinserhöhung gerechnet.",
-          "perspectives": "Die New York Times berichtet über persönliche Schreiben Trumps an Gouverneure des Fed-Direktoriums. Laut CNBC wird eine Erhöhung der Zinsen um 25 Basispunkte auf 4% bis 4,25% erwartet, während auch die NZZ prognostiziert, dass die Fed Trumps Forderung nach einer Zinssenkung ignorieren und den Leitzins wohl abermals anheben wird. Das Handelsblatt beschreibt die Sitzung als heikle Mission zwischen hartnäckiger Inflation und Börsensorgen.",
+          "headline": "Fed hebt Leitzins gegen Trumps Widerstand erneut an",
+          "summary": "Die US-Notenbank Federal Reserve hat ihren Leitzins um 0,25 Prozentpunkte angehoben und weitere Erhöhungen in Aussicht gestellt. Die Notenbank reagiert damit auf die anhaltende Inflation in den USA. Sie widersetzte sich erneut den öffentlichen Forderungen von Präsident Donald Trump nach Zinssenkungen.",
+          "perspectives": "Die FAZ zitiert Trumps Vorwurf, die Federal Reserve ersticke die größte Konjunktur der US-Geschichte. Die Financial Times streicht heraus, dass die Notenbank die Zinsen zum zweiten Mal im Jahr 2026 erhöht hat und den Schritt mit falkenhaften Prognosen untermauert. Die Zeit und die New York Times betonen die Unnachgiebigkeit der Währungshüter gegenüber dem Druck und den Einflussversuchen von Präsident Trump.",
           "sources": [
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html"
+              "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
             },
             {
-              "name": "CNBC",
-              "country": "US",
-              "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/finanzen/fed-erhoeht-leitzins-auf-4-00-bis-4-25-prozent-trotz-druck-von-trump-201761178.html"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1"
+            }
+          ],
+          "time": "2026-12-09T21:48:49+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
+            "source": "New York Times"
+          }
+        },
+        {
+          "id": "w2",
+          "headline": "Nvidia kürzt Chef-Gehalt drastisch und warnt vor erheblichen Strafen",
+          "summary": "Nvidia hat seinen verspäteten Quartalsbericht nachgereicht und vor erheblichen Bußgeldern wegen möglicher Exportkontrollverstöße bei Taiwan-Lieferungen gewarnt. Zudem kürzt der Konzern das Grundgehalt von Chef Jensen Huang auf einen Dollar; Huang verzichtet auf Boni und Aktienpakete. Hintergrund sind behördliche Ermittlungen rund um eine Spionageaffäre.",
+          "perspectives": "Die BBC rückt die Vorwürfe um einen chinesischen Spionageskandal in den Mittelpunkt, während die NZZ und das Handelsblatt primär die materiellen Risiken durch mögliche Verletzungen von Exportkontrollen in Taiwan betonen. Die Zeit berichtet präzise, dass Huangs Gehalt bis 2028 auf das symbolische Grundgehalt begrenzt bleibt und er komplett auf Aktienpakete verzichtet.",
+          "sources": [
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/federal-reserve-droht-ein-schrecklicher-fehler-bei-der-zinspolitik/100274502.html"
+              "url": "https://www.handelsblatt.com/technik/it-internet/chip-konzern-nvidia-fuerchtet-erhebliche-strafen-wegen-taiwan-lieferungen/100276560.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/nvidia-jensen-huang-gehalt-ein-dollar-spionage-megaspeed-china"
             },
             {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/wirtschaft/donald-trump-will-eine-riesige-zinssenkung-aber-das-fed-wird-ihn-ignorieren-und-den-leitzins-wohl-abermals-erhoehen-ld.10082601"
+              "url": "https://www.nzz.ch/wirtschaft/nvidia-legt-seinen-verspaeteten-finanzbericht-offen-jensen-huang-verzichtet-auf-lohn-und-boni-ld.10088135"
             }
           ],
-          "time": "2026-12-08T09:41:05+00:00",
+          "time": "2026-12-09T23:48:10+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+            "source": "BBC"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "EU einigt sich auf Rechtsrahmen für den digitalen Euro",
+          "summary": "Die EU-Staaten und das Europaparlament haben sich auf die rechtlichen Rahmenbedingungen für die Einführung des digitalen Euro verständigt. Das Zahlungsmittel soll Bargeld ergänzen und Bürgern künftig auch Offline-Transaktionen ermöglichen. Die Europäische Zentralbank plant den operativen Start für 2029.",
+          "perspectives": "Die FAZ berichtet über die Akzeptanzpflicht für Händler sowie Offline-Zahlungen, warnt jedoch davor, dass bei einem Verlust des Handys auch das Geld verloren sein könnte. Die Zeit hebt hervor, dass der digitale Euro Bargeld ergänzen und Europas Abhängigkeit von US-Zahlungsdienstleistern verringern soll (Start für 2029 geplant). Das Handelsblatt berichtet über die vorläufige Einigung von EU-Staaten und Europaparlament auf die rechtlichen Grundlagen.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2026-12/digitaler-euro-ezb-eu-bargeld-zahlungen-wallet"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/finanzen/eu-macht-weg-frei-fuer-digitalen-euro-accg-201761695.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/waehrung-eu-macht-weg-frei-fuer-digitalen-euro/100276569.html"
+            }
+          ],
+          "time": "2026-12-10T02:50:02+00:00",
+          "image": {
+            "url": "https://img.zeit.de/wirtschaft/2026-12/digitaler-euro-ezb-eu-bargeld-zahlungen-wallet-foto-1/wide__820x461",
+            "source": "Zeit"
           }
         }
       ]
@@ -271,203 +299,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+      "headline": "Schwesig will für SPD-Parteivorsitz kandidieren",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
-      "time": "2026-12-08T08:06:21+00:00",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+      "time": "2026-12-09T19:39:49+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/d3d7a309-4516-4df9-8739-f1c3a3656973/AAABolSTiwc/AAABnSSvrFg/16x9-big/social-media-apps-104.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/4a6a575e-5a2e-4100-b5c1-773f1d54f594/AAABolwiaq8/AAABnSSvrFg/16x9-big/schwesig-430.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Atomkraft: Frankreich kündigt Bau von acht neuen Atomreaktoren an",
+      "headline": "USA und Russland: US-Justizministerium bestätigt Russlandreise von FBI-Chef Kash Patel",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/atomkraft-frankreich-emmanuel-macron-edf-reaktoren",
-      "time": "2026-12-09T03:09:54+00:00",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/kash-patel-fbi-russland-reise-todd-blanche",
+      "time": "2026-12-10T03:03:20+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/2026-12/quallen-legen-groesstes-franzoesisches-atomkraftwerk-lahm-bild/wide__820x461"
+      "image": "https://img.zeit.de/politik/ausland/2026-12/kash-patel-fbi-russland-reise-todd-blanche-foto-1/wide__820x461"
     },
     {
       "section": "politik",
-      "headline": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
+      "headline": "Pistorius stellt neue Bundeswehr-Struktur vor",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-      "time": "2026-12-08T10:31:47+00:00",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html",
+      "time": "2026-12-09T18:56:47+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/caacaa3b-9fbc-4fb1-af61-db818b57332c/AAABolwVBPE/AAABnSSvrFg/16x9-big/pistorius-bundeswehr-124.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Haushaltsstreit: Trump droht bei Shutdown mit Ende der Ukrainehilfen",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/trump-droht-bei-shutdown-mit-ende-der-ukrainehilfen-201754886.html",
-      "time": "2026-12-08T13:42:07+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/470ae29e3bc6/w5107h2873x0y168/202412/43601.0.892543561/us-soldaten-bei-einem.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Anklage: US-Justiz wirft chinesischem Manager Schmuggel von Nvidia-Chips vor",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/super-micro-computer-schmuggel-nvidia-chips-china-megaspeed-alice-huang",
-      "time": "2026-12-08T19:53:31+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/super-micro-computer-schmuggel-nvidia-chips-china-megaspeed-alice-huang-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+      "headline": "12-Uhr-Regel an Tankstellen wird abgeschafft",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
-      "time": "2026-12-08T07:17:33+00:00",
+      "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
+      "time": "2026-12-09T14:10:14+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/bbaab05b-947d-4639-a80b-b6661cf7ff0f/AAABolSBVl4/AAABnSSvrFg/16x9-big/rutte-316.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/c907e0af-3bd4-466f-8713-97bbaff844fd/AAABolotOJ0/AAABnSSvrFg/16x9-big/tankstelle-414.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Machtprobe im Libanon: Machtkampf zwischen Hisbollah und Regierung im Libanon",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/machtprobe-im-libanon-machtkampf-zwischen-hisbollah-und-regierung-im-libanon/100276155.html",
-      "time": "2026-12-08T19:46:13+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/BpsUwIUlolBH/cover/900/506/0/0/107/106/0.5/0.5/proteste-im-libanon.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Haushaltsstreit: Frankreichs Regierung droht Misstrauensvotum",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/haushaltsstreit-frankreichs-regierung-droht-misstrauensvotum/100276131.html",
-      "time": "2026-12-08T16:57:35+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/gvPxJwJ8SIlL/cover/900/506/0/0/0/424/0.5/0.5/08.12.2026-frankreich-paris-der-franzoesische-premier-sebastien-lecornu-gestikuliert-waehrend-er-b.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Industrieproduktion: Produktion in Deutschland ist im Oktober unerwartet stark gesunken",
+      "headline": "Marco Rubio: Kriegsende in der Ukraine laut US-Außenminister nicht in Sicht",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/industrieproduktion-produktion-deutschland-autoindustrie-gxe",
-      "time": "2026-12-08T08:05:39+00:00",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/marco-rubio-usa-wolodymyr-selenskyj-ukraine-kriegsende",
+      "time": "2026-12-09T22:45:47+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/industrieproduktion-produktion-deutschland-autoindustrie-gxe-foto-1/wide__820x461"
+      "image": "https://img.zeit.de/politik/ausland/2026-12/marco-rubio-usa-wolodymyr-selenskyj-ukraine-kriegsende-foto-1/wide__820x461"
     },
     {
       "section": "wirtschaft",
-      "headline": "Künstliche Intelligenz: Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+      "headline": "Trump als Vorbild: Die EU will China mit Zöllen und Quoten bestrafen, wenn es Europa wirtschaftlich bedrängt",
+      "source": "NZZ",
+      "country": "CH",
+      "url": "https://www.nzz.ch/wirtschaft/trump-als-vorbild-die-eu-will-china-mit-zoellen-und-quoten-bestrafen-wenn-es-europa-wirtschaftlich-bedraengt-ld.10087304",
+      "time": "2026-12-09T14:20:45+00:00",
+      "opinion": false,
+      "image": "https://img-msp-prod.nzz.ch/2026/12/09/143acde7-904a-430b-a5f7-56e087e1c527.jpg?width=900&height=900&fit=bounds"
+    },
+    {
+      "section": "politik",
+      "headline": "Mammutverfahren: Wirecard-Prozess: Strafanträge der Staatsanwaltschaft",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
-      "time": "2026-12-09T00:02:55+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/mammutverfahren-wirecard-prozess-strafantraege-der-staatsanwaltschaft/100276573.html",
+      "time": "2026-12-10T02:30:05+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/yAJ2iZzAO5yM/cover/900/506/0/0/164/163/0.5/0.5/urnnewsmldpa.com20090101261130-935-1777261.jpg"
+      "image": "https://images.handelsblatt.com/JuholRVbA4em/cover/900/506/0/0/169/168/0.5/0.5/wirecard-prozess-plaedoyer-der-staatsanwaltschaft.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Erneuerbare Energien: Unionsfraktion stimmt Energiepaket zu",
+      "headline": "Außenhandel: Deutsche Exporte sinken unerwartet deutlich",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu-a-70a26180-9f28-4763-81bd-133388d293c9",
-      "time": "2026-12-08T17:33:00+00:00",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/aussenhandel-deutsche-exporte-sinken-unerwartet-deutlich-a-0dfee186-71f4-4478-ad37-263e33172097",
+      "time": "2026-12-09T13:06:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/4257bb4a-37f7-4b09-ad6a-7eb0f0eb2ebc_w520_r2.08_fpx45.98_fpy46.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Bundeswehr: Immer mehr Kriegsdienstverweigerer in Deutschland",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/inland/immer-mehr-kriegsdienstverweigerer-in-deutschland-accg-201757840.html",
-      "time": "2026-12-09T01:36:49+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/c6631ba9a47d/w8640h4860x0y450/202608/43601.0.2425582637/immer-mehr-junge-deutsche.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Afghanistan: Pakistan bombardiert Grenzgebiet nach Angriff auf Mine",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5",
-      "time": "2026-12-08T06:59:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/15702f09-bbcb-4df2-b1ba-0d910284b341_w520_r2.08_fpx65.98_fpy54.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Initiative mehrerer Länder: Rückt ein AfD-Verbotsverfahren näher?",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/initiative-mehrerer-laender-rueckt-ein-afd-verbotsverfahren-naeher/100276225.html",
-      "time": "2026-12-09T03:30:05+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/RWHjZfa42-FU/cover/900/506/0/0/105/105/0.5/0.5/debatte-ueber-afd-verbotsverfahren.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/faff6fc0-bd56-4383-b2f6-f159bfcda89e_w520_r2.08_fpx40.67_fpy45.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "KI-Chatbot Grok: »New York Times« verklagt Musk-Konzern wegen KI-Training",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/digital/2026-12/new-york-times-grok-ki-elon-musk-klage",
-      "time": "2026-12-08T07:59:52+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/digital/ausland/2026-12/imago0787975415h-bild/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Donald Trump: Kommunikationsdirektor Steven Cheung verlässt das Weiße Haus",
+      "headline": "VW: Volkswagen bietet Mitarbeitenden bis zu 50.000 Euro extra für schnellen Abgang",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/donald-trump-kommunikationsdirektor-steven-cheung-verlaesst-das-weisse-haus-a-f0f03ddf-34fc-4a7f-bb47-dadbca3ef697",
-      "time": "2026-12-09T00:11:00+00:00",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/vw-bietet-mitarbeitenden-bis-zu-50-000-euro-extra-fuer-schnellen-abgang-a-51fa0b8c-fad4-4c1e-8d36-4e6ecb738bf6",
+      "time": "2026-12-09T11:29:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/19da64bb-c711-42f3-99bd-aae55ffdbf48_w520_r2.08_fpx45.33_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Einstimmiges Votum: EVP suspendiert frühere serbische Regierungspartei",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/evp-suspendiert-fruehere-serbische-regierungspartei-201756228.html",
-      "time": "2026-12-08T13:35:17+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/9a1c7949f0eb/w6278h3531x596y1576/202606/43601.0.2276742873/der-evp-vorsitzende-manfred.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Energie: Ökostrom-Anteil bricht Rekord",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/energie-oekostrom-anteil-bricht-rekord/100276224.html",
-      "time": "2026-12-09T03:30:06+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/JU4Eu8fNKTvc/cover/900/506/0/0/192/192/0.5/0.5/windraeder-in-den-wolken.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/f9aca167-c62a-48ac-8d61-1fed34535df4_w520_r2.08_fpx58.75_fpy50.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Märkte: Krise der Immobilienfonds spitzt sich zu",
-      "source": "FAZ",
+      "headline": "Gericht erlaubt Versandapotheke von dm",
+      "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/krise-der-offenen-immobilienfonds-immer-mehr-fonds-schraenken-ruecknahmen-ein-201755268.html",
-      "time": "2026-12-08T15:48:52+00:00",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
+      "time": "2026-12-09T14:20:31+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/3d8f59b8b80e/w4500h2531x0y127/0905ed5a-17a4-47c4-8f4d-298a5bc2240d-LH-Herbst-Skyline-4.jpg/frankfurter-hochhaeuser.webp"
+      "image": "https://images.tagesschau.de/image/36fcc777-655c-4efb-9539-68d405d8108e/AAABolstPtw/AAABnSSvrFg/16x9-big/dm-med-102.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "+++ Sachsen-Anhalt +++: Söder nach AfD-Erfolg – „Wir müssen mehr liefern“",
+      "headline": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "time": "2026-12-09T19:00:14+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/a749f10a183cdb3bd1762ab115f5eb7f09b33123/111_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=6e485197cad286c97f26f539f9b28b66"
+    },
+    {
+      "section": "politik",
+      "headline": "Hisbollah legt Verkehr in Beirut lahm",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
+      "time": "2026-12-09T13:54:49+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/600da25b-989b-407d-9b07-60447028e5d7/AAABolrgWMU/AAABnSSvrFg/16x9-big/libanon-beirut-blockaden-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "time": "2026-12-10T02:57:11+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/fecded438f4815d0a54d101fc13cb544f7e7818c/513_32_1734_1388/master/1734.jpg?width=700&quality=85&auto=format&fit=max&s=851c91ad87e14c284aaab84c2c4ab3b2"
+    },
+    {
+      "section": "politik",
+      "headline": "Iran steht still – um Grippewelle und Energiekrise einzudämmen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen-a-13a2ba38-d136-49fb-88b3-4350a6032a5b",
+      "time": "2026-12-09T16:21:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/cd74b4d2-9e3d-46a8-8773-53e72cca925d_w520_r2.08_fpx33.24_fpy49.86.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+      "time": "2026-12-10T03:04:29+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09evening-nl-scotus-deport-vcqj/09evening-nl-scotus-deport-vcqj-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Rekordsumme für US-Militär – Trump-Pläne gestrichen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/rekordsumme-fuer-us-militaer-trump-plaene-gestrichen-a-366defaf-c208-4dba-81a8-3563820ae7dc",
+      "time": "2026-12-10T02:32:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/f8eeab5a-147e-47d8-9853-ffcd61a6771d_w520_r2.08_fpx34.62_fpy50.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Europaparlament: Parteien der politischen Mitte einigen sich auf Programm",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm-a-7f685488-ef05-4ab0-91cf-356a65a278fe",
+      "time": "2026-12-09T15:05:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/4678c376-ad90-4215-a7ed-102ed602410e_w520_r2.08_fpx26.83_fpy49.99.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Steuern: Verfassungsgericht kippt beschränkte Verrechnung von Aktienverlusten",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-soeder-nach-afd-erfolg-wir-muessen-mehr-liefern/100137034.html",
-      "time": "2026-12-09T13:28:00+00:00",
+      "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html",
+      "time": "2026-12-09T12:07:09+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/tvgNKshNvkTb/cover/900/506/0/44/140/98/0.5/0.5/markus-soeder.jpg"
+      "image": "https://images.handelsblatt.com/KegnU3VkGc6D/cover/900/506/0/0/0/0/0.5/0.5/bgh.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Wirtschaftsministerin Reiche plant Pachtpreisdeckel bei Windkraft",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/pachtpreisdeckel-windkraft-100.html",
+      "time": "2026-12-09T10:30:24+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/6effe578-aded-4c96-9070-d5abe6ff3ce2/AAABmnF1zj4/AAABnSSvrFg/16x9-big/windraeder-174.jpg?width=1024"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Nobelpreis-Verleihung: Große Nobel-Gala: Preise für Deutsche und Menschenrechtlerin",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/technik/forschung-innovation/nobelpreis-verleihung-grosse-nobel-gala-preise-fuer-deutsche-und-menschenrechtlerin/100276586.html",
+      "time": "2026-12-10T03:30:19+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/Z1CRXfwLUNac/cover/900/506/0/0/107/107/0.5/0.5/friedensnobelpreis-2026-navanethem-pillay.jpg"
     }
   ]
 }
