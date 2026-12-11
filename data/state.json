@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:12:26+01:00",
+  "updatedAt": "2026-12-11T18:57:38+01:00",
   "morningPush": "2026-12-11",
   "breaking": [
     {
@@ -31,6 +31,41 @@
         "source": "New York Times"
       },
       "model": "gemini-3.7-flash"
+    },
+    {
+      "id": "e2026121118570",
+      "time": "2026-12-11T16:14:00+00:00",
+      "pushedAt": "2026-12-11T18:57:38+01:00",
+      "headline": "Klingbeil kandidiert nicht erneut für SPD-Vorsitz",
+      "summary": "Lars Klingbeil zieht Konsequenzen aus der internen Kritik und gibt den Parteivorsitz ab. Er werde auf dem Parteitag im Januar nicht erneut kandidieren.",
+      "reason": "Politik: Wichtige Wendung in einer Regierungspartei (Rückzug des Parteichefs).",
+      "sources": [
+        {
+          "name": "Tagesschau",
+          "country": "DE",
+          "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+        },
+        {
+          "name": "FAZ",
+          "country": "DE",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmunds-innenminister-hat-afd-akten-des-verfassungsschutzes-angefordert-faz-110093143.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "country": "DE",
+          "url": "https://www.handelsblatt.com/politik/deutschland/spd-lars-klingbeil-zieht-sich-von-parteivorsitz-zurueck/100277168.html"
+        },
+        {
+          "name": "Spiegel",
+          "country": "DE",
+          "url": "https://www.spiegel.de/politik/deutschland/spd-lars-klingbeil-tritt-nicht-erneut-als-parteichef-an-a-9ebcf7cb-232f-47fb-9a71-07e5f0ae7f20"
+        }
+      ],
+      "image": {
+        "url": "https://images.tagesschau.de/image/c6e13094-5432-406b-9649-3788c92e75a5/AAABomXjQ3k/AAABnSSvrFg/16x9-big/klingbeil-494.jpg?width=1024",
+        "source": "Tagesschau"
+      },
+      "model": "gemini-3.6-flash"
     }
   ]
 }
