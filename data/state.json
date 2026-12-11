@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:57:38+01:00",
+  "updatedAt": "2026-12-11T23:42:24+01:00",
   "morningPush": "2026-12-11",
   "breaking": [
     {
@@ -64,6 +64,36 @@
       "image": {
         "url": "https://images.tagesschau.de/image/c6e13094-5432-406b-9649-3788c92e75a5/AAABomXjQ3k/AAABnSSvrFg/16x9-big/klingbeil-494.jpg?width=1024",
         "source": "Tagesschau"
+      },
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "id": "e2026121123420",
+      "time": "2026-12-11T21:05:26+00:00",
+      "pushedAt": "2026-12-11T23:42:24+01:00",
+      "headline": "Ukraine und Russland stimmen befristeter Waffenruhe zu",
+      "summary": "Nach Gesprächen mit US-Präsident Trump haben sowohl der russische Präsident Putin als auch der ukrainische Präsident Selenskyj befristeten Feuerpausen über den Jahreswechsel zugestimmt. Zuvor hatten sich beide Seiten zudem auf einen Gefangenenaustausch geeinigt.",
+      "reason": "Krieg & Terror: Vereinbarung einer befristeten Waffenruhe / eines Waffenstillstands ist ein Wendepunkt in einem laufenden Krieg.",
+      "sources": [
+        {
+          "name": "Zeit",
+          "country": "DE",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+        },
+        {
+          "name": "BBC",
+          "country": "UK",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+        },
+        {
+          "name": "New York Times",
+          "country": "US",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+        }
+      ],
+      "image": {
+        "url": "https://img.zeit.de/politik/2026-12/russia-politics-awards-defence-bild/wide__820x461",
+        "source": "Zeit"
       },
       "model": "gemini-3.6-flash"
     }
