@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T05:11:46+01:00",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:11:31+01:00",
   "notice": null,
-  "aiModel": "gemini-3.8-flash",
-  "push": "Machtwechsel in Israel? Knesset entscheidet über Eisenkot-Regierung",
+  "aiModel": "gemini-3.7-flash",
+  "push": "Machtwechsel in Israel: Gadi Eisenkot löst Benjamin Netanjahu ab",
   "breaking": [],
   "sections": [
     {
@@ -12,185 +12,124 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Israel: Knesset stimmt über Machtwechsel und Eisenkot-Koalition ab",
-          "summary": "In Israel entscheidet das Parlament laut Tagesschau heute, laut Spiegel und New York Times am Donnerstag über eine Ablösung von Ministerpräsident Netanjahu bzw. eine neue Regierung. Oppositionsführer Eisenkot konnte sich vor der Abstimmung die Unterstützung der ultraorthodoxen Partei UTJ sichern. Eine mögliche Minderheitsregierung stünde jedoch vor schwierigen Herausforderungen.",
-          "perspectives": "Beim Abstimmungszeitpunkt weichen die Berichte ab: Die Tagesschau meldet eine Entscheidung am heutigen Tag, während Spiegel und New York Times von Donnerstag berichten. Die NZZ hebt hervor, dass Netanjahu sich nicht geschlagen gibt und seine Anhänger Verrat wittern. Der Spiegel betont, dass Eisenkot für das Bündnis den Ultraorthodoxen Zugeständnisse machen musste. Die New York Times stellt heraus, dass die Vereinbarung mit der ultraorthodoxen Partei den Weg für das Parlamentsvotum über die Koalition am Donnerstag geebnet hat.",
+          "headline": "Erste Ministerpräsidentenkonferenz mit AfD-Beteiligung",
+          "summary": "Zwei Tage nach seiner Wahl in Sachsen-Anhalt hat Ulrich Siegmund als erster AfD-Ministerpräsident an der Ministerpräsidentenkonferenz mit Bundeskanzler Friedrich Merz und den anderen Länderchefs teilgenommen. In der Sache gab es laut Merz eine streitige Diskussion über Ukrainehilfen, in der Form sei es in Ordnung gewesen.",
+          "perspectives": "Laut Zeit und Spiegel verlief das Treffen streitig beziehungsweise hitzig, insbesondere beim Thema Ukrainehilfen. Laut Guardian waren sich die anderen Länderchefs uneins darüber, wie sie mit dem neuen rechtsextremen Landeschef umgehen sollten, während Merz laut Zeit betonte, man habe sich insgesamt gut verständigt.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "Zeit",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/das-ende-der-aera-netanyahu-ld.10087412"
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-berlin-afd-ulrich-siegmund"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-ultraorthodoxe-treten-in-koalition-ein-abstimmung-am-donnerstag-a-530219c0-36bd-4198-a8ab-6b53348ccaef"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
-            }
-          ],
-          "time": "2026-12-09T19:38:42+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/d7c72d40-c5eb-40df-a121-a415a1ce91bc/AAABol4hIaA/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-104.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p2",
-          "headline": "Nach Siegmund-Wahl: Merz unter Druck und Debatte um CDU-Stimmen",
-          "summary": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten nimmt dieser heute erstmals an der Ministerpräsidentenkonferenz teil. Bundeskanzler Merz gerät wegen des Verdachts auf CDU-Abweichler unter Druck und droht mit Parteiausschlüssen. Die SPD sieht die Bundeskoalition durch die Vorgänge zusätzlich belastet.",
-          "perspectives": "Der Guardian betont Merz' energische Zurückweisung jeglicher Spekulationen über Unterstützung aus den eigenen Reihen. Das Handelsblatt rückt Warnungen von Parteienforschern vor einem Autoritätsverlust des Kanzlers und einer Erosion der Brandmauer in den Fokus. Die Tagesschau thematisiert den diplomatischen Spagat der Länderchefs beim Treffen, während der Spiegel über den persönlichen Umgang von Grünen-Politiker Özdemir mit Siegmund berichtet.",
-          "sources": [
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/cem-oezdemir-will-ulrich-siegmund-die-hand-geben-aber-nicht-seine-handynummer-a-e95c20cf-51df-4213-8653-018f6d756768"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-machtuebernahme-setzt-merz-unter-druck/100276136.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+              "url": "https://www.spiegel.de/politik/friedrich-merz-erstes-treffen-mit-siegmund-wird-zur-belastungsprobe-a-85bcd5c4-f7ec-4d39-9608-18ae7c12adce"
             },
             {
               "name": "Guardian",
               "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+              "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz"
             }
           ],
-          "time": "2026-12-09T18:31:33+00:00",
+          "time": "2026-12-10T17:22:57+00:00",
           "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/8761c9c0-fcd1-4a4b-9cf6-10e08d98a007_w520_r2.08_fpx42.46_fpy45.jpg",
-            "source": "Spiegel"
+            "url": "https://img.zeit.de/politik/2026-12/germany-politics-government-meeting-bild/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "p2",
+          "headline": "US-Repräsentantenhaus stimmt gegen Irankrieg",
+          "summary": "Das US-Repräsentantenhaus hat eine Resolution verabschiedet, die Präsident Donald Trump zum Abzug der US-Streitkräfte aus dem Konflikt mit dem Iran auffordert. Die Resolution zur Einschränkung der Kriegsvollmachten passierte das Plenum trotz republikanischer Mehrheit. Im Weißen Haus fürchtet man um Trumps Befugnisse.",
+          "perspectives": "Die New York Times hebt hervor, dass es sich bereits um die 22. Abstimmung handelte, mit der Gesetzgeber ein Kriegsende oder eine Autorisierung fordern, während der Guardian von der vierten War-Powers-Resolution berichtet.",
+          "sources": [
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/us-repraesentantenhaus-beschliesst-resolution-gegen-irankrieg-a-98cf7646-8548-47d8-8719-a017381775b1"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
+            }
+          ],
+          "time": "2026-12-10T22:56:15+00:00",
+          "image": {
+            "url": "https://i.guim.co.uk/img/media/d821c74027b5cabb736770de6cf85c138617a438/691_0_6911_5529/master/6911.jpg?width=700&quality=85&auto=format&fit=max&s=66e7c9c1e75647bba2a23ab916916351",
+            "source": "Guardian"
           }
         },
         {
           "id": "p3",
-          "headline": "Bundestag beschließt Widerspruchsregelung bei Organspenden",
-          "summary": "Der Bundestag hat eine grundlegende Reform der Organspende in Deutschland beschlossen. Künftig gilt grundsätzlich jeder Bürger als Spender, es sei denn, es liegt ein ausdrücklicher Widerspruch vor. Die Neuregelung folgt auf eine jahrzehntelange parlamentarische Debatte.",
-          "perspectives": "Das Handelsblatt zitiert einen Patientenschützer, der von einem „Pseudosieg“ spricht, und verweist auf Stimmen, die Patientenrechte unzulässig umgangen sehen. Die FAZ stellt die historische Dimension nach jahrzehntelanger Debatte und die Verschiebung der parlamentarischen Mehrheiten heraus. Die Zeit berichtet sachlich über den Beschluss und die geplante Neuregelung.",
+          "headline": "Von der Leyen kündigt Rückzug für 2029 an",
+          "summary": "Ursula von der Leyen hat bekannt gegeben, dass sie nach dem Ende ihrer aktuellen Amtszeit im Jahr 2029 nicht für eine dritte Periode als EU-Kommissionspräsidentin zur Verfügung steht. Als Grund nannte die Politikerin, künftig mehr Zeit mit ihrer Familie, ihren Kindern und Enkeln verbringen zu wollen.",
+          "perspectives": "Handelsblatt, FAZ, Tagesschau und Zeit berichten faktisch übereinstimmend über die Ankündigung von der Leyens. Das Handelsblatt ergänzt die privaten Details von sieben Kindern und sechs Enkeln und thematisiert das beginnende Rätselraten über eine mögliche Nachfolge.",
           "sources": [
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/regelaenderung-beschlossen-patientenschuetzer-nennt-organspende-beschluss-pseudosieg/100276565.html"
+              "url": "https://www.handelsblatt.com/politik/international/spitzenposten-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren/100276903.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/inland/fuer-mehr-organspenden-bundestag-beschliesst-widerspruchsregelung-201761328.html"
+              "url": "https://www.faz.net/aktuell/politik/ausland/von-der-leyen-strebt-keine-verlaengerung-an-der-kommissionsspitze-an-201765193.html"
             },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/deutschland/2026-12/bundestag-beschliesst-widerspruchsregelung-fuer-organspende"
+              "url": "https://www.zeit.de/politik/ausland/2026-12/ursula-von-der-leyen-eu-kommission-dritte-amtszeit"
             }
           ],
-          "time": "2026-12-09T19:54:50+00:00",
+          "time": "2026-12-10T19:36:42+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/Yc3WICUw3FE0/cover/900/506/0/0/107/106/0.5/0.5/organspende.jpg",
+            "url": "https://images.handelsblatt.com/92PbKfMI9QQp/cover/900/506/0/0/107/106/0.5/0.5/ursula-von-der-leyen.jpg",
             "source": "Handelsblatt"
           }
         },
         {
           "id": "p4",
-          "headline": "US-Repräsentantenhaus billigt Übergangshaushalt gegen Shutdown",
-          "summary": "Das US-Repräsentantenhaus hat eine Übergangsfinanzierung verabschiedet, um einen Stillstand der Bundesbehörden abzuwenden. Da ein Gesetzespaket im Senat zuvor scheiterte, bleibt eine Gesamteinigung im US-Kongress vor Ablauf der Frist am Freitag offen. Strittig sind insbesondere Gelder für den Iran-Krieg.",
-          "perspectives": "Das Handelsblatt streicht heraus, dass vor allem der Streit um Finanzmittel für den Iran-Krieg eine Einigung erschwert. Der Guardian berichtet detailliert, dass vier Republikaner zusammen mit den Demokraten das Senatspaket blockiert haben. Die Financial Times betont, dass der Senat weiterhin auf ein umfassenderes Haushaltsabkommen pocht, während das Repräsentantenhaus nur eine Frist bis März anstrebt.",
+          "headline": "Kanada plant ersten eigenen Auslandsnachrichtendienst",
+          "summary": "Kanada will erstmals in seiner Geschichte einen eigenständigen Auslandsgeheimdienst aufbauen, der dem britischen MI6 oder der US-amerikanischen CIA ähnelt. Premierminister Mark Carney begründete den Schritt mit gewandelten geopolitischen Allianzen und der Notwendigkeit größerer strategischer Autonomie.",
+          "perspectives": "Der Guardian und die BBC betonen gleichermaßen, dass Kanada bisher das einzige Land der G7 ohne eigenen Auslandsgeheimdienst war und auf Informationen von Verbündeten setzte. Die New York Times rückt hingegen explizit das zunehmend angespannte Verhältnis zu den USA als treibenden Faktor in den Vordergrund.",
           "sources": [
             {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/us-haushaltsstreit-uebergangsbudget-shutdown-repraesentantenhaus"
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
             },
             {
               "name": "Guardian",
               "country": "UK",
-              "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
+              "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
             },
             {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/usa-us-repraesentantenhaus-billigt-uebergangshaushalt-senatspaket-scheitert/100276562.html"
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1"
             }
           ],
-          "time": "2026-12-10T00:37:34+00:00",
+          "time": "2026-12-10T15:54:51+00:00",
           "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/us-haushaltsstreit-uebergangsbudget-shutdown-repraesentantenhaus-foto-1/wide__820x461",
-            "source": "Zeit"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Anschlagsversuch auf Kolumbiens Präsidenten per Drohne gemeldet",
-          "summary": "Kolumbiens Staatschef Abelardo de la Espriella hat erklärt, Ziel eines Attentats mit einer sprengstoffbeladenen Drohne geworden zu sein. Der Angriff habe seinem Hubschrauber in Pasto gegolten, forderte jedoch laut New York Times wenige Häuserblocks vom Landeplatz entfernt das Leben einer Frau. Die Detonation war zunächst für einen Haushaltsunfall gehalten worden.",
-          "perspectives": "Handelsblatt und NZZ betonen übereinstimmend, dass die Detonation zunächst als gewöhnlicher häuslicher Unfall eingestuft wurde. Die New York Times hebt hervor, dass die Explosion eine Frau wenige Häuserblocks vom Landeplatz entfernt tötete. Bei den Verantwortlichen widersprechen sich die Quellen: Der Spiegel berichtet, der Präsident mache eine Splittergruppe der Farc-Guerilla verantwortlich, während die NZZ meldet, er bezichtige Drogenbanden.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/explosion-in-pasto-kolumbiens-praesident-spricht-von-anschlagsversuch-mit-drohne/100276551.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/explodierende-drohne-kolumbiens-praesident-spricht-von-versuchtem-attentat-ld.10088213"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/kolumbien-praesident-berichtet-von-versuchtem-anschlag-auf-seinen-helikopter-a-703d83b1-eb40-4e13-89d8-85ba77732db1"
-            }
-          ],
-          "time": "2026-12-09T22:44:00+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/fZ8VipSNrxBb/cover/900/506/0/0/107/106/0.5/0.5/amtseinfuehrung-von-kolumbiens-neuem-praesidenten.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "p6",
-          "headline": "US-Repräsentantenhaus stimmt für Verkaufsverbot chinesischer Autos",
-          "summary": "Das US-Repräsentantenhaus hat für ein Gesetz gestimmt, das den Import und Verkauf chinesischer Autos in den Vereinigten Staaten untersagen soll. Die Abgeordneten begründen die Maßnahme mit der Bedrohung für die heimische Industrie. Der Gesetzentwurf muss noch vom Senat gebilligt werden.",
-          "perspectives": "Die New York Times verweist auf Kritik, wonach das protektionistische Gesetz die internationale Wettbewerbsfähigkeit von US-Herstellern beeinträchtigen könnte. Die Zeit legt den Fokus darauf, dass US-Abgeordnete chinesische Autos als Bedrohung für die heimische Industrie einstufen und deren Import verhindern wollen.",
-          "sources": [
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/connected-vehicle-security-act-usa-chinesische-autos-gesetz"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
-            }
-          ],
-          "time": "2026-12-10T02:38:18+00:00",
-          "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/connected-vehicle-security-act-usa-chinesische-autos-gesetz-foto-1/wide__820x461",
-            "source": "Zeit"
+            "url": "https://static01.nyt.com/images/2026/12/10/world/10int-canada-intelligence/10int-canada-intelligence-mediumSquareAt3X.jpg",
+            "source": "New York Times"
           }
         }
       ]
@@ -201,96 +140,124 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Fed hebt Leitzins gegen Trumps Widerstand erneut an",
-          "summary": "Die US-Notenbank Federal Reserve hat ihren Leitzins um 0,25 Prozentpunkte angehoben und weitere Erhöhungen in Aussicht gestellt. Die Notenbank reagiert damit auf die anhaltende Inflation in den USA. Sie widersetzte sich erneut den öffentlichen Forderungen von Präsident Donald Trump nach Zinssenkungen.",
-          "perspectives": "Die FAZ zitiert Trumps Vorwurf, die Federal Reserve ersticke die größte Konjunktur der US-Geschichte. Die Financial Times streicht heraus, dass die Notenbank die Zinsen zum zweiten Mal im Jahr 2026 erhöht hat und den Schritt mit falkenhaften Prognosen untermauert. Die Zeit und die New York Times betonen die Unnachgiebigkeit der Währungshüter gegenüber dem Druck und den Einflussversuchen von Präsident Trump.",
+          "headline": "Wall Street und Asien-Börsen brechen ein",
+          "summary": "Die US-Börsen haben am Donnerstag schwere Verluste verzeichnet; der Leitindex S&P 500 verlor fast 3 Prozent. Auch an den asiatischen Märkten kam es in der Folge zu Kursrutschen. Auslöser waren anhaltend hohe Inflationsdaten in den USA von 3,7 Prozent sowie Sorgen vor weiteren Zinserhöhungen.",
+          "perspectives": "Die New York Times beziffert das Minus beim S&P 500 auf nahezu 3 Prozent und spricht vom schwächsten Tag seit fast drei Wochen. Während die Financial Times vor allem die Furcht vor weiteren US-Zinserhöhungen und Schwächen beim Yen hervorhebt, führen Guardian und New York Times zusätzlich wachsende Sorgen über überhöhte Ausgaben für Künstliche Intelligenz bzw. eine KI-Verlangsamung als Ursache an.",
           "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/us-notenbank-leitzins-federal-reserve-fed-usa"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/finanzen/fed-erhoeht-leitzins-auf-4-00-bis-4-25-prozent-trotz-druck-von-trump-201761178.html"
-            },
             {
               "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1"
+              "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
             }
           ],
-          "time": "2026-12-09T21:48:49+00:00",
+          "time": "2026-12-10T22:02:47+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
-            "source": "New York Times"
+            "url": "https://i.guim.co.uk/img/media/af5ba4661bee33d67a68bb3dda34f5bfe9c0f84a/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=b5c1b71587a9eaffa6b3e819e1ceb785",
+            "source": "Guardian"
           }
         },
         {
           "id": "w2",
-          "headline": "Nvidia kürzt Chef-Gehalt drastisch und warnt vor erheblichen Strafen",
-          "summary": "Nvidia hat seinen verspäteten Quartalsbericht nachgereicht und vor erheblichen Bußgeldern wegen möglicher Exportkontrollverstöße bei Taiwan-Lieferungen gewarnt. Zudem kürzt der Konzern das Grundgehalt von Chef Jensen Huang auf einen Dollar; Huang verzichtet auf Boni und Aktienpakete. Hintergrund sind behördliche Ermittlungen rund um eine Spionageaffäre.",
-          "perspectives": "Die BBC rückt die Vorwürfe um einen chinesischen Spionageskandal in den Mittelpunkt, während die NZZ und das Handelsblatt primär die materiellen Risiken durch mögliche Verletzungen von Exportkontrollen in Taiwan betonen. Die Zeit berichtet präzise, dass Huangs Gehalt bis 2028 auf das symbolische Grundgehalt begrenzt bleibt und er komplett auf Aktienpakete verzichtet.",
+          "headline": "Nvidia will KI-Chips künftig teils vermieten statt verkaufen",
+          "summary": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress angekündigt, das Geschäftsmodell für ausländische Kunden umzustellen, um Chipschmuggel etwa nach China zu unterbinden. Rechenzentren in ausgewählten Regionen sollen Produkte künftig auch mieten können. Huang bat zudem um Entschuldigung für mangelhaftes Urteilsvermögen.",
+          "perspectives": "Die NZZ hebt das Modell hervor, wonach Rechenzentren in ausgewählten Ländern Produkte künftig mieten können, während das Handelsblatt von einer teilweisen Vermietung spricht. Die Zeit stellt Huangs Entschuldigung für mangelhaftes Urteilsvermögen im Umgang mit einer mutmaßlichen Spionin ins Zentrum, während die BBC die Aussagen vor US-Gesetzgebern als direkte Reaktion auf Schmuggelbedenken skizziert.",
           "sources": [
             {
               "name": "BBC",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/technik/it-internet/chip-konzern-nvidia-fuerchtet-erhebliche-strafen-wegen-taiwan-lieferungen/100276560.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/nvidia-jensen-huang-gehalt-ein-dollar-spionage-megaspeed-china"
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
             },
             {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/wirtschaft/nvidia-legt-seinen-verspaeteten-finanzbericht-offen-jensen-huang-verzichtet-auf-lohn-und-boni-ld.10088135"
+              "url": "https://www.nzz.ch/wirtschaft/jensen-huang-verspricht-besserung-und-kuendigt-in-washington-ein-neues-nvidia-geschaeftsmodell-an-ld.10089321"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/chipschmuggel-china-nvidia-jensen-huang-megaspeed"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/technik/it-internet/chip-kontroverse-nvidia-chef-werden-chips-zum-teil-vermieten-statt-verkaufen/100276912.html"
             }
           ],
-          "time": "2026-12-09T23:48:10+00:00",
+          "time": "2026-12-10T22:01:38+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
             "source": "BBC"
           }
         },
         {
           "id": "w3",
-          "headline": "EU einigt sich auf Rechtsrahmen für den digitalen Euro",
-          "summary": "Die EU-Staaten und das Europaparlament haben sich auf die rechtlichen Rahmenbedingungen für die Einführung des digitalen Euro verständigt. Das Zahlungsmittel soll Bargeld ergänzen und Bürgern künftig auch Offline-Transaktionen ermöglichen. Die Europäische Zentralbank plant den operativen Start für 2029.",
-          "perspectives": "Die FAZ berichtet über die Akzeptanzpflicht für Händler sowie Offline-Zahlungen, warnt jedoch davor, dass bei einem Verlust des Handys auch das Geld verloren sein könnte. Die Zeit hebt hervor, dass der digitale Euro Bargeld ergänzen und Europas Abhängigkeit von US-Zahlungsdienstleistern verringern soll (Start für 2029 geplant). Das Handelsblatt berichtet über die vorläufige Einigung von EU-Staaten und Europaparlament auf die rechtlichen Grundlagen.",
+          "headline": "Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Braun",
+          "summary": "Am 300. Verhandlungstag im Münchner Wirecard-Prozess hat die Staatsanwaltschaft eine Freiheitsstrafe von 13 Jahren für Ex-Vorstandschef Markus Braun gefordert. Die Anklage sieht die Vorwürfe nach vier Jahren Prozess als erwiesen an. Auch für Mitangeklagte wurden mehrjährige Haftstrafen beantragt.",
+          "perspectives": "Tagesschau, Spiegel und FAZ nennen übereinstimmend die Forderung von 13 Jahren Haft für Braun. Die FAZ hebt gesondert hervor, dass die Staatsanwaltschaft den Kronzeugen Oliver Bellenhaus für glaubwürdig erachtet, während die Zeit die Feststellung der Staatsanwaltschaft über eine spektakuläre Vertuschungsmaschine und hohe kriminelle Energie betont.",
           "sources": [
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/digitaler-euro-ezb-eu-bargeld-zahlungen-wallet"
+              "url": "https://www.zeit.de/wirtschaft/2026-12/prozess-wirecard-markus-braun-gericht-staatsanwaltschaft"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/wirecard-prozess-staatsanwaeltin-beantragt-13-jahre-haft-fuer-markus-braun-a-04172490-741b-47fd-b636-18ad0c1a667b"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/finanzen/eu-macht-weg-frei-fuer-digitalen-euro-accg-201761695.html"
-            },
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wirecard-prozess-staatsanwaltschaft-fordert-13-jahre-haft-fuer-ex-wirecard-chef-markus-braun-201761394.html"
+            }
+          ],
+          "time": "2026-12-10T14:50:04+00:00",
+          "image": {
+            "url": "https://img.zeit.de/wirtschaft/2026-12/prozess-wirecard-markus-braun-gericht-staatsanwaltschaft-bild/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "Mercedes: Einigung auf längere Arbeitszeiten und Bonus-Verzicht",
+          "summary": "Bei Mercedes-Benz haben sich Aufsichtsrat und Beschäftigte auf ein Sparpaket geeinigt. Der Autobauer verabschiedet sich befristet von der 35-Stunden-Woche, die Beschäftigten stimmen einem Lohnverzicht zu und die deutschen Werke sollen erhalten bleiben. Im Gegenzug verzichtet der Vorstand auf Teile seiner Jahresboni.",
+          "perspectives": "Die Tagesschau hebt hervor, dass die Beschäftigten dem Paket zustimmten, wodurch man sich befristet von der 35-Stunden-Woche verabschiedet und alle deutschen Werke gesichert werden. Handelsblatt und Spiegel betonen gleichermaßen, dass neben den Beschäftigten auch Vorstände und die Konzernspitze auf Teile ihrer Boni verzichten müssen.",
+          "sources": [
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/waehrung-eu-macht-weg-frei-fuer-digitalen-euro/100276569.html"
+              "url": "https://www.handelsblatt.com/politik/deutschland/kompromiss-mercedes-chefs-verzichten-auf-teile-des-jahresbonus/100276895.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/mercedes-sparpaket-abgesegnet-vorstand-verzichtet-auf-teil-der-boni-a-48514610-e00d-4e2f-bc05-c338dca2ac6b"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html"
             }
           ],
-          "time": "2026-12-10T02:50:02+00:00",
+          "time": "2026-12-10T18:33:30+00:00",
           "image": {
-            "url": "https://img.zeit.de/wirtschaft/2026-12/digitaler-euro-ezb-eu-bargeld-zahlungen-wallet-foto-1/wide__820x461",
-            "source": "Zeit"
+            "url": "https://images.handelsblatt.com/LMS25UL14LR3/cover/900/506/0/0/139/139/0.5/0.5/mercedes-benz-will-arbeitskosten-senken.jpg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -298,204 +265,204 @@
   ],
   "more": [
     {
-      "section": "politik",
-      "headline": "Schwesig will für SPD-Parteivorsitz kandidieren",
+      "section": "wirtschaft",
+      "headline": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
-      "time": "2026-12-09T19:39:49+00:00",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
+      "time": "2026-12-10T04:33:21+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/4a6a575e-5a2e-4100-b5c1-773f1d54f594/AAABolwiaq8/AAABnSSvrFg/16x9-big/schwesig-430.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/c9198075-5c73-478b-a443-3600e985221c/AAABn0aTGRk/AAABnSSvrFg/16x9-big/bargeldlos-122.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "USA und Russland: US-Justizministerium bestätigt Russlandreise von FBI-Chef Kash Patel",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/kash-patel-fbi-russland-reise-todd-blanche",
-      "time": "2026-12-10T03:03:20+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/kash-patel-fbi-russland-reise-todd-blanche-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Pistorius stellt neue Bundeswehr-Struktur vor",
+      "headline": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html",
-      "time": "2026-12-09T18:56:47+00:00",
+      "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
+      "time": "2026-12-10T07:04:36+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/caacaa3b-9fbc-4fb1-af61-db818b57332c/AAABolwVBPE/AAABnSSvrFg/16x9-big/pistorius-bundeswehr-124.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/6704c9d7-89da-46bc-9cff-6461bf7dcad4/AAABol6HMeg/AAABnSSvrFg/16x9-big/organspende-transplantation-102.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "12-Uhr-Regel an Tankstellen wird abgeschafft",
+      "headline": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
-      "time": "2026-12-09T14:10:14+00:00",
+      "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
+      "time": "2026-12-10T12:42:53+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/c907e0af-3bd4-466f-8713-97bbaff844fd/AAABolotOJ0/AAABnSSvrFg/16x9-big/tankstelle-414.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/eb7961ab-13f9-46c2-a060-f1f213304c39/AAABol-6G38/AAABnSSvrFg/16x9-big/wohnungsbau-344.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Marco Rubio: Kriegsende in der Ukraine laut US-Außenminister nicht in Sicht",
-      "source": "Zeit",
+      "headline": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+      "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/marco-rubio-usa-wolodymyr-selenskyj-ukraine-kriegsende",
-      "time": "2026-12-09T22:45:47+00:00",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+      "time": "2026-12-10T15:24:56+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/marco-rubio-usa-wolodymyr-selenskyj-ukraine-kriegsende-foto-1/wide__820x461"
+      "image": "https://images.tagesschau.de/image/072654fd-1425-41ac-9d43-1da9ccd0e2d5/AAABomAbZiU/AAABnSSvrFg/16x9-big/kurth-110.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
+      "time": "2026-12-10T16:11:44+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/121a9af1-2b73-4962-9993-6cc6247fe1af/AAABomBvhaY/AAABnSSvrFg/16x9-big/rundfunkbeitrag-154.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Parteien: SPD-Chef Klingbeil bietet Bremer Regierungschef Bovenschulte seine Nachfolge an",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/spd-parteichef-klingbeil-bietet-bovenschulte-seine-nachfolge-an/100276896.html",
+      "time": "2026-12-10T20:53:27+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/ySmdBwQDffIV/cover/900/506/0/12/220/171/0.5/0.5/bundesratspraesident-andreas-bovenschulte-archivbild.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Trump als Vorbild: Die EU will China mit Zöllen und Quoten bestrafen, wenn es Europa wirtschaftlich bedrängt",
+      "headline": "Zeit für Gespräche: Trump: Werden Pause im Handelsstreit mit China verlängern",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-werden-pause-im-handelsstreit-mit-china-verlaengern-201764627.html",
+      "time": "2026-12-10T15:49:30+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/d89d2fbf4dae/w2249h1265x0y117/202612/592f00c0-9b7b-473b-9dd5-1c1db1e6ea21/koennten-sich-bald-wieder.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Entscheidung über europäischen Haushalt auf Januar verschoben",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html",
+      "time": "2026-12-10T14:26:52+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/d4ec127f-fec7-4377-b749-e307fd075671/AAABomCj1EQ/AAABnSSvrFg/16x9-big/eu-358.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Großbritannien: Eritreer dürfen nicht mehr einreisen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/grossbritannien-eritreer-duerfen-nicht-mehr-einreisen-a-16869025-9605-4e3e-b1c4-6d4bcf3b47a3",
+      "time": "2026-12-10T12:03:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/c63bd8bc-9dd5-4eed-b95e-f1c3db034db1_w520_r2.08_fpx55.6_fpy54.98.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Offenbar Attentatsversuch auf Kolumbiens Präsident",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
+      "time": "2026-12-10T10:44:22+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/0e0246d0-29eb-4c24-bab5-29ac4da87795/AAABol-N2-M/AAABnSSvrFg/16x9-big/abelardo-de-la-espriella-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+      "time": "2026-12-10T15:50:03+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/13ba34bd-441c-4e2c-80c7-1c3a014c863e/AAABomCgJgs/AAABnSSvrFg/16x9-big/putin-1604.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Athen prescht vor: Griechenland will schon im April abgelehnte Asylbewerber nach Rwanda abschieben",
       "source": "NZZ",
       "country": "CH",
-      "url": "https://www.nzz.ch/wirtschaft/trump-als-vorbild-die-eu-will-china-mit-zoellen-und-quoten-bestrafen-wenn-es-europa-wirtschaftlich-bedraengt-ld.10087304",
-      "time": "2026-12-09T14:20:45+00:00",
+      "url": "https://www.nzz.ch/international/griechenland-plant-abschiebung-abgelehnter-asylbewerber-nach-rwanda-ld.10088365",
+      "time": "2026-12-10T14:57:16+00:00",
       "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/09/143acde7-904a-430b-a5f7-56e087e1c527.jpg?width=900&height=900&fit=bounds"
+      "image": "https://img-msp-prod.nzz.ch/2026/11/16/e79e2fb8-008e-4bc1-a4a7-c75fee4fd97e.jpg?width=900&height=900&fit=bounds"
     },
     {
-      "section": "politik",
-      "headline": "Mammutverfahren: Wirecard-Prozess: Strafanträge der Staatsanwaltschaft",
+      "section": "wirtschaft",
+      "headline": "EEG: So sieht der Kompromiss zum Erneuerbaren-Ausbau aus",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundestag-beschliesst-eeg-so-sieht-der-kompromiss-zum-erneuerbaren-ausbau-aus-201758960.html",
+      "time": "2026-12-10T13:31:49+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/86ee149dbcca/w8123h4569x0y423/202612/711fe341-8c37-4f17-b9a2-998d056e5590/mancherorts-sind-die-netze.webp"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Finanzierung: Nscale stoppt Bauarbeiten von KI-Rechenzentrum für Anthropic",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/mammutverfahren-wirecard-prozess-strafantraege-der-staatsanwaltschaft/100276573.html",
-      "time": "2026-12-10T02:30:05+00:00",
+      "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html",
+      "time": "2026-12-10T17:40:53+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/JuholRVbA4em/cover/900/506/0/0/169/168/0.5/0.5/wirecard-prozess-plaedoyer-der-staatsanwaltschaft.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Außenhandel: Deutsche Exporte sinken unerwartet deutlich",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/aussenhandel-deutsche-exporte-sinken-unerwartet-deutlich-a-0dfee186-71f4-4478-ad37-263e33172097",
-      "time": "2026-12-09T13:06:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/faff6fc0-bd56-4383-b2f6-f159bfcda89e_w520_r2.08_fpx40.67_fpy45.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "VW: Volkswagen bietet Mitarbeitenden bis zu 50.000 Euro extra für schnellen Abgang",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/vw-bietet-mitarbeitenden-bis-zu-50-000-euro-extra-fuer-schnellen-abgang-a-51fa0b8c-fad4-4c1e-8d36-4e6ecb738bf6",
-      "time": "2026-12-09T11:29:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/f9aca167-c62a-48ac-8d61-1fed34535df4_w520_r2.08_fpx58.75_fpy50.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Gericht erlaubt Versandapotheke von dm",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
-      "time": "2026-12-09T14:20:31+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/36fcc777-655c-4efb-9539-68d405d8108e/AAABolstPtw/AAABnSSvrFg/16x9-big/dm-med-102.jpg?width=1024"
+      "image": "https://images.handelsblatt.com/bUwivq0oY5JT/cover/900/506/0/0/106/105/0.5/0.5/ki-firma-anthropic.jpg"
     },
     {
       "section": "politik",
-      "headline": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-      "time": "2026-12-09T19:00:14+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/a749f10a183cdb3bd1762ab115f5eb7f09b33123/111_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=6e485197cad286c97f26f539f9b28b66"
-    },
-    {
-      "section": "politik",
-      "headline": "Hisbollah legt Verkehr in Beirut lahm",
-      "source": "Tagesschau",
+      "headline": "Kriminalität: DHL meldet illegalen Zugriff auf interne Systeme",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
-      "time": "2026-12-09T13:54:49+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/kriminalitaet-dhl-meldet-illegalen-zugriff-auf-interne-systeme/100276884.html",
+      "time": "2026-12-10T17:21:09+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/600da25b-989b-407d-9b07-60447028e5d7/AAABolrgWMU/AAABnSSvrFg/16x9-big/libanon-beirut-blockaden-100.jpg?width=1024"
+      "image": "https://images.handelsblatt.com/pZ4CdkSc3wUD/cover/900/506/0/0/117/117/0.5/0.5/dhl-group-in-bonn.jpg"
     },
     {
       "section": "politik",
-      "headline": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "time": "2026-12-10T02:57:11+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/fecded438f4815d0a54d101fc13cb544f7e7818c/513_32_1734_1388/master/1734.jpg?width=700&quality=85&auto=format&fit=max&s=851c91ad87e14c284aaab84c2c4ab3b2"
-    },
-    {
-      "section": "politik",
-      "headline": "Iran steht still – um Grippewelle und Energiekrise einzudämmen",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen-a-13a2ba38-d136-49fb-88b3-4350a6032a5b",
-      "time": "2026-12-09T16:21:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/cd74b4d2-9e3d-46a8-8773-53e72cca925d_w520_r2.08_fpx33.24_fpy49.86.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+      "headline": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
       "source": "New York Times",
       "country": "US",
-      "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
-      "time": "2026-12-10T03:04:29+00:00",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
+      "time": "2026-12-10T23:14:58+00:00",
       "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09evening-nl-scotus-deport-vcqj/09evening-nl-scotus-deport-vcqj-mediumSquareAt3X.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-hqwj/10dc-cong-hqwj-mediumSquareAt3X.jpg"
     },
     {
       "section": "politik",
-      "headline": "Rekordsumme für US-Militär – Trump-Pläne gestrichen",
-      "source": "Spiegel",
+      "headline": "Frankreich: Oberstes Gericht will Marine Le Pens Berufung im März prüfen",
+      "source": "Zeit",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/rekordsumme-fuer-us-militaer-trump-plaene-gestrichen-a-366defaf-c208-4dba-81a8-3563820ae7dc",
-      "time": "2026-12-10T02:32:00+00:00",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/marine-le-pen-kassationsgericht-veruntreuung-eu-gelder-berufung",
+      "time": "2026-12-11T00:57:24+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/f8eeab5a-147e-47d8-9853-ffcd61a6771d_w520_r2.08_fpx34.62_fpy50.jpg"
+      "image": "https://img.zeit.de/politik/ausland/2026-12/marine-le-pen-kassationsgericht-veruntreuung-eu-gelder-berufung-foto-1/wide__820x461"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Die SNB bleibt sich treu und hält an den Nullzinsen fest",
+      "source": "NZZ",
+      "country": "CH",
+      "url": "https://www.nzz.ch/wirtschaft/die-snb-bleibt-sich-treu-und-haelt-unveraendert-an-den-nullzinsen-fest-ld.10082412",
+      "time": "2026-12-10T10:10:51+00:00",
+      "opinion": false,
+      "image": "https://img-msp-prod.nzz.ch/2021/11/11/290990c4-0086-4531-b613-8eb00416d446.jpeg?width=900&height=900&fit=bounds"
     },
     {
       "section": "politik",
-      "headline": "Europaparlament: Parteien der politischen Mitte einigen sich auf Programm",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm-a-7f685488-ef05-4ab0-91cf-356a65a278fe",
-      "time": "2026-12-09T15:05:00+00:00",
+      "headline": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "time": "2026-12-11T03:55:30+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/4678c376-ad90-4215-a7ed-102ed602410e_w520_r2.08_fpx26.83_fpy49.99.jpg"
+      "image": "https://i.guim.co.uk/img/media/f2b58888fb20c37a207f98ccc3111fae0da73b87/699_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=08c06f9a46bff633fe30a858fa46062e"
     },
     {
-      "section": "wirtschaft",
-      "headline": "Steuern: Verfassungsgericht kippt beschränkte Verrechnung von Aktienverlusten",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html",
-      "time": "2026-12-09T12:07:09+00:00",
+      "section": "politik",
+      "headline": "Europe can put time on the patient’s side",
+      "source": "Politico Europe",
+      "country": "EU",
+      "url": "https://www.politico.eu/sponsored-content/europe-can-put-time-on-the-patients-side/",
+      "time": "2026-12-11T04:00:00+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/KegnU3VkGc6D/cover/900/506/0/0/0/0/0.5/0.5/bgh.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Wirtschaftsministerin Reiche plant Pachtpreisdeckel bei Windkraft",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/pachtpreisdeckel-windkraft-100.html",
-      "time": "2026-12-09T10:30:24+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/6effe578-aded-4c96-9070-d5abe6ff3ce2/AAABmnF1zj4/AAABnSSvrFg/16x9-big/windraeder-174.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Nobelpreis-Verleihung: Große Nobel-Gala: Preise für Deutsche und Menschenrechtlerin",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/forschung-innovation/nobelpreis-verleihung-grosse-nobel-gala-preise-fuer-deutsche-und-menschenrechtlerin/100276586.html",
-      "time": "2026-12-10T03:30:19+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/Z1CRXfwLUNac/cover/900/506/0/0/107/107/0.5/0.5/friedensnobelpreis-2026-navanethem-pillay.jpg"
+      "image": "https://www.politico.eu/cdn-cgi/image/width=768,height=1024,fit=crop,quality=80,onerror=redirect,format=auto/wp-content/uploads/2026/12/04/Bouyer_Jerome-5-5-25.jpg"
     }
   ]
 }
