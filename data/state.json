@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:12:23+01:00",
+  "updatedAt": "2026-12-12T15:57:24+01:00",
   "morningPush": "2026-12-12",
   "breaking": [
     {
@@ -129,6 +129,36 @@
       "image": {
         "url": "https://cdn.prod.www.spiegel.de/images/b5d38cdb-d8d7-499c-9d1d-fbdd08b09924_w520_r2.08_fpx57.98_fpy55.jpg",
         "source": "Spiegel"
+      },
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "id": "e2026121215570",
+      "time": "2026-12-12T14:29:57+00:00",
+      "pushedAt": "2026-12-12T15:57:24+01:00",
+      "headline": "Belgiens Regierung nach gescheitertem Haushalt zurückgetreten",
+      "summary": "Nach dem Scheitern der monatelangen Verhandlungen über den kommenden Haushalt hat Premierminister De Wever den Rücktritt der Fünf-Parteien-Koalition eingereicht.",
+      "reason": "Politik: Sturz/Rücktritt einer Regierung in einem europäischen Land.",
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "country": "DE",
+          "url": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html"
+        },
+        {
+          "name": "Spiegel",
+          "country": "DE",
+          "url": "https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce"
+        },
+        {
+          "name": "NZZ",
+          "country": "CH",
+          "url": "https://www.nzz.ch/international/haushalt-gescheitert-belgiens-regierung-tritt-zurueck-ld.10090753"
+        }
+      ],
+      "image": {
+        "url": "https://images.handelsblatt.com/MBKT2bWKojzj/cover/900/506/0/0/0/369/0.5/0.5/archiv-19.03.2026-belgien-bruessel-der-belgische-premierminister-bart-de-wever-trifft-zum-eu-gip.jpg",
+        "source": "Handelsblatt"
       },
       "model": "gemini-3.6-flash"
     }
