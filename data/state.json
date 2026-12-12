@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:12:21+01:00",
+  "updatedAt": "2026-12-12T09:12:23+01:00",
   "morningPush": "2026-12-12",
   "breaking": [
     {
@@ -94,6 +94,41 @@
       "image": {
         "url": "https://img.zeit.de/politik/2026-12/russia-politics-awards-defence-bild/wide__820x461",
         "source": "Zeit"
+      },
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "id": "e2026121209120",
+      "time": "2026-12-12T07:31:08+00:00",
+      "pushedAt": "2026-12-12T09:12:23+01:00",
+      "headline": "Belgrad: Hunderte Verletzte bei Explosion in Munitionsfabrik",
+      "summary": "Bei einer schweren Detonation in einer Sprengstoff- und Munitionsfabrik nahe der serbischen Hauptstadt Belgrad gab es Hunderte Verletzte. Behörden und Berichte sprechen zudem von mehreren Toten.",
+      "reason": "Schweres Unglück/Katastrophe in Europa mit vielen Verletzten und mutmaßlich Toten.",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "country": "DE",
+          "url": "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a"
+        },
+        {
+          "name": "Guardian",
+          "country": "UK",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "name": "FAZ",
+          "country": "DE",
+          "url": "https://www.faz.net/aktuell/politik/ausland/viele-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-unfall-oder-anschlag-accg-201769306.html"
+        },
+        {
+          "name": "NZZ",
+          "country": "CH",
+          "url": "https://www.nzz.ch/international/explosion-in-fabrik-bei-belgrad-hunderte-personen-verletzt-ld.10090586"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.prod.www.spiegel.de/images/b5d38cdb-d8d7-499c-9d1d-fbdd08b09924_w520_r2.08_fpx57.98_fpy55.jpg",
+        "source": "Spiegel"
       },
       "model": "gemini-3.6-flash"
     }
