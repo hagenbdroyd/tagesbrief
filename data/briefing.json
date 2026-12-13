@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T05:11:38+01:00",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:11:32+01:00",
   "notice": null,
-  "aiModel": "gemini-3.8-flash",
-  "push": "Ukraine und Russland vereinbaren Feiertags-Waffenruhe",
+  "aiModel": "gemini-3.7-flash",
+  "push": "Elf Tote und 1.700 Verletzte nach Explosionen in serbischer Munitionsfabrik",
   "breaking": [],
   "sections": [
     {
@@ -12,167 +12,175 @@
       "items": [
         {
           "id": "p1",
-          "headline": "US-Kongress wendet Shutdown in letzter Minute ab",
-          "summary": "Der US-Kongress hat kurz vor Fristablauf einen Übergangshaushalt beschlossen und den Stillstand der Regierungsgeschäfte abgewendet. Laut Zeit sind die meisten Verwaltungsausgaben bis zum 19. März gesichert. US-Präsident Donald Trump kündigte an, das Gesetz rasch zu unterzeichnen.",
-          "perspectives": "Während Tagesschau, Zeit und BBC die Einigung kurz vor Fristablauf betonen, hebt die New York Times hervor, dass das Gesetz keine Beschränkungen für den Krieg mit dem Iran enthalte. Zeit nennt als einziges dieser Medien das konkrete Zieldatum 19. März. Tagesschau verweist zudem darauf, dass der Senat von den Republikanern geführt wird.",
+          "headline": "Explosionen in serbischer Sprengstofffabrik fordern viele Opfer",
+          "summary": "In einer Sprengstofffabrik bei Belgrad haben schwere Explosionen mindestens elf Menschen getötet und mehr als 1.700 verletzt. Die Detonationen zerstörten umliegende Gebäude, woraufhin die Regierung eine dreitägige Staatstrauer ausrief.",
+          "perspectives": "Tagesschau und BBC sprechen von elf Toten, während die Zahl der Verletzten von „fast 1.800“ (Tagesschau) bis „mehr als 1.700“ (BBC, Guardian) reicht. Die BBC betont vor allem Seismik-Daten, laut denen es über zehn Detonationen in 15 Minuten gab.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/haushaltssperre-usa-kongress-senat-uebergangsbudget-donald-trump"
+              "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
             },
             {
               "name": "BBC",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
             },
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
             }
           ],
-          "time": "2026-12-12T02:20:17+00:00",
+          "time": "2026-12-13T01:18:17+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/31003ffb-6013-465f-a106-5ba8bf0b239b/AAABomgPMVA/AAABnSSvrFg/16x9-big/us-kapitol-168.jpg?width=1024",
+            "url": "https://images.tagesschau.de/image/e66c8eba-7673-4e6d-9f62-6a07e9934606/AAABom1i2EQ/AAABnSSvrFg/16x9-big/loescharbeiten-nach-explosionen-bei-belgrad-100.jpg?width=1024",
             "source": "Tagesschau"
           }
         },
         {
           "id": "p2",
-          "headline": "Tödlicher Angriff auf Moschee in Milwaukee",
-          "summary": "Bei Schüssen vor einem islamischen Zentrum in Milwaukee im US-Bundesstaat Wisconsin ist ein Mensch getötet und ein weiterer verletzt worden. Der 19-jährige Angreifer trug eine Schutzweste mit einem Hakenkreuz. Er wurde laut Polizei von einer anwesenden Person erschossen.",
-          "perspectives": "Spiegel berichtet, der Angreifer habe seine Tat offenbar live im Internet übertragen. Tagesschau stellt die Einordnung der Ermittler als gezielten Angriff auf Muslime heraus. Während Guardian und BBC betonen, dass eine bewaffnete Person den Angreifer stoppte, beschreiben alle Quellen übereinstimmend das Hakenkreuz auf der Ausrüstung des Täters.",
+          "headline": "Belgiens Regierung zerbricht an Streit über Sparhaushalt",
+          "summary": "Belgiens Ministerpräsident Bart De Wever ist nach gescheiterten Haushaltsverhandlungen zurückgetreten. König Philippe nahm das Rücktrittsgesuch an. Die Fünf-Parteien-Koalition konnte sich nach monatelangen Verhandlungen nicht auf Sparmaßnahmen zur Sanierung der Staatsfinanzen einigen.",
+          "perspectives": "Während Handelsblatt und Tagesschau den monatelangen Streit über den Haushalt und das Sparpaket betonen, hebt Guardian die „tiefe Enttäuschung“ von De Wever hervor. Die Tagesschau verweist darauf, dass König Philippe den Rücktritt akzeptierte, lässt aber offen, ob nun Neuwahlen anstehen.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+              "url": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277300.html"
             },
             {
               "name": "BBC",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+              "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
             },
             {
-              "name": "Spiegel",
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+            },
+            {
+              "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/milwaukee-angreifer-mit-hakenkreuz-weste-toetet-mann-in-moschee-a-1a2690f2-000e-48bb-bf50-1c00c1ca4534"
+              "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
             }
           ],
-          "time": "2026-12-12T00:15:00+00:00",
+          "time": "2026-12-12T15:33:55+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/44d887bd-f492-4f55-b89a-910e9d4d9785/AAABomdmvLg/AAABnSSvrFg/16x9-big/milwaukee-118.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://images.handelsblatt.com/njPbF6rIqPk8/cover/900/506/0/0/107/106/0.5/0.5/belgiens-premierminister-bart-de-wever.jpg",
+            "source": "Handelsblatt"
           }
         },
         {
           "id": "p3",
-          "headline": "Ukraine und Russland vereinbaren Feiertags-Waffenruhe",
-          "summary": "Nach Vermittlung durch Donald Trump haben Russland und die Ukraine befristeten Feuerpausen rund um den Jahreswechsel zugestimmt. Zeitgleich vereinbarten beide Seiten einen großen Austausch von Kriegsgefangenen.",
-          "perspectives": "Bei den Details zur Waffenruhe gibt es Unterschiede: Laut Zeit befürwortet Präsident Selenskyj drei Pausen bis zum 8. Januar, während Trump erklärte, Putin habe zweien zugestimmt. Financial Times und New York Times berichten allgemeiner von einer Einigung auf Feiertagsruhen. New York Times und Tagesschau heben zudem den parallel vereinbarten Gefangenenaustausch hervor.",
+          "headline": "Zusammenstöße bei Protesten nach Machtwechsel in Israel",
+          "summary": "Nach der Amtsübernahme des neuen Ministerpräsidenten Gadi Eisenkot haben in Tel Aviv Tausende Menschen demonstriert. Kundgebungen von Regierungsanhängern und Unterstützern des abgewählten Benjamin Netanjahu schlugen in gewaltsame Zusammenstöße um. Die Polizei meldete Ausschreitungen, Straßenblockaden und mehrere Festnahmen.",
+          "perspectives": "Handelsblatt stellt eine „Kampfansage“ des abgewählten Netanjahu in den Mittelpunkt. Tagesschau und Zeit berichten konkreter über gewaltsame Konfrontationen zwischen rivalisierenden Gruppen sowie Festnahmen der Polizei. FAZ hebt im Liveblog zudem hervor, dass Regierungsgegner eine Autobahn blockierten.",
           "sources": [
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/ukraine-russland-selenskyj-putin-waffenruhe-gefangenenaustausch-donald-trump"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
-            }
-          ],
-          "time": "2026-12-11T21:05:26+00:00",
-          "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/ukraine-russland-waffenruhe-gefangenenaustausch-donald-trump-foto-1/wide__820x461",
-            "source": "Zeit"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Lars Klingbeil gibt SPD-Parteivorsitz auf",
-          "summary": "Vizekanzler Lars Klingbeil hat erklärt, auf dem Parteitag im Januar nicht erneut für den SPD-Vorsitz zu kandidieren. Er begründete den Schritt damit, die Geschlossenheit seiner Partei wahren zu wollen. Als mögliche Nachfolgerin wird Manuela Schwesig gehandelt.",
-          "perspectives": "Handelsblatt betont, dass Klingbeil die Rolle von Manuela Schwesig für die Zukunft hervorgehoben habe, während Tagesschau und Spiegel seinen Appell für interne Geschlossenheit zitieren. Zeit stellt in den Vordergrund, dass Klingbeil sich zuvor aufgerieben habe und ihm der nötige Rückhalt in der Partei fehlte.",
-          "sources": [
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-partei-vorsitz-lars-klingbeil-manuela-schwesig"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
-            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/parteien-klingbeil-tritt-nicht-an-parteitag-des-aufbruchs-fuer-spd/100276992.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/deutschland/spd-lars-klingbeil-tritt-nicht-erneut-als-parteichef-an-a-9ebcf7cb-232f-47fb-9a71-07e5f0ae7f20"
-            }
-          ],
-          "time": "2026-12-11T16:14:00+00:00",
-          "image": {
-            "url": "https://img.zeit.de/politik/deutschland/2026-12/lars-klingbeil-spd-koalition-bild-2/wide__820x461",
-            "source": "Zeit"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Machtwechsel in Israel: Gadi Eisenkot löst Netanjahu ab",
-          "summary": "In Israel hat Gadi Eisenkot das Amt des Ministerpräsidenten übernommen und die Ära von Benjamin Netanjahu vorerst beendet. Eisenkot versprach, die Spaltung der Gesellschaft zu überwinden und ein neues Kapitel aufzuschlagen. Netanjahu kündigte harten Widerstand an.",
-          "perspectives": "FAZ bezweifelt die Stabilität der Regierung und hält ein Scheitern innerhalb weniger Monate für möglich. New York Times berichtet über die Bildung einer unhandlichen Koalition zur Beendigung der Spaltung. Spiegel verweist auf Eisenkots Telefonat mit Donald Trump und seine Versöhnungsabsichten, während Tagesschau die Zusammensetzung des neuen Kabinetts mit Ministern verschiedenster Ausrichtungen beleuchtet.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html"
+              "url": "https://www.handelsblatt.com/politik/international/netanjahu-mit-kampfansage-nach-machtwechsel-in-israel-zusammenstoesse-bei-protesten/100277335.html"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ausland/gadi-eisenkots-regierung-wie-lange-haelt-die-wackelige-koalition-201767286.html"
+              "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-botschafter-ron-prosor-wechselt-von-deutschland-in-die-usa-faz-200583539.html"
             },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
+              "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu-regierung-israel-gxe"
+            }
+          ],
+          "time": "2026-12-12T21:36:32+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/s2G9I7TwJTlV/cover/900/506/0/0/107/106/0.5/0.5/proteste-in-israel.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Zehntausende demonstrieren bundesweit gegen die AfD",
+          "summary": "In zahlreichen deutschen Städten haben Zehntausende Menschen gegen die AfD und die Wahl von Ulrich Siegmund in Sachsen-Anhalt demonstriert. Auf den Kundgebungen forderten die Teilnehmenden ein Parteiverbotsverfahren. Die Proteste verliefen nach Angaben der Polizei weitgehend friedlich.",
+          "perspectives": "Zeit beziffert die Teilnehmerzahl unter Berufung auf Veranstalter auf rund 130.000 Menschen, während Tagesschau und Spiegel unbestimmter von „Zehntausenden“ sprechen. Zeit hebt die Kritik der Grünen an der Abwesenheit der CDU hervor. Spiegel betont, dass auch Friedrich Merz Kritik abbekam.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/proteste-afd-sachsen-anhalt-felix-banaszak-kritik-cdu-abwesenheit"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-will-neues-kapitel-aufschlagen-telefoniert-mit-donald-trump-a-cdf7c5a5-d358-4f32-8d9e-db711417fda6"
+              "url": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1"
             }
           ],
-          "time": "2026-12-11T06:27:00+00:00",
+          "time": "2026-12-12T17:00:00+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://images.tagesschau.de/image/51d41dc4-712f-44fb-89a9-75160b3a4c3d/AAABomrI8Gg/AAABnSSvrFg/16x9-big/demonstration-hamburg-110.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Putin soll virtuell am G20-Gipfel in Miami teilnehmen",
+          "summary": "Russlands Präsident Wladimir Putin wird laut US-Präsident Donald Trump per Videoschalte am G20-Gipfel in Miami teilnehmen. Der ukrainische Präsident Wolodymyr Selenskyj wurde hingegen nicht eingeladen und äußerte deutliche Kritik.",
+          "perspectives": "Spiegel und FAZ betonen den Unmut und die Nichteinladung von Selenskyj. Zeit und Spiegel erwähnen, dass Trump trotz vorheriger persönlicher Einladung Putins nun mit einer virtuellen Teilnahme rechnet. FAZ hebt zusätzlich hervor, dass die Ukraine Trump im Gegenzug zu einem Besuch nach Kiew eingeladen hat.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-wolodymyr-selenskyj-donald-trump"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325.html"
+            }
+          ],
+          "time": "2026-12-13T02:32:23+00:00",
+          "image": {
+            "url": "https://img.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-wladimir-putin-sergej-lawrow-selenskyj-foto-1/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "p6",
+          "headline": "Suche nach Co-Vorsitz neben Schwesig spaltet die SPD",
+          "summary": "Das SPD-Präsidium hat Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig für den Parteivorsitz nominiert. Neben Arbeitsminister Hubertus Heil wird nun Leipzigs Oberbürgermeister Burkhard Jung als Kandidat ins Spiel gebracht.",
+          "perspectives": "Spiegel berichtet über den Vorschlag von Kommunalpolitikern für Leipzigs Oberbürgermeister Burkhard Jung als Co-Chef. Tagesschau nennt neben Jung und Heil auch Karl Lauterbach als denkbaren Co-Vorsitzenden. Beide Medien berichten über die Unterstützung bzw. Nominierung von Manuela Schwesig.",
+          "sources": [
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/politik/spd-politiker-werben-fuer-burkhard-jung-als-co-parteichef-a-a6d49d88-3791-494a-8dff-16e307f5ee50"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html"
+            }
+          ],
+          "time": "2026-12-12T22:44:44+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/ac24811c-44a9-4398-9a74-297b399b031a_w520_r2.08_fpx61.76_fpy49.99.jpg",
+            "source": "Spiegel"
           }
         }
       ]
@@ -183,134 +191,114 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Cyberangriff auf Billigflieger trifft Hunderttausende",
-          "summary": "Die Fluggesellschaften Ryanair, Wizz Air und Jet2 sind von einem Hackerangriff auf einen Zahlungsdienstleister betroffen. Nach Angaben der Unternehmen wurden Namen und Kontaktdaten entwendet, Bankdaten jedoch nicht. Wizz Air forderte Fluggäste auf, ihre Passwörter zu ändern.",
-          "perspectives": "Bei den Opferzahlen nennen die Quellen unterschiedliche Angaben: Spiegel berichtet von fast 600.000 betroffenen Passagieren, Handelsblatt von mehr als 575.000 und BBC von einer halben Million Betroffenen. Handelsblatt nennt zudem das Fintech Apexx als betroffenen Dienstleister. Spiegel und Tagesschau heben übereinstimmend hervor, dass keine Bezahldaten gestohlen wurden.",
+          "headline": "Kanada und Indien besiegeln umfassendes Freihandelsabkommen",
+          "summary": "Kanada und Indien haben ein bilaterales Freihandelsabkommen geschlossen, das Zölle auf über 95 Prozent der gehandelten Güter senken oder abschaffen soll. Der Pakt folgt auf zweijährige diplomatische Spannungen nach einem Mordfall. Beide Regierungen suchen vor dem Amtsantritt von Donald Trump neue Handelspartnerschaften.",
+          "perspectives": "New York Times zitiert Kanadas Premier Mark Carney, der das Abkommen als „historisch“ bezeichnet. FAZ stellt hingegen den früheren diplomatischen Streit nach einem Mordfall und die Bedrohung durch Donald Trumps Zollpolitik in den Vordergrund. Alle Quellen nennen übereinstimmend eine Zollsenkung für 95 Prozent des Warenhandels.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "FAZ",
               "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
+              "url": "https://www.faz.net/aktuell/wirtschaft/kanada-und-indien-schliessen-freihandelsabkommen-accg-201770665.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/freihandelsabkommen-kanada-indien-mark-carney-zoelle"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1"
+            }
+          ],
+          "time": "2026-12-12T23:21:34+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/7dac2ac011e5/w7648h4302x0y541/202612/8c218106-707d-478e-b628-11ea29cae56c/die-regierungschefs-von-indien.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w2",
+          "headline": "Italien blockiert geplante Reform des EU-Emissionshandels",
+          "summary": "Die EU-Umweltminister haben sich nicht auf eine Weiterentwicklung des europäischen Emissionshandels einigen können. Ziel des Vorhabens war es, das System an das EU-Klimaziel einer 90-prozentigen Emissionssenkung bis 2040 anzupassen. Die Verhandlungen scheiterten am Widerstand Italiens.",
+          "perspectives": "Handelsblatt und Financial Times benennen übereinstimmend die italienische Regierung unter Giorgia Meloni als Hauptgrund für das Scheitern. Spiegel hebt die Frustration der Befürworter hervor und zitiert den irischen Umweltminister, der das Ergebnis als „sehr enttäuschend“ einstufte.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/europa-italien-blockiert-reform-des-eu-emissionshandels/100277295.html"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-fast-600-000-billigflieger-kunden-a-f6e0015f-d9e2-4199-8c88-af9ca4ca86e3"
-            },
+              "url": "https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels-a-f1607707-76e2-4985-b677-10eaa99114e9"
+            }
+          ],
+          "time": "2026-12-12T09:46:00+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/uE93YbxEMGzI/cover/900/506/0/0/0/445/0.5/0.5/melonie.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "Datenpanne trifft Hunderttausende Fluggäste in Europa",
+          "summary": "Ein Cybervorfall bei einem externen Zahlungsdienstleister hat zu einem Datenleck bei mehreren Fluggesellschaften geführt. Betroffen sind Ryanair, Jet2 und Wizz Air. Nach Angaben der Unternehmen wurden persönliche Kundendaten entwendet, vertrauliche Zahlungsinformationen seien jedoch nicht abgeflossen.",
+          "perspectives": "BBC nennt detaillierte Betroffenenzahlen von rund 500.000 Kunden bei Ryanair und 75.000 bei Jet2, die FAZ zu fast 600.000 zusammenfasst. Handelsblatt erwähnt als einziges der drei Medien, dass auch Wizz Air von einem Vorfall sprach und seinen Kunden zur Änderung von Passwörtern riet.",
+          "sources": [
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriffe-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277225.html"
+              "url": "https://www.handelsblatt.com/technik/it-internet/cyberkriminalitaet-ryanair-und-wizz-air-cybervorfaelle-bei-fluggesellschaften/100277285.html"
             },
             {
               "name": "BBC",
               "country": "UK",
               "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
-            }
-          ],
-          "time": "2026-12-12T00:28:04+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/049c8073-fb53-4367-a121-052ecbb8b4cd/AAABomhW7xM/AAABnSSvrFg/16x9-big/wizzair-ryanair-100.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "Ölpreis fällt auf Viermonatstief nach Hoffnungen auf Frieden",
-          "summary": "Die Rohölpreise sind auf den niedrigsten Stand seit August gerutscht. Anleger setzen auf eine Entspannung im Nahen Osten und ein Abkühlen des Konflikts mit dem Iran nach dem Regierungswechsel in Israel. Die Sorte Brent verzeichnete deutliche Kursverluste.",
-          "perspectives": "Financial Times beziffert den Kurssturz bei Brent auf bis zu 7,1 Prozent und sieht den Auslöser direkt in Netanjahus Abwahl und einer US-Kongressresolution. New York Times verweist stattdessen auf einen Rückgang um rund 25 Prozent seit Ende Oktober. Handelsblatt und BBC heben übereinstimmend hervor, dass es sich um das tiefste Preisniveau seit August handelt.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-rohoelpreise-fallen-in-pessimistischer-marktlage-kraeftig/100277001.html"
-            }
-          ],
-          "time": "2026-12-11T07:53:39+00:00",
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-            "source": "BBC"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "Zinssorgen und Zweifel an KI-Investitionen belasten Börsen",
-          "summary": "Die internationalen Aktienmärkte stehen durch Zinsängste und Skepsis gegenüber dem KI-Boom unter erheblichem Druck. Der DAX fiel zeitweise unter die Marke von 25.000 Punkten. Belastend wirken zudem Berichte über Probleme bei der Finanzierung von Rechenzentren.",
-          "perspectives": "FAZ und Spiegel stellen konkrete Finanzierungsprobleme des Anbieters Nscale und dessen Baustopp für ein Anthropic-Rechenzentrum in den Mittelpunkt. Tagesschau und Handelsblatt heben dagegen Zinssorgen und allgemeine Ängste um den KI-Boom als Ursache der Kursverluste hervor. Handelsblatt erwähnt dabei als einzige Quelle das Unterschreiten der DAX-Marke von 25.000 Punkten.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-autowerte-legen-zu/100277000.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nscale-stoppt-rechenzentrums-bau-die-werften-der-ki-welt-geraten-in-schwierigkeiten-201766731.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/nvidia-partner-nscale-stoppt-bau-von-rechenzentrum-fuer-anthropic-a-66efc0e6-6e53-4387-b37d-628c978484fa"
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-daten-von-575-000-ryanair-kunden-gestohlen-accg-201769226.html"
             }
           ],
-          "time": "2026-12-11T06:44:00+00:00",
+          "time": "2026-12-12T04:21:13+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/bckzfpdOn42n/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
+            "url": "https://images.handelsblatt.com/3ZuQXfIvci0z/cover/900/506/0/0/107/106/0.5/0.5/flughafen.jpg",
             "source": "Handelsblatt"
           }
         },
         {
           "id": "w4",
-          "headline": "Bundestag beschließt Spritpreisdeckel und Pflegereform",
-          "summary": "Der Bundestag hat für Anfang 2027 einen zeitlich befristeten Spritpreisdeckel verabschiedet und die Zwölf-Uhr-Melderegel abgeschafft. Gleichzeitig wurde eine Pflegereform beschlossen, um das Defizit der Pflegeversicherung auszugleichen. Gutverdiener und Kinderlose müssen mehr zahlen.",
-          "perspectives": "Handelsblatt und Spiegel fokussieren sich auf den Spritpreisdeckel ab Januar, wobei Handelsblatt die viermonatige Frist und die Berechnung über Großhandelspreise betont. Tagesschau und FAZ thematisieren vor allem die Pflegereform; Tagesschau beleuchtet die Mehrkosten für Besserverdienende, während FAZ die Reform als erste Stufe zur Schließung von Finanzlücken einordnet.",
+          "headline": "Immobilienmarkt: Hohe Zinsen erzwingen Preisnachlässe",
+          "summary": "Steigende Bauzinsen von über vier Prozent setzen den deutschen Immobilienmarkt spürbar unter Druck. Laut dem Vermittler Interhyp müssen Verkäufer von Häusern und Wohnungen zunehmend Preisnachlässe gewähren, da Käufer die Finanzierung nicht mehr tragen können. Auch Immobilienfonds geraten zunehmend in Schwierigkeiten.",
+          "perspectives": "Handelsblatt stützt sich auf Daten des Vermittlers Interhyp und beschreibt, wie Käufer angesichts von Zinsen über vier Prozent Preisnachlässe durchsetzen. FAZ verweist darauf, dass Immobilienfonds und Anleger, die auf Immobilien als Geldanlage gesetzt haben, vor großen Schwierigkeiten und unruhigen Zeiten stehen.",
           "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html"
-            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/video/politik/tanken-bundestag-beschliesst-spritpreisdeckel-fuer-2027/100277177.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/bundestag-beschliesst-spritpreisdeckel-und-abschaffung-von-zwoelf-uhr-regel-a-009a1567-2899-47aa-9b38-3f2760eaf4ea"
+              "url": "https://www.handelsblatt.com/politik/deutschland/haus-und-wohnungsmarkt-interhyp-preisnachlaesse-bei-haus-und-wohnung/100277339.html"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/bundestag-beschliesst-pflegereform-accg-201766415.html"
+              "url": "https://www.faz.net/aktuell/wirtschaft/immobilienfonds-in-der-krise-ploetzlich-sind-immobilien-ein-risiko-201766506.html"
             }
           ],
-          "time": "2026-12-11T10:43:13+00:00",
+          "time": "2026-12-12T13:22:54+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/09c64a56-8d1c-4a9f-afca-c43cfb1c1a21/AAABm-RL5mk/AAABnSSvrFg/16x9-big/pflegekosten-104.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://images.handelsblatt.com/9DoqbX0OHneD/cover/900/506/0/0/116/115/0.5/0.5/siedlung-mit-einfamilienhaeusern.jpg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -319,203 +307,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "USA: Bundesstaat Maryland verhängt Notstand nach Cyberangriffen",
-      "source": "Spiegel",
+      "headline": "Kein Shutdown in den USA: Shutdown abgewendet: Trump unterschreibt Übergangshaushalt",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/usa-bundesstaat-maryland-verhaengt-notstand-nach-cyberangriffen-a-cac917a4-09c6-4d8a-899d-a855fd05c048",
-      "time": "2026-12-11T21:15:00+00:00",
+      "url": "https://www.handelsblatt.com/politik/international/kein-shutdown-in-den-usa-shutdown-abgewendet-trump-unterschreibt-uebergangshaushalt/100277227.html",
+      "time": "2026-12-12T19:19:45+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/e043b589-b166-405a-a3f3-909bf017c3a3_w520_r2.08_fpx34_fpy45.jpg"
+      "image": "https://images.handelsblatt.com/ES2TWPmQmz97/cover/900/506/0/0/107/106/0.5/0.5/us-praesident-trump.jpg"
     },
     {
       "section": "politik",
-      "headline": "Ukraine-Krieg: Autobombe in Kyjiw tötet offenbar ukrainischen Brigade-General",
+      "headline": "Spanien: Separatistenführer Carles Puigdemont ist zurück",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/ukraine-krieg-autobombe-in-kyjiw-toetet-offenbar-ukrainischen-general-a-5f8767ef-6c79-4d1a-b47a-711ea87a4a48",
-      "time": "2026-12-11T13:35:00+00:00",
+      "url": "https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5",
+      "time": "2026-12-12T10:58:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/bcd78102-4d9c-4619-b10c-254cfb902800_w520_r2.08_fpx57.33_fpy50.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/1394ab2c-4edc-41b3-8f8e-4bad72c915f2_w520_r2.08_fpx47_fpy48.jpg"
     },
     {
-      "section": "wirtschaft",
-      "headline": "Andrij Pyschnyj: Ukrainischer Zentralbank-Chef tritt wegen Differenzen mit Selenskyj zurück",
+      "section": "politik",
+      "headline": "Milwaukee: Angriff auf Moschee in den USA – Schütze soll Hakenkreuz getragen haben",
       "source": "FAZ",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/andrij-pyschnyj-tritt-zurueck-ukrainas-zentralbankchef-nennt-differenzen-mit-selenskyj-als-grund-accg-201766291.html",
-      "time": "2026-12-11T10:22:02+00:00",
+      "url": "https://www.faz.net/aktuell/politik/ausland/milwaukee-angriff-auf-moschee-schuetze-soll-hakenkreuz-getragen-haben-accg-201769779.html",
+      "time": "2026-12-12T13:05:03+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/bbdead8d46dc/w3464h1948x0y180/a019b383-9202-4bbc-a7b4-dcaaf904e940-AndrijPyschnyj-1750020.jpg/andrij-pyschnyj-im-f-a-z-tower.webp"
+      "image": "https://media0.faz.net/image/145dd7f90a8d/w5392h3033x0y280/202612/9b36e205-dcc8-485f-a03d-09ca467c49a0/das-islamic-dawah-center-in.webp"
     },
     {
       "section": "politik",
-      "headline": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
-      "source": "Tagesschau",
+      "headline": "US-Vizepräsident Vance ruft in Rede »Ende des Globalismus« aus – und warnt vor einer Revolution",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
-      "time": "2026-12-11T09:53:53+00:00",
+      "url": "https://www.spiegel.de/ausland/us-vizepraesident-vance-ruft-in-rede-ende-des-globalismus-aus-und-warnt-vor-einer-revolution-a-a904b05b-6d95-41b7-84a3-1064e79f4fce",
+      "time": "2026-12-12T22:55:00+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/757e1f73-fcba-4cdf-acb2-dd7573923062/AAABolZSeUo/AAABnSSvrFg/16x9-big/mike-mohring-208.jpg?width=1024"
+      "image": "https://cdn.prod.www.spiegel.de/images/f273febb-16f4-441d-a10e-7cb605416b0a_w520_r2.08_fpx72_fpy50.jpg"
     },
     {
       "section": "politik",
-      "headline": "Neues Sanktionspaket der EU: Russische Teams werden von Sportwettbewerben in EU verbannt",
+      "headline": "Mit dem Zug unterwegs: Neuer Bahn-Fahrplan gilt ab heute - Große IT-Probleme",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/neues-sanktionspaket-der-eu-russische-teams-werden-von-sportwettbewerben-in-eu-verbannt/100277172.html",
-      "time": "2026-12-11T17:40:57+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/mit-dem-zug-unterwegs-neuer-bahn-fahrplan-gilt-ab-heute-grosse-it-probleme/100277340.html",
+      "time": "2026-12-13T04:00:10+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/kid9jIdfQttL/cover/900/506/0/0/104/103/0.5/0.5/flagge-russlands.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "CoBa-Übernahme: Unicredit hält erstmals Mehrheit an Commerzbank",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/coba-uebernahme-unicredit-haelt-erstmals-mehrheit-an-commerzbank/100277048.html",
-      "time": "2026-12-11T10:17:09+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/9TeGpsudzTzr/cover/900/506/0/0/314/313/0.5/0.5/das-logo-der-commerzbank-leuchtet-im-sonnenlicht-frankfurt-am-main-hessen-deutschland-europa-the.jpg"
+      "image": "https://images.handelsblatt.com/0EUi7TyZ-FLK/cover/900/506/0/0/64/63/0.5/0.5/neuer-fahrplan-der-deutschen-bahn.jpg"
     },
     {
       "section": "politik",
-      "headline": "An der Macht, weil Le Pen ihn lässt: Frankreichs Premierminister Lecornu kann vorerst weiterregieren",
+      "headline": "Kanada: Zweitgrößtes Land der Erde baut jetzt einen Auslandsgeheimdienst auf",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf-a-afa3abae-678d-432a-b022-9ef27f1c1ba7",
+      "time": "2026-12-12T06:29:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/ced646bd-3a66-4664-bd08-e6dc6081da4b_w520_r2.08_fpx57.7_fpy46.98.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "LIVE-TICKER - Iran-Krieg: Huthi melden mindestens 55 Tote bei saudischen Luftangriffen",
       "source": "NZZ",
       "country": "CH",
-      "url": "https://www.nzz.ch/international/an-der-macht-weil-le-pen-ihn-laesst-frankreichs-premierminister-lecornu-kann-vorerst-weiterregieren-ld.10089962",
-      "time": "2026-12-11T15:21:05+00:00",
+      "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
+      "time": "2026-12-12T18:03:45+00:00",
       "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/11/2f1b003a-5c9d-4215-ab70-b4e3bed9fd99.jpg?width=900&height=900&fit=bounds"
+      "image": "https://img-msp-prod.nzz.ch/2026/12/09/56e6b457-32af-4cfe-8a03-f2d2ee850d7f.jpg?width=900&height=900&fit=bounds"
     },
     {
-      "section": "wirtschaft",
-      "headline": "Abgabe für Internetkonzerne: Brasiliens Parlament stimmt für Digitalsteuer",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/it-internet/abgabe-fuer-internetkonzerne-brasiliens-parlament-stimmt-fuer-digitalsteuer/100277180.html",
-      "time": "2026-12-11T16:49:55+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/to6uoU1OFYph/cover/900/506/0/0/107/106/0.5/0.5/nationalkongress-brasilien.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Volkswagen will Chips künftig selbst entwickeln",
+      "section": "politik",
+      "headline": "Ron Prosor: Israels Botschafter in Deutschland wird in die USA befördert",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/volkswagen-will-in-dresden-kuenftig-chips-entwickeln-a-a7dd542e-3b9c-4545-8289-d3ca1f415f84",
-      "time": "2026-12-11T10:48:00+00:00",
+      "url": "https://www.spiegel.de/ausland/ron-prosor-israels-botschafter-in-deutschland-wird-in-die-usa-befoerdert-a-c17cf057-b6d2-45c5-a55c-2ab6a613ab88",
+      "time": "2026-12-12T19:04:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/847a1625-f8e0-4941-a644-536144854f12_w520_r2.08_fpx46.32_fpy50.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/703e656e-69ef-4ba5-9652-20fcd001ac30_w520_r2.08_fpx41_fpy48.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Zahlungsverkehr: So sieht die EU-Einigung zum digitalen Euro aus",
-      "source": "Handelsblatt",
+      "headline": "Was der digitale Euro bringen soll",
+      "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/zahlungsverkehr-so-sieht-die-eu-einigung-zum-digitalen-euro-aus/100276627.html",
-      "time": "2026-12-11T12:17:12+00:00",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+      "time": "2026-12-12T06:48:12+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/w15apwgpWTHl/cover/900/506/0/0/121/121/0.5/0.5/digitaler-euro.jpeg"
+      "image": "https://images.tagesschau.de/image/2af8e763-9b78-4b4d-98d0-4adf968a7245/AAABmhWmX2w/AAABnSSvrFg/16x9-big/bargeldlos-108.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze",
+      "headline": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html",
-      "time": "2026-12-12T01:54:01+00:00",
+      "url": "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
+      "time": "2026-12-12T10:47:04+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/82183296-5dce-4eba-9719-433bff51af09/AAABomffa_8/AAABnSSvrFg/16x9-big/niederlande-akw-100.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/bad74186-674d-4dcc-9662-1a459e8724ae/AAABomnkmps/AAABnSSvrFg/16x9-big/ethel-caterham-104.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
+      "headline": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
-      "time": "2026-12-11T08:28:52+00:00",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+      "time": "2026-12-12T10:32:55+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/22451e18-9b51-4461-882c-716251df4fe7/AAABomPAZBw/AAABnSSvrFg/16x9-big/stefanie-hubig-148.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html",
-      "time": "2026-12-11T15:29:35+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/d351d619-2630-4597-80b4-9273be6a17a9/AAABomUFlTU/AAABnSSvrFg/16x9-big/zigaretten-stangen-100.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/87446ebb-3fb9-47bd-9037-ce4606cd7186/AAABomnB94s/AAABnSSvrFg/16x9-big/woolworths-filiale-100.jpg?width=1024"
     },
     {
       "section": "wirtschaft",
-      "headline": "Güterverkehr: EU-Kommission stoppt Kürzungspläne der Regierung",
+      "headline": "VW bittet Bandarbeiter, Überstunden abzubummeln – weil der Konzern sie sonst fürs Nichtstun bezahlen muss",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/gueterverkehr-eu-kommission-stoppt-kuerzungsplaene-der-regierung-a-cde39774-b680-4148-987e-9b6b96b31fa9",
-      "time": "2026-12-11T16:32:00+00:00",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/vw-bittet-bandarbeiter-ueberstunden-abzubummeln-weil-der-konzern-sie-sonst-fuers-nichtstun-bezahlen-muss-a-5b888842-f490-4473-a529-4652d11ae2c0",
+      "time": "2026-12-12T14:49:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/fac59908-b5e0-49ac-85ce-e99c5eaf2052_w520_r2.08_fpx68.7_fpy45.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/f3ca7af4-84ab-4c3a-89ee-49f7a1e445e7_w520_r2.08_fpx39.25_fpy50.jpg"
     },
     {
       "section": "politik",
-      "headline": "Myanmar genocide ruling exposes limits of international law",
-      "source": "Deutsche Welle",
+      "headline": "Saudi-Arabien: Donald Trump macht Atomdeal von Israel-Annäherung abhängig",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070",
-      "time": "2026-12-11T13:37:00+00:00",
+      "url": "https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb",
+      "time": "2026-12-12T07:08:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/e62c07d6-2728-4f99-973c-3f477044c062_w520_r2.08_fpx68.65_fpy44.97.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Kuba: USA bieten Führung offenbar Exil in der Türkei an – oder Invasion",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2",
+      "time": "2026-12-12T06:06:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/b70110f6-ed4a-4f7e-bbd6-457b061c66ce_w520_r2.08_fpx57.32_fpy50.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Er kämpfte im Donbass, nun ist ein ukrainischer General offenbar bei einem Attentat in Kiew getötet worden – als erster seit Kriegsbeginn",
+      "source": "NZZ",
+      "country": "CH",
+      "url": "https://www.nzz.ch/international/anschlag-mit-autobombe-in-kiew-ukrainischer-brigadegeneral-laut-berichten-getoetet-ld.10090618",
+      "time": "2026-12-12T13:55:09+00:00",
+      "opinion": false,
+      "image": "https://img-msp-prod.nzz.ch/2026/12/12/354bd7e9-ddcf-4c21-9819-360646d44f3a.jpg?width=900&height=900&fit=bounds"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "DIHK-Report: Deutsche Unternehmen haben zunehmend Nachfolgeprobleme",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/unternehmen/mittelstand/dihk-report-deutsche-unternehmen-haben-zunehmend-nachfolgeprobleme/100277277.html",
+      "time": "2026-12-12T10:39:39+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/xKdeXWa2o49j/cover/900/506/0/0/249/249/0.5/0.5/archiv-12.12.2025-berlin-peter-adrian-praesident-der-deutschen-industrie-und-handelskammer-dih.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+      "time": "2026-12-12T13:38:58+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-russia-kaliningrad-plzq/12int-russia-kaliningrad-plzq-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+      "time": "2026-12-13T01:13:28+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/49a342801990dad753997f6f0bd419bd7b290c84/32_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=76cf53d29f83281de293defd39ace4be"
+    },
+    {
+      "section": "politik",
+      "headline": "Midterms End With Republican Victories in Louisiana House Runoffs",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+      "time": "2026-12-13T04:07:31+00:00",
       "opinion": false,
       "image": null
     },
     {
-      "section": "wirtschaft",
-      "headline": "Sportartikel: Puma muss Forderungen abschreiben – Probleme bei Lizenzpartner",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/sportartikel-sportartikelhersteller-puma-muss-forderungen-abschreiben/100277204.html",
-      "time": "2026-12-11T19:55:40+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/zFxwBtcHf2E9/cover/900/506/417/417/340/342/0.5/0.5/puma.jpeg"
-    },
-    {
       "section": "politik",
-      "headline": "Wirbelsturm \"Kaani\" erreicht die Malediven",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
-      "time": "2026-12-11T08:05:07+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/e8cb31de-d97c-4ff8-bf4a-cf0bbb8e1893/AAABomPnfcA/AAABnSSvrFg/16x9-big/malediven-zyklon-102.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Bürgermeister Türk: Ein Urgestein der kurdischen Politik kehrt zurück",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-setzt-abgesetzten-kurdischen-buergermeister-wieder-ein-201766434.html",
-      "time": "2026-12-11T12:54:37+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/2f81cc10af42/w3188h1793x0y77/202612/0aede5c8-8648-4551-954f-c5af8d75b256/der-buergermeister-ahmet-tuerk.webp"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Today Plus: Mit KI reich werden – geht das?",
+      "headline": "Nur wenige dürfen kommen: Vier Afghanen mit Aufnahmezusage können auf Einreise hoffen",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/audio/today/today-plus-mit-ki-reich-werden-geht-das/100277008.html",
-      "time": "2026-12-12T04:10:00+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/nur-wenige-duerfen-kommen-vier-afghanen-mit-aufnahmezusage-koennen-auf-einreise-hoffen/100277341.html",
+      "time": "2026-12-13T04:00:24+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/R2OgrUqhFPV1/cover/900/506/0/0/0/0/0.5/0.5/today-plus-podcast.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Lahme Nachfrage: Studie: Nur wenige Wechsler würden für Glasfaser mehr zahlen",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/technik/it-internet/lahme-nachfrage-studie-nur-wenige-wechsler-wuerden-fuer-glasfaser-mehr-zahlen/100277250.html",
-      "time": "2026-12-12T04:00:09+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/Dipxn2KDisV3/cover/900/506/0/0/70/70/0.5/0.5/glasfaser-internetanschluss.jpg"
+      "image": "https://images.handelsblatt.com/lMNHDUPh3ckW/cover/900/506/0/0/104/103/0.5/0.5/ankunft-von-afghanen-mit-aufnahmezusage.jpg"
     }
   ]
 }
