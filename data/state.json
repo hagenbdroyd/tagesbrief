@@ -1,72 +1,7 @@
 {
-  "updatedAt": "2026-12-14T07:12:23+01:00",
-  "morningPush": "2026-12-14",
+  "updatedAt": "2026-12-15T07:12:23+01:00",
+  "morningPush": "2026-12-15",
   "breaking": [
-    {
-      "id": "e2026121209120",
-      "time": "2026-12-12T07:31:08+00:00",
-      "pushedAt": "2026-12-12T09:12:23+01:00",
-      "headline": "Belgrad: Hunderte Verletzte bei Explosion in Munitionsfabrik",
-      "summary": "Bei einer schweren Detonation in einer Sprengstoff- und Munitionsfabrik nahe der serbischen Hauptstadt Belgrad gab es Hunderte Verletzte. Behörden und Berichte sprechen zudem von mehreren Toten.",
-      "reason": "Schweres Unglück/Katastrophe in Europa mit vielen Verletzten und mutmaßlich Toten.",
-      "sources": [
-        {
-          "name": "Spiegel",
-          "country": "DE",
-          "url": "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a"
-        },
-        {
-          "name": "Guardian",
-          "country": "UK",
-          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-        },
-        {
-          "name": "FAZ",
-          "country": "DE",
-          "url": "https://www.faz.net/aktuell/politik/ausland/viele-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-unfall-oder-anschlag-accg-201769306.html"
-        },
-        {
-          "name": "NZZ",
-          "country": "CH",
-          "url": "https://www.nzz.ch/international/explosion-in-fabrik-bei-belgrad-hunderte-personen-verletzt-ld.10090586"
-        }
-      ],
-      "image": {
-        "url": "https://cdn.prod.www.spiegel.de/images/b5d38cdb-d8d7-499c-9d1d-fbdd08b09924_w520_r2.08_fpx57.98_fpy55.jpg",
-        "source": "Spiegel"
-      },
-      "model": "gemini-3.6-flash"
-    },
-    {
-      "id": "e2026121215570",
-      "time": "2026-12-12T14:29:57+00:00",
-      "pushedAt": "2026-12-12T15:57:24+01:00",
-      "headline": "Belgiens Regierung nach gescheitertem Haushalt zurückgetreten",
-      "summary": "Nach dem Scheitern der monatelangen Verhandlungen über den kommenden Haushalt hat Premierminister De Wever den Rücktritt der Fünf-Parteien-Koalition eingereicht.",
-      "reason": "Politik: Sturz/Rücktritt einer Regierung in einem europäischen Land.",
-      "sources": [
-        {
-          "name": "Handelsblatt",
-          "country": "DE",
-          "url": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html"
-        },
-        {
-          "name": "Spiegel",
-          "country": "DE",
-          "url": "https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce"
-        },
-        {
-          "name": "NZZ",
-          "country": "CH",
-          "url": "https://www.nzz.ch/international/haushalt-gescheitert-belgiens-regierung-tritt-zurueck-ld.10090753"
-        }
-      ],
-      "image": {
-        "url": "https://images.handelsblatt.com/MBKT2bWKojzj/cover/900/506/0/0/0/369/0.5/0.5/archiv-19.03.2026-belgien-bruessel-der-belgische-premierminister-bart-de-wever-trifft-zum-eu-gip.jpg",
-        "source": "Handelsblatt"
-      },
-      "model": "gemini-3.6-flash"
-    },
     {
       "id": "e2026121407120",
       "time": "2026-12-14T04:56:11+00:00",
