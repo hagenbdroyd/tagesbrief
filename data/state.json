@@ -1,36 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:12:23+01:00",
-  "morningPush": "2026-12-15",
-  "breaking": [
-    {
-      "id": "e2026121407120",
-      "time": "2026-12-14T04:56:11+00:00",
-      "pushedAt": "2026-12-14T07:12:23+01:00",
-      "headline": "Mehr als 60 Tote bei Erdbeben im Nordwesten Chinas",
-      "summary": "Bei einem Erdbeben im Nordwesten Chinas sind mindestens 61 Menschen ums Leben gekommen. Schnee, Eis und Erdrutsche erschweren die Rettungsarbeiten.",
-      "reason": "Naturkatastrophe mit vielen Todesopfern.",
-      "sources": [
-        {
-          "name": "Tagesschau",
-          "country": "DE",
-          "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
-        },
-        {
-          "name": "Handelsblatt",
-          "country": "DE",
-          "url": "https://www.handelsblatt.com/politik/international/katastrophe-erdbeben-in-china-zahl-der-toten-steigt-auf-61/100277480.html"
-        },
-        {
-          "name": "Guardian",
-          "country": "UK",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
-        }
-      ],
-      "image": {
-        "url": "https://images.tagesschau.de/image/59ea7899-101f-490e-bfe6-11031a3e5848/AAABonKBinQ/AAABnSSvrFg/16x9-big/china-beben-100.jpg?width=1024",
-        "source": "Tagesschau"
-      },
-      "model": "gemini-3.6-flash"
-    }
-  ]
+  "updatedAt": "2026-12-16T07:12:26+01:00",
+  "morningPush": "2026-12-16",
+  "breaking": []
 }
