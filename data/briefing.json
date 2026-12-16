@@ -1,9 +1,9 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:39:56+01:00",
+  "generatedAt": "2026-12-16T05:11:34+01:00",
   "notice": null,
-  "aiModel": "gemini-3.8-flash",
-  "push": "G20-Abschlusserklärung erwähnt weder Ukrainekrieg noch Klimaschutz",
+  "aiModel": "gemini-3.6-flash",
+  "push": "G20-Gipfel in Miami endet ohne Erwähnung des Ukraine-Kriegs",
   "breaking": [],
   "sections": [
     {
@@ -12,42 +12,42 @@
       "items": [
         {
           "id": "p1",
-          "headline": "G20-Erklärung klammert Ukrainekrieg und Klimaschutz aus",
-          "summary": "Zum ersten Mal seit Kriegsbeginn erwähnt die gemeinsame Abschlusserklärung des G20-Gipfels in Miami den russischen Angriffskrieg gegen die Ukraine nicht. Auch der Klimaschutz fehlt im Abschlussdokument vollständig. US-Präsident Donald Trump erklärte zudem, er halte Russlands Präsidenten Wladimir Putin für friedenswillig, während er dem ukrainischen Präsidenten Wolodymyr Selenskyj den Einigungswillen absprach.",
-          "perspectives": "Guardian hebt hervor, dass die G20-Erklärung erst nach scharfer Kritik an einem Treffen von Marco Rubio und JD Vance mit Sergei Lawrow publiziert wurde. Handelsblatt betont Trumps Aussagen, die Nähe zu Russland nahelegen, während Zeit darauf verweist, dass Bundeskanzler Merz das Fehlen des Krieges im Text relativierte und bilaterale Gespräche betonte. Spiegel unterstreicht den historischen Bruch beim vollständigen Weglassen von Klimathemen.",
+          "headline": "G20-Gipfel endet ohne Erwähnung des Ukraine-Kriegs",
+          "summary": "Der G20-Gipfel in Florida ist zu Ende gegangen. Erstmals seit Beginn der russischen Invasion fehlt in der gemeinsamen Abschlusserklärung ein direkter Hinweis auf den Ukraine-Krieg sowie auf den Klimaschutz. US-Präsident Trump bekräftigte zum Abschluss seine Kritik am ukrainischen Präsidenten Selenskyj.",
+          "perspectives": "Politico Europe hebt hervor, dass die europäischen Vertreter einer Erklärung zustimmten, die den Krieg nur indirekt über Auswirkungen auf den Schwarzmeerhandel erwähnt. Die BBC betont Trumps Aussage, Wladimir Putin wolle eine Vereinbarung, Wolodymyr Selenskyj hingegen nicht. Die Financial Times fokussiert auf die Spannungen zwischen den USA und ihren europäischen Verbündeten, während der Spiegel das Fehlen der Themen Klimawandel und Ukrainekrieg betont.",
           "sources": [
             {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-abschlusserklaerung-donald-trump-klimawandel"
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1"
             },
             {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/gipfel-in-miami-trump-glaube-dass-putin-einigung-will-und-selenskyj-nicht/100278129.html"
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+            },
+            {
+              "name": "Politico Europe",
+              "country": "EU",
+              "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/"
             },
             {
               "name": "Spiegel",
               "country": "DE",
               "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
             }
           ],
-          "time": "2026-12-15T21:00:08+00:00",
+          "time": "2026-12-15T21:10:00+00:00",
           "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-abschlusserklaerung-donald-trump-klimawandel-foto-1/wide__820x461",
-            "source": "Zeit"
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+            "source": "BBC"
           }
         },
         {
           "id": "p2",
-          "headline": "Größter Gefangenenaustausch im Ukrainekrieg angelaufen",
-          "summary": "Russland und die Ukraine haben ihren bisher umfangreichsten Gefangenenaustausch seit Beginn des Konflikts eingeleitet. Insgesamt sollen im Rahmen der Vereinbarung mehr als 3.000 Gefangene freigelassen werden. In einer ersten Phase wurden am Dienstag bereits jeweils 500 Menschen freigelassen.",
-          "perspectives": "Tagesschau berichtet, dass in der ersten Phase jeweils 500 Gefangene freigelassen wurden und der Austausch von über 3.000 Gefangenen bis morgen abgeschlossen sein soll, während Handelsblatt hervorhebt, dass US-Vermittler am zweiten Tag in Belarus dabei sein wollen. New York Times betont die vermittelnde Rolle der USA. BBC merkt an, dass der Austausch am Dienstag in Belarus begann und im Vormonat in Abu Dhabi vereinbart worden war.",
+          "headline": "Russland und Ukraine starten bisher größten Gefangenenaustausch",
+          "summary": "Russland und die Ukraine haben in Belarus mit dem Umtausch von Kriegsgefangenen begonnen. Laut Tagesschau und New York Times sollen insgesamt mehr als 3.000 Gefangene übergeben werden. Vermittelt wurde die Aktion von den USA. In einer ersten Phase wurden jeweils 500 Personen freigelassen.",
+          "perspectives": "Tagesschau und New York Times nennen eine Gesamtzahl von über 3.000 Kriegsgefangenen. Die New York Times stellt die Vermittlerrolle der USA in den Vordergrund, während die BBC die konkrete Durchführung in Belarus und die Vereinbarung bei Gesprächen in Abu Dhabi betont.",
           "sources": [
             {
               "name": "New York Times",
@@ -58,11 +58,6 @@
               "name": "BBC",
               "country": "UK",
               "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-us-unterhaendler-reisen-fuer-gefangenenaustausch-nach-belarus/100278116.html"
             },
             {
               "name": "Tagesschau",
@@ -78,52 +73,19 @@
         },
         {
           "id": "p3",
-          "headline": "AfD-Regierungschef Siegmund gibt erste Regierungserklärung ab",
-          "summary": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) hat seine erste Regierungserklärung im Landtag abgegeben. Er kündigte unter anderem eine „Koordinierungsstelle Remigration“ an und lud die politische Konkurrenz zu Gesprächen ein. Seine Pläne stoßen auf breite Kritik.",
-          "perspectives": "FAZ schildert Siegmunds Auftreten im Ton als betont zugewandt und versöhnlich, verweist aber darauf, dass er auch abrechnen wolle und von „Remigration“ spreche. Guardian stellt neben der Remigrations-Einheit auch Pläne für eine Arbeitspflicht für Asylbewerber und Schritte zum Ausstieg aus dem öffentlich-rechtlichen Rundfunk heraus. Tagesschau berichtet über breite Kritik an den Migrationsplänen und heftigen Widerstand in der Medienpolitik, während Spiegel Redaktionseinschätzungen zu Siegmunds Gesprächsangebot ankündigt.",
+          "headline": "Anklage gegen US-Grenzschutzbeamten nach tödlichen Schüssen",
+          "summary": "Nach dem gewaltsamen Tod des Krankenpflegers Alex Pretti vor knapp einem Jahr in Minnesota wurde Anklage gegen den verantwortlichen Bundesbeamten erhoben. Ihm wird unter anderem Mord zweiten Grades vorgeworfen. Der Vorfall hatte in den USA Entsetzen ausgelöst und eine Debatte über ICE-Einsätze angestoßen.",
+          "perspectives": "The Guardian nennt den Namen des angeklagten Grenzschutzbeamten Jesus Ochoa. Der Spiegel hebt hervor, dass das Opfer zehn Schusswunden aufwies, davon zwei im Rücken. Die Tagesschau betont die Debatte über ICE-Einsätze, während die Financial Times verweist, dass die Anklage auf einen Vorfall während einer Einwanderungs-Razzia folgte.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
             },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ulrich-siegmunds-erste-regierungserklaerung-offenbart-a-3ccf6aa4-30f3-41ef-b53f-e58a45fe99fc"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/inland/afd-regierung-siegmund-will-versoehnen-sagt-siegmund-201776809.html"
-            }
-          ],
-          "time": "2026-12-15T14:54:12+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/14ca948c-d625-447d-bd9d-36852f556ca0/AAABontq2KE/AAABnSSvrFg/16x9-big/afd-fraktion-magdeburg-100.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Mordanklage gegen US-Grenzschutzbeamten in Minnesota",
-          "summary": "Fast ein Jahr nach den tödlichen Schüssen auf Alex Pretti in Minneapolis ist Anklage wegen Mordes gegen einen beteiligten US-Bundesbeamten erhoben worden. Der tödliche Einsatz im Januar hatte landesweit zu Protesten gegen das Vorgehen von Trumps Migrationsbeamten geführt.",
-          "perspectives": "Guardian nennt den angeklagten Beamten der Grenzschutzbehörde CBP Jesus Ochoa und berichtet über eine Anklage wegen Mordes zweiten Grades ('second-degree murder'). Spiegel betont zehn Schusswunden, davon zwei im Rücken des Opfers. Handelsblatt erwähnt, dass im Januar zwei Menschen erschossen worden seien, während Financial Times die Anklage in die intensivierten Razzien der Einwanderungsbehörden einordnet.",
-          "sources": [
             {
               "name": "Spiegel",
               "country": "DE",
               "url": "https://www.spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/fall-alex-pretti-toedliche-schuesse-in-minnesota-us-beamter-angeklagt/100278120.html"
             },
             {
               "name": "Financial Times",
@@ -138,41 +100,64 @@
           ],
           "time": "2026-12-15T22:18:24+00:00",
           "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/1be24445-20b9-4fdc-a202-24974de7e1de_w520_r2.08_fpx30_fpy44.95.jpg",
-            "source": "Spiegel"
+            "url": "https://images.tagesschau.de/image/7542c80b-47cc-4442-be75-91b3e5531272/AAABonynEcI/AAABnSSvrFg/16x9-big/alex-pretti-100.jpg?width=1024",
+            "source": "Tagesschau"
           }
         },
         {
-          "id": "p5",
-          "headline": "Venezuela begnadigt mehr als 1.000 politische Gefangene",
-          "summary": "Venezuelas Interimspräsidentin Delcy Rodríguez hat ein Dekret erlassen, das die Begnadigung von über 1.000 Häftlingen vorsieht. Zahlreiche politische Gefangene kamen im Vorfeld der Weihnachtsfeiertage frei. Menschenrechtsorganisationen begrüßten den Schritt, mahnten jedoch an, dass die Unterdrückungsstrukturen des Staates weiterbestehen.",
-          "perspectives": "Tagesschau zitiert Rodríguez mit der Einstufung als „größte Amnestie der Geschichte“. Guardian beziffert die Zahl auf rund 1.200 Betroffene und verweist auf Lob von Marco Rubio. Laut BBC bestätigte eine Bürgerrechtsgruppe die Freilassung von über 141 politischen Gefangenen kurz nach dem Dekret, während New York Times betont, dass das Repressionssystem des Staates nach Ansicht von Aktivisten intakt bleibe.",
+          "id": "p4",
+          "headline": "AfD-Ministerpräsident Siegmund gibt erste Regierungserklärung ab",
+          "summary": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund hat in seiner ersten Regierungserklärung Einsparungen im Haushalt und ein Verbot von Gendersprache angekündigt. Zudem bekräftigte er Pläne für eine Koordinierungsstelle für Remigration.",
+          "perspectives": "Die BBC hebt insbesondere die hochumstrittenen Pläne zur Remigration hervor. Die FAZ beschreibt Siegmunds Tonfall als betont zugewandt, verweist aber auf seine Absicht abzurechnen. Die Tagesschau stellt die schwierige Haushaltslage in den Mittelpunkt.",
           "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
-            },
             {
               "name": "BBC",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+              "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/inland/afd-regierung-siegmund-will-versoehnen-sagt-siegmund-201776809.html"
             },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
+              "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html"
             }
           ],
-          "time": "2026-12-15T04:05:18+00:00",
+          "time": "2026-12-15T10:45:00+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/15/multimedia/15venezuela-rights-01-gmqf/15venezuela-rights-01-gmqf-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+            "source": "BBC"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Nvidia-Chef räumt laut Berichten weitere Affären ein",
+          "summary": "Nvidia-Chef Jensen Huang soll in einer geheimen Befragung vor einem US-Kongressausschuss weitere außereheliche Beziehungen zu ausländischen Frauen eingeräumt haben. Dies wirft Fragen bezüglich möglicher Widersprüche bei früheren Aussagen unter Eid auf. Ein Sprecher wies Widersprüche zurück.",
+          "perspectives": "Die New York Times verweist darauf, dass die Befragung Bedenken hinsichtlich möglicher Falschaussagen unter Eid aufgeworfen habe. Die Zeit zitiert einen Sprecher, der Widersprüche in Huangs Aussagen bestreitet. Das Handelsblatt hebt hervor, dass die Enthüllungen bei Kongressabgeordneten Bedenken auslösten.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/jensen-huang-nvidia-affaeren-anhoerung-donald-trump"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/technik/ki/jensen-huang-nvidia-chef-raeumt-laut-insidern-weitere-affaeren-ein-trump-spricht-mit-xi/100278150.html"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+            }
+          ],
+          "time": "2026-12-16T00:12:24+00:00",
+          "image": {
+            "url": "https://img.zeit.de/politik/ausland/2026-12/jensen-huang-nvidia-affaeren-anhoerung-new-york-times-reuters-foto-1/wide__820x461",
+            "source": "Zeit"
           }
         }
       ]
@@ -183,42 +168,37 @@
       "items": [
         {
           "id": "w1",
-          "headline": "EU-Parlament stimmt für Lockerung des Verbrenner-Verbots",
-          "summary": "Das Europäische Parlament hat sich mit deutlicher Mehrheit für eine Abschwächung der Klimaregeln für Neuwagen ausgesprochen. Die Abgeordneten fordern, dass Autobauer auch nach 2035 neue Fahrzeuge mit Verbrennungsmotor und Hybridantrieb verkaufen dürfen. Die Entscheidung legt die Verhandlungsposition für Gespräche mit den EU-Staaten fest.",
-          "perspectives": "Handelsblatt titelt mit dem Zitat „Das Verbrenner-Aus ist Geschichte“ und verweist auf die noch ausstehenden Verhandlungen mit den EU-Staaten. Politico betont die Festigung der Verhandlungsposition des Parlaments beim Automobilpaket der Kommission. Tagesschau und FAZ heben hervor, dass bei Zustimmung der EU-Staaten künftig deutlich mehr Verbrenner und Hybridfahrzeuge neu zugelassen werden dürfen als bislang vorgesehen.",
+          "headline": "Frankreich verhängt Millionenstrafe gegen Tech-Konzern Meta",
+          "summary": "Die französische Wettbewerbsbehörde hat gegen Meta eine Geldstrafe von 275 Millionen Euro verhängt. Dem Konzern wird vorgeworfen, Werbeunternehmen den Zugang zu Daten ohne triftigen Grund erschwert zu haben. Dadurch habe Meta seine Marktposition missbräuchlich ausgenutzt.",
+          "perspectives": "Spiegel, Zeit und Handelsblatt berichten übereinstimmend über die Strafe in Höhe von 275 Millionen Euro wegen Missbrauchs der Marktmacht. Das Handelsblatt betont zusätzlich, dass Meta durch die Beschränkungen der Datenanalyse eigene Auswertungsdienste bevorzugt habe.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html"
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/meta-frankreich-verhaengt-275-millionen-euro-strafe-gegen-us-konzern-a-2f1cb100-45fc-415c-bb77-82af45591b9b"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/kartellstrafe-meta-frankreich-online-werbemarkt-facebook-instagram-whatsapp"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/autoindustrie-eu-parlament-beschliesst-lockerung-von-verbrenner-aus/100277712.html"
-            },
-            {
-              "name": "Politico Europe",
-              "country": "EU",
-              "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus-accg-201777997.html"
+              "url": "https://www.handelsblatt.com/unternehmen/it-medien/wettbewerb-frankreich-verhaengt-275-millionen-euro-strafe-gegen-meta/100278102.html"
             }
           ],
-          "time": "2026-12-15T12:37:09+00:00",
+          "time": "2026-12-15T17:20:33+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/9b0fb431-c39d-437d-a467-1d2d82e24b2c/AAABonoHl30/AAABnSSvrFg/16x9-big/verbrenner-136.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://cdn.prod.www.spiegel.de/images/2c2242a5-d1b3-4023-b6aa-40ade1c35107_w520_r2.08_fpx59.3_fpy44.98.jpg",
+            "source": "Spiegel"
           }
         },
         {
           "id": "w2",
-          "headline": "Tarifrunde bei Volkswagen ergebnislos vertagt",
-          "summary": "Die zweite Tarifrunde zwischen Volkswagen und der IG Metall ist ohne Einigung beendet worden. Die Gewerkschaft hält Warnstreiks nun für wahrscheinlich.",
-          "perspectives": "FAZ berichtet über Proteste Tausender Beschäftigter in Zwickau und deutliche öffentliche Kritik der IG Metall an Vorstandschef Oliver Blume. Handelsblatt meldet, dass VW laut IG Metall auch über den Weiterbetrieb gefährdeter Werke verhandeln wolle, dies aber einen „extrem bitteren Beigeschmack“ habe. Spiegel betont die verhärteten Fronten und zitiert Verhandlungsführer Thorsten Gröger, der Warnstreiks für wahrscheinlich hält.",
+          "headline": "VW-Tarifverhandlungen vorerst ergebnislos abgebrochen",
+          "summary": "Die zweite Runde der Tarifverhandlungen zwischen Volkswagen und der IG Metall ist ohne Ergebnis zu Ende gegangen. Der Autokonzern hält an seinen Sparforderungen fest, zeigt sich laut Gewerkschaft aber verhandlungsbereit über den Weiterbetrieb bedrohter Werke. Warnstreiks rücken näher.",
+          "perspectives": "Die FAZ hebt hervor, dass die IG Metall das VW-Management um Konzernchef Oliver Blume öffentlich anzählt. Das Handelsblatt berichtet, VW wolle über die Standorte Emden, Hannover und Zwickau verhandeln, was die Gewerkschaft jedoch kritisiert. Der Spiegel betont die hohe Wahrscheinlichkeit bevorstehender Warnstreiks.",
           "sources": [
             {
               "name": "Spiegel",
@@ -244,60 +224,9 @@
         },
         {
           "id": "w3",
-          "headline": "Frankreich verhängt Millionenstrafe gegen Meta wegen Onlinewerbung",
-          "summary": "Die französische Wettbewerbsbehörde hat gegen den US-Techkonzern Meta eine Geldstrafe von 275 Millionen Euro verhängt. Die Behörde wirft Meta vor, seine Vormachtstellung missbraucht zu haben. Der Konzern habe Werbeunternehmen den Zugang zu wesentlichen Nutzerdaten ungerechtfertigt verwehrt oder erschwert.",
-          "perspectives": "Handelsblatt stellt heraus, dass Meta externen Dienstleistern den Datenzugang ohne triftigen Grund erschwerte und sich durch eigene Auswertungstools Vorteile verschaffte. Zeit und Spiegel fokussieren auf den Missbrauch der Marktmacht und heben die Strafe von über einer Viertelmilliarde Euro hervor. Die Quellen berichten in den Fakten übereinstimmend.",
-          "sources": [
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/meta-frankreich-verhaengt-275-millionen-euro-strafe-gegen-us-konzern-a-2f1cb100-45fc-415c-bb77-82af45591b9b"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/kartellstrafe-meta-frankreich-online-werbemarkt-facebook-instagram-whatsapp"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/unternehmen/it-medien/wettbewerb-frankreich-verhaengt-275-millionen-euro-strafe-gegen-meta/100278102.html"
-            }
-          ],
-          "time": "2026-12-15T17:20:33+00:00",
-          "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/2c2242a5-d1b3-4023-b6aa-40ade1c35107_w520_r2.08_fpx59.3_fpy44.98.jpg",
-            "source": "Spiegel"
-          }
-        },
-        {
-          "id": "w4",
-          "headline": "Britische Finanzaufsicht kippt Entschädigung für Autokredite",
-          "summary": "Die britische Finanzaufsicht FCA hat ihren geplanten Entschädigungsmechanismus für fragwürdige Autokredit-Provisionen in Höhe von 9,1 Milliarden Pfund überraschend gestoppt. Die Behörde will das Vorhaben juristisch nicht weiter verteidigen. Für Millionen betroffene Kreditnehmer verzögert sich die Abwicklung nun massiv.",
-          "perspectives": "Financial Times fokussiert auf die Entscheidung der Finanzaufsicht FCA, das 9,1 Milliarden Pfund schwere Entschädigungsmodell nicht weiter gegen juristische Klagen zu verteidigen. BBC beziffert den Umfang auf geschätzte 19 Millionen betroffene Beschwerden und verweist auf drohende Zahlungsverzögerungen bei einer erwarteten Durchschnittsentschädigung von rund 829 Pfund pro Vertrag.",
-          "sources": [
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
-            }
-          ],
-          "time": "2026-12-15T16:46:39+00:00",
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg",
-            "source": "BBC"
-          }
-        },
-        {
-          "id": "w5",
-          "headline": "Europa beschließt Programm für eigenständige Raumfahrt",
-          "summary": "Die Mitgliedsstaaten der Europäischen Weltraumorganisation ESA haben in Rom den Aufbau eigener Kapazitäten für bemannte Raumflüge beschlossen. Damit will Europa seine Abhängigkeit von den USA und SpaceX beenden. Das Projekt soll eine langfristige europäische Souveränität im All sichern.",
-          "perspectives": "Guardian nennt einen ersten Schritt von 260 Millionen Euro für ein auf zehn Milliarden Euro taxiertes Zehn-Jahres-Projekt. FAZ hebt hervor, dass die ESA-Mitglieder erstmals seit Jahrzehnten eigene Transportkapazitäten aufbauen wollen, um die Abhängigkeit von SpaceX und anderen zu beenden. Tagesschau verweist auf die Unabhängigkeit von der NASA und zitiert Raumfahrtministerin Bär. Handelsblatt betont, dass trotz des ersten Schritts vieles noch ungewiss bleibe.",
+          "headline": "Europa beschließt Aufbau eigener bemannter Raumfahrt",
+          "summary": "Bei einem Treffen in Rom haben die ESA-Mitgliedsstaaten beschlossen, eigene Kapazitäten für bemannte Raumflüge zu entwickeln. Ziel ist es, die Abhängigkeit von den USA und privaten Anbietern wie SpaceX zu beenden. Das Vorhaben ist auf mehrere Jahre angelegt.",
+          "perspectives": "Der Guardian beziffert die Gesamtkosten des Projekts auf 10 Milliarden Euro und verweist auf einen ersten Schritt von 260 Millionen Euro. Die Tagesschau betont das Ziel der Unabhängigkeit von der NASA, während die FAZ das Ende der Abhängigkeit von SpaceX und anderen hervorhebt. Das Handelsblatt verweist auf noch bestehende Ungewissheiten bei der Umsetzung.",
           "sources": [
             {
               "name": "Handelsblatt",
@@ -325,6 +254,34 @@
             "url": "https://images.handelsblatt.com/J3KWzB6UftTS/cover/900/506/0/0/107/106/0.5/0.5/esa-ministerrats-tagung.jpg",
             "source": "Handelsblatt"
           }
+        },
+        {
+          "id": "w4",
+          "headline": "BP verschiebt Erwartung für Höchststand der Ölnachfrage",
+          "summary": "Der britische Energiekonzern BP hat seine Prognose für den Rückgang der weltweiten Öl- und Gasnachfrage auf das Jahr 2035 verschoben. Unter der neuen Führung richtet das Unternehmen seinen Fokus wieder stärker auf die fossile Förderung. Aktie-Rückkäufe stehen vor Bedingungen.",
+          "perspectives": "Der Guardian hebt hervor, dass die neue Konzernchefin Meg O’Neill die Renditen bestehender Investitionen nahezu verdoppeln will. Die Financial Times fokussiert auf die Anpassung der Ölförderziele, während das Handelsblatt betont, dass Aktienrückkäufe erst ab 2027 und nur bei hohen Ölpreisen wieder aufgenommen werden.",
+          "sources": [
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/unternehmen/energie/oelindustrie-bp-stellt-rueckkehr-der-aktienrueckkaeufe-in-aussicht/100278077.html"
+            }
+          ],
+          "time": "2026-12-15T15:57:03+00:00",
+          "image": {
+            "url": "https://i.guim.co.uk/img/media/dd633ad7462008c6bbad011bf48d7f36f267069b/720_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=cabce542ccdc88faba8903d7b0c4fcd8",
+            "source": "Guardian"
+          }
         }
       ]
     }
@@ -332,53 +289,63 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
+      "headline": "Sachsen-Anhalt: Worum es beim AfD-Antrag zu Medien geht",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-      "time": "2026-12-16T00:26:08+00:00",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html",
+      "time": "2026-12-16T04:05:40+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/0d67a1c1-7f94-4122-8b52-299825748dc2/AAABonwntVM/AAABnSSvrFg/16x9-big/kiew-angriffe-bushaltestelle-100.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/7774b2f1-b0c0-4081-84f3-c1392768d0c1/AAABolATqzI/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-386.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Bundesgerichtshof: Teilerfolg für Bund im Corona-Maskenstreit",
-      "source": "Tagesschau",
+      "headline": "Sergej Lawrow erklärt US-russischen Diesel-Deal für gescheitert",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html",
-      "time": "2026-12-15T18:45:38+00:00",
+      "url": "https://www.spiegel.de/ausland/sergej-lawrow-erklaert-us-russischen-diesel-deal-fuer-gescheitert-a-09208c85-1c97-4de7-b82b-e7d690cbc94c",
+      "time": "2026-12-16T03:47:00+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/c3c42c01-0859-427e-a38a-9d8bd7625d99/AAABonrVA_s/AAABnSSvrFg/16x9-big/bgh-richter-100.jpg?width=1024"
+      "image": "https://cdn.prod.www.spiegel.de/images/30ac300f-a0bb-4514-9ad3-6f0eca28f4ec_w520_r2.08_fpx29.99_fpy52.99.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
-      "time": "2026-12-15T13:02:35+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/76053f58-7e56-4fb1-8c22-606146cabb46/AAABonm6aQE/AAABnSSvrFg/16x9-big/tesla-472.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "time": "2026-12-15T22:16:14+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Streit um Sendung: Klage gegen BBC: US-Präsident Trump will unter Eid aussagen",
+      "headline": "Bezahldienst: Klarna zahlt 16 Millionen Dollar im Streit um Käuferschutz",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/streit-um-sendung-klage-gegen-bbc-us-praesident-trump-will-unter-eid-aussagen/100278108.html",
-      "time": "2026-12-15T18:16:36+00:00",
+      "url": "https://www.handelsblatt.com/unternehmen/dienstleister/bezahldienst-klarna-zahlt-16-millionen-dollar-im-streit-um-kaeuferschutz/100278160.html",
+      "time": "2026-12-16T03:23:58+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/oLxY0nlrsf4R/cover/900/506/0/0/95/94/0.5/0.5/bbc.jpg"
+      "image": "https://images.handelsblatt.com/IEIzftNk5UbA/cover/900/506/0/0/106/105/0.5/0.5/klarna.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "INsel-Diktatur: Kuba kündigt Begnadigung von mehr als 700 Gefangenen an",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/ausland/kuba-kuendigt-begnadigung-von-mehr-als-700-gefangenen-an-accg-201779661.html",
+      "time": "2026-12-16T03:16:53+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/b282de43ebca/w5477h3081x0y571/202612/5c8f6b20-1dfe-4efc-babf-32e3035377aa/der-kubanische-praesident.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Wohnungsmangel: Darum geht es bei der Vergesellschaftung von Wohnungen",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/wohnungsmangel-darum-geht-es-bei-der-vergesellschaftung-von-wohnungen/100278157.html",
+      "time": "2026-12-16T03:15:05+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/buWmpSF9jy5K/cover/900/506/0/0/107/106/0.5/0.5/wohnungen-berlin.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Urteil in Sichtweite: Wirecard: Brauns Verteidigung will Freispruch fordern",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/urteil-in-sichtweite-wirecard-brauns-verteidigung-will-freispruch-fordern/100278143.html",
+      "time": "2026-12-16T02:30:04+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/UXVyG9eKXPlH/cover/900/506/0/0/107/106/0.5/0.5/wirecard-prozess.jpg"
     },
     {
       "section": "politik",
@@ -392,13 +359,13 @@
     },
     {
       "section": "politik",
-      "headline": "Diplomatisches Tauwetter: Israels neue Regierung und EU hoffen auf einen Neuanfang",
-      "source": "Handelsblatt",
+      "headline": "Wegen neuer Raketen: Nordkorea droht Japan mit seinen Nuklearstreitkräften",
+      "source": "FAZ",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/diplomatisches-tauwetter-israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang/100277923.html",
-      "time": "2026-12-15T17:13:00+00:00",
+      "url": "https://www.faz.net/aktuell/politik/ausland/wegen-neuen-raketen-nordkorea-droht-japan-mit-seinen-nuklearstreitkraeften-201776982.html",
+      "time": "2026-12-15T20:59:47+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/b8gOwflYl0On/cover/900/506/0/0/107/106/0.5/0.5/aussenbeauftragte-der-europaeischen-union-in-israel.jpg"
+      "image": "https://media0.faz.net/image/464ba1041f6c/w5118h2879x0y362/202612/9730a7bf-c14c-4f1a-a7b2-82c98f69133f/von-solchen-fahrzeugen-kann.webp"
     },
     {
       "section": "politik",
@@ -411,14 +378,44 @@
       "image": "https://cdn.prod.www.spiegel.de/images/eeb64875-78fd-40f7-8b4d-1d6d1448f798_w520_r2.08_fpx32.66_fpy54.97.jpg"
     },
     {
+      "section": "wirtschaft",
+      "headline": "Immobilien: Frankfurter Büroprojekt „Canyon“ meldet Insolvenz an",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-frankfurter-bueroprojekt-canyon-meldet-insolvenz-an/100278107.html",
+      "time": "2026-12-15T20:05:46+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/6QkNVWiALuin/cover/900/506/0/0/143/143/0.5/0.5/canyon-frankfurt.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Korruptionsprozess in Österreich: Unternehmer Wolf und früherer Finanzminister Schelling freigesprochen",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/siegfried-wolf-hans-joerg-schelling-freispruch-schoeffensenat-wiener-neustadt",
+      "time": "2026-12-15T19:46:09+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/wirtschaft/2026-12/siegfried-wolf-hans-joerg-schelling-freispruch-schoeffensenat-wiener-neustadt-foto-1/wide__820x461"
+    },
+    {
       "section": "politik",
-      "headline": "AfD gesichert rechtsextremistisch? Verfassungsschutz legt neue Belege vor",
+      "headline": "Bundesgerichtshof: Teilerfolg für Bund im Corona-Maskenstreit",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html",
-      "time": "2026-12-15T16:29:54+00:00",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html",
+      "time": "2026-12-15T18:45:38+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/71ff6dc5-906a-4af0-8aa5-7e076d7281ec/AAABnwhdmi0/AAABnSSvrFg/16x9-big/afd-logo-138.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/c3c42c01-0859-427e-a38a-9d8bd7625d99/AAABonrVA_s/AAABnSSvrFg/16x9-big/bgh-richter-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+      "time": "2026-12-15T18:22:58+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
     },
     {
       "section": "politik",
@@ -432,73 +429,23 @@
     },
     {
       "section": "wirtschaft",
-      "headline": "Donald Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
-      "source": "Spiegel",
+      "headline": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
+      "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be",
-      "time": "2026-12-15T06:25:00+00:00",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
+      "time": "2026-12-15T15:18:13+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/beec5866-5f24-435e-abfd-a34b2a7fed5b_w520_r2.08_fpx56_fpy50.jpg"
+      "image": "https://images.tagesschau.de/image/ce7df0e4-8043-44c8-9f53-8f9bf6826232/AAABonoks2k/AAABnSSvrFg/16x9-big/heizen-120.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "UK government scraps low-emissions hydrogen target",
-      "source": "Financial Times",
-      "country": "UK",
-      "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
-      "time": "2026-12-15T14:01:14+00:00",
-      "opinion": false,
-      "image": null
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Testament: Familie, Freunde und eine Moderatorin: Das sind Warren Buffetts Erben",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/warren-buffett-familie-freunde-und-eine-moderatorin-das-sind-buffetts-erben/100277818.html",
-      "time": "2026-12-15T05:50:52+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/LbXnnxiacQMW/cover/900/506/0/0/0/219/0.5/0.5/warren-buffett.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+      "headline": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
       "source": "Guardian",
       "country": "UK",
-      "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-      "time": "2026-12-15T19:02:17+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "time": "2026-12-15T13:52:00+00:00",
       "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/dd633ad7462008c6bbad011bf48d7f36f267069b/720_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=cabce542ccdc88faba8903d7b0c4fcd8"
-    },
-    {
-      "section": "politik",
-      "headline": "Rechtsstaatlichkeit: EU-Parlament stimmt für Aufhebung von Prüfverfahren gegen Ungarn",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/eu-parlament-stimmt-fuer-aufhebung-von-pruefverfahren-gegen-ungarn-201778105.html",
-      "time": "2026-12-15T14:29:03+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/35513661a007/w5500h3094x0y0/202610/43601.0.2693799060/der-ungarische.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "DIE NEUESTEN ENTWICKLUNGEN - Explosion in Munitionsfabrik bei Belgrad: Brand in Block B gelöscht, in Sektor A schwelt es weiter",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/international/explosion-in-sprengstofffabrik-bei-belgrad-keine-neuen-offenen-flammen-auf-dem-gelaende-dreitaegige-staatstrauer-verhaengt-ld.10091682",
-      "time": "2026-12-15T05:28:03+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/12/3253c533-256f-4780-b825-cb94710aaabb.jpg?width=900&height=900&fit=bounds"
-    },
-    {
-      "section": "politik",
-      "headline": "F-35- und F-16-Kampfjets: Trump stellt Türkei rasche Lieferung von Kampfjets in Aussicht",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/f-35-f-16-kampfjets-tuerkei-usa-donald-trump-recep-tayyip-erdogan",
-      "time": "2026-12-15T17:47:58+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/f-35-f-16-kampfjets-tuerkei-usa-donald-trump-recep-tayyip-erdogan-foto-1/wide__820x461"
+      "image": "https://i.guim.co.uk/img/media/d11df97b63982787a6ea7d37e78a6dd83d9879ca/780_0_4611_3689/master/4611.jpg?width=700&quality=85&auto=format&fit=max&s=d7424ba967c48eef95e4499cef0906f9"
     },
     {
       "section": "politik",
@@ -511,24 +458,34 @@
       "image": "https://images.tagesschau.de/image/ab55e179-73d2-49c8-a92f-97f5cba1e230/AAABonm5CzA/AAABnSSvrFg/16x9-big/gesundheitskommission-100.jpg?width=1024"
     },
     {
-      "section": "politik",
-      "headline": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-      "time": "2026-12-15T23:23:42+00:00",
+      "section": "wirtschaft",
+      "headline": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
+      "time": "2026-12-15T10:19:02+00:00",
       "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/cb734471b645c5d05190a2303ef21ee16c3c53d4/106_0_3621_2897/master/3621.jpg?width=700&quality=85&auto=format&fit=max&s=5324698a69522f9c1f90e4238fde0f02"
+      "image": "https://images.tagesschau.de/image/67f31999-7ec8-4270-89a4-0ae127441516/AAABonjgH_4/AAABnSSvrFg/16x9-big/ceconomy-100.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "UN decries Haiti raids that killed nearly 300 people",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
-      "time": "2026-12-15T17:32:27+00:00",
+      "headline": "What a waste: When clean water comes at the wrong price",
+      "source": "Politico Europe",
+      "country": "EU",
+      "url": "https://www.politico.eu/sponsored-content/what-a-waste-when-clean-water-comes-at-the-wrong-price/",
+      "time": "2026-12-16T04:00:00+00:00",
       "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f87c/live/f3e54fe0-f8a5-11f1-8663-919d455a81d5.jpg"
+      "image": "https://www.politico.eu/wp-content/uploads/2026/12/15/Jurate-Svarcaite-Director-General-Association-of-the-European-Self-Care-Industry-AESGP-1024x732.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "‘Another tone-deaf decision’: Temper Trap criticises Albanese for using hit song to promote AI agenda",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "time": "2026-12-16T03:54:28+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/d386d7b30dd979061d64f8c3dbc1a456b62131cf/528_0_8171_6537/master/8171.jpg?width=700&quality=85&auto=format&fit=max&s=224a1f94f9d65f2ff4256f2e6e3625bb"
     }
   ]
 }
