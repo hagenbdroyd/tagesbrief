@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T05:11:35+01:00",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:11:38+01:00",
   "notice": null,
-  "aiModel": "gemini-3.8-flash",
-  "push": "Bundesrat stimmt für Prüfung von AfD-Verbot – Dobrindt lehnt Arbeitsgruppe ab",
+  "aiModel": "gemini-3.6-flash",
+  "push": "Massive Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
   "breaking": [],
   "sections": [
     {
@@ -12,167 +12,162 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Bundesrat stimmt für Prüfung eines AfD-Verbotsverfahrens",
-          "summary": "Zwölf der 16 Bundesländer haben im Bundesrat für eine gemeinsame Arbeitsgruppe mit dem Bund gestimmt, um ein Verbotsverfahren gegen die AfD zu prüfen. Alexander Dobrindt lehnt dieses Vorhaben jedoch ab und hält das Gremium für den falschen Weg.",
-          "perspectives": "Das Handelsblatt hebt hervor, dass die Initiative bereits vor dem Aus stehe, weil Dobrindt die Zusammenarbeit blockiere, und verweist auf den historischen Auftritt von AfD-Politiker Siegmund im Bundesrat. Die Zeit betont, dass die Bundesregierung weiter nach einer gemeinsamen Linie mit den Ländern suche. Die Tagesschau stellt die lebhafte Debatte im Plenum sowie die überdeutliche Mehrheit der Länder in den Fokus, während der Guardian knapp über das Votum berichtet.",
+          "headline": "Tausende demonstrieren in Tel Aviv gegen Israels neue Regierung",
+          "summary": "Anhänger des abgewählten Ex-Premiers Netanjahu haben erneut in Tel Aviv protestiert. Bei den Ausschreitungen wurden 29 Polizisten verletzt und mindestens 20 Personen festgenommen. Netanjahu rief zu Protesten bis zum Regierungssturz auf.",
+          "perspectives": "Laut Guardian wurden bei den Krawallen 29 Polizisten verletzt, während die New York Times von mindestens 20 Festnahmen nach Steinwürfen spricht. Das Handelsblatt hebt hervor, dass Netanjahu zu Protesten bis zum Regierungssturz der neuen Regierung unter Gadi Eisenkot aufrief, während der Spiegel von seinem Aufruf zu Protesten gegen Eisenkot berichtet.",
           "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
-            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html"
+              "url": "https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html"
             },
             {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bundesrat-bund-laender-arbeitsgruppe-alexander-dobrindt"
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
             },
             {
               "name": "Guardian",
               "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+              "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86"
             }
           ],
-          "time": "2026-12-18T14:39:08+00:00",
+          "time": "2026-12-19T21:34:00+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/bf0b993e-19f1-4666-a916-f64a41a9ca4f/AAABoopKjAE/AAABnSSvrFg/16x9-big/bundesrat-afd-104.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://images.handelsblatt.com/4GF0wCOlvuhw/cover/900/506/0/0/107/106/0.5/0.5/demonstration-von-netanjahu-anhaengern-gegen-neue-regierung.jpg",
+            "source": "Handelsblatt"
           }
         },
         {
           "id": "p2",
-          "headline": "US-Kongress überstimmt Trumps Veto zu Epstein-Akten",
-          "summary": "Beide Kammern des US-Kongresses haben das Veto von Präsident Donald Trump gegen den 'Epstein Files Transparency Act' überstimmt. Das Gesetz erzwingt die Veröffentlichung weiterer Akten und Dokumente im Missbrauchsskandal.",
-          "perspectives": "Die New York Times betont, dass die Mehrheiten bei der Überstimmung historisch beispiellos seien und die Zurückweisung von Trumps Veto moderne Rekorde übertreffe. Die BBC verweist darauf, dass Rechtsexperten trotz des Gesetzes mit Verzögerungen rechnen, da die Trump-Regierung juristischen Widerstand angekündigt habe. Das Handelsblatt wertet das Votum als beispiellosen Akt des Widerstands beider Kongresskammern, während die Tagesschau die Frage nach den Folgen von Trumps Niederlage und dem weiteren Umgang mit den Akten in den Mittelpunkt stellt.",
+          "headline": "US-Geheimdienste vermuten russische Sabotage in Serbien",
+          "summary": "Nach der Explosion in einer serbischen Sprengstofffabrik mit 16 Toten vermuten US-Geheimdienste laut Medienberichten russische Spione hinter der Tat. Die serbische Regierung zieht vorerst keine voreiligen Schlüsse und bittet um internationale Hilfe bei den Ermittlungen.",
+          "perspectives": null,
           "sources": [
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/video/politik/usa-ueberwaeltigende-mehrheit-kongress-ueberstimmt-trumps-veto-zu-epstein-akten/100278950.html"
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
             },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo"
-            }
-          ],
-          "time": "2026-12-18T09:39:20+00:00",
-          "image": {
-            "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-override-hzjv/18dc-override-hzjv-mediumSquareAt3X.jpg",
-            "source": "New York Times"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "Frankreichs Regierung setzt Sparhaushalt für 2027 durch",
-          "summary": "Die französische Minderheitsregierung unter Premierminister Sébastien Lecornu hat den umstrittenen Haushalt für 2027 durch die Nationalversammlung gebracht. Die Regierung überstand dabei vier Misstrauensvoten, nachdem sie Zugeständnisse an die Opposition gemacht hatte.",
-          "perspectives": "Die Financial Times und der Spiegel heben hervor, dass Lecornu das Überleben der Regierung durch Zugeständnisse an den rechtspopulistischen Rassemblement National, insbesondere bei höheren staatlichen Renten, erkauft habe. Die Zeit betont allgemein die Schützenhilfe der Rechtspopulisten, während die NZZ nüchtern die formale Annahme des Budgets nach den vier überstandenen Misstrauensvoten meldet.",
-          "sources": [
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/frankreich-haushalt-2027-sebastien-lecornu-marine-le-pen-misstrauensvotum-staatsverschuldung"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569"
+              "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
             },
             {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/international/die-franzoesische-regierung-uebersteht-weitere-vier-misstrauensvoten-ld.10085880"
+              "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650"
             },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1"
-            }
-          ],
-          "time": "2026-12-18T21:17:08+00:00",
-          "image": {
-            "url": "https://img.zeit.de/politik/ausland/2026-12/france-politics-parliament-budget-bild/wide__820x461",
-            "source": "Zeit"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Trump droht Südkorea mit Truppenabzug und plant Kim-Treffen",
-          "summary": "Bei einem Treffen mit Südkoreas Staatschef Lee Jae Myung in Florida hat Donald Trump mit dem Abzug der US-Truppen gedroht, sollte das Land die Verteidigungsausgaben nicht erhöhen und das Handelsdefizit verringern. Zudem kündigte er an, Nordkoreas Machthaber Kim Jong Un im kommenden Jahr treffen zu wollen.",
-          "perspectives": "Der Guardian rückt Trumps konkrete Forderung nach einem Abbau des Handelsdefizits in den Mittelpunkt, während die New York Times die Verteidigungsausgaben als Hauptgrund für die Drohung betont. Der Spiegel und das Handelsblatt heben Trumps scharfen Tonfall ('Wir sind nicht dumm') sowie die hohen Kosten der US-Militärpräsenz hervor.",
-          "sources": [
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08"
+              "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8"
+            }
+          ],
+          "time": "2026-12-19T19:29:00+00:00",
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+            "source": "BBC"
+          }
+        },
+        {
+          "id": "p3",
+          "headline": "Hunderte Festnahmen bei Sozialprotesten in Frankreich",
+          "summary": "Zehntausende Menschen sind in Frankreich gegen soziale Ungleichheit und hohe Lebenshaltungskosten auf die Straße gegangen. Die Behörden sicherten die Demonstrationen mit 70.000 Einsatzkräften ab. Es kam zu hunderten Festnahmen.",
+          "perspectives": "Die FAZ und das Handelsblatt berichten übereinstimmend von genau 662 Festnahmen laut Innenminister Nuñez. Die Tagesschau spricht hingegen von fast 700 Festnahmen. Während die Zeit die hohe Zahl der Demonstranten betont, verweisen FAZ und Handelsblatt darauf, dass die Beteiligung hinter früheren Protesten zurückblieb.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/hunderte-festnahmen-bei-protesten-in-frankreich-accg-201792363.html"
             },
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-frankreich-paris-lebenshaltungskosten-schueler-ausschreitungen"
             },
             {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/us-militaer-wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug/100279100.html"
+              "url": "https://www.handelsblatt.com/politik/international/sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich-proteste-kleiner/100279166.html"
             }
           ],
-          "time": "2026-12-18T23:44:53+00:00",
+          "time": "2026-12-19T19:33:39+00:00",
           "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/e1a25f0a-3055-46cb-9cf3-4a4cdd4c561d_w520_r2.08_fpx46_fpy45.jpg",
-            "source": "Spiegel"
+            "url": "https://media0.faz.net/image/8aacb2d1d8d2/w6144h3456x0y320/202612/b5ff13d4-f6fe-4e8b-b532-43461a2c47df/feuerwehrleute-loeschen-ein.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Streit über Bund-Länder-Arbeitsgruppe zu AfD-Verbot",
+          "summary": "Nach dem Beschluss des Bundesrats fordert die SPD Unterstützung vom Bund für eine Arbeitsgruppe zur Prüfung eines AfD-Verbots. Bundesinnenminister Dobrindt bremst das Vorhaben jedoch ab. Grünen-Politiker Cem Özdemir versucht im Streit zu vermitteln.",
+          "perspectives": "Das Handelsblatt und die Zeit berichten über den Druck der SPD auf das Innenministerium. Der Spiegel hebt hervor, dass Özdemir Dobrindts Bedenken für lösbar hält.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/afd-verbotsverfahren-afd-verbotspruefung-spd-erwartet-unterstuetzung-von-dobrindt/100279207.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/politik/afd-verbotsverfahren-cem-oezdemir-draengt-auf-bund-laender-kooperation-a-3d5e97e7-8b75-4245-8555-a4d10b79f7d1"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bund-laender-arbeitsgruppe-tim-kluessendorf-alexander-dobrindt"
+            }
+          ],
+          "time": "2026-12-20T01:22:01+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/wEBStrJk5q11/cover/900/506/0/0/97/97/0.5/0.5/pruefung-eines-afd-verbots.jpg",
+            "source": "Handelsblatt"
           }
         },
         {
           "id": "p5",
-          "headline": "Luigi Mangione zu langjähriger Haft verurteilt",
-          "summary": "Ein New Yorker Bundesgericht hat den 28-jährigen Luigi Mangione wegen des Mordes an UnitedHealthcare-Chef Brian Thompson zu einer Haftstrafe verurteilt. Die Tat ereignete sich vor rund zwei Jahren.",
-          "perspectives": "Hinsichtlich des Strafmaßes unterscheiden sich die Berichte leicht: Während die Tagesschau und die BBC von mehr als 35 Jahren Haft berichten, nennen der Guardian und die Financial Times genau 35 Jahre Gefängnis. Die BBC hebt zudem die tränenreichen Aussagen der Opferfamilie und Mangiones detaillierte Entschuldigung hervor, worauf auch der Guardian hinweist. Die Financial Times betont vor allem, dass die Tat zum Kristallisationspunkt für die öffentliche Wut auf das US-Gesundheitssystem geworden ist.",
+          "headline": "Buhrufe für US-Vizepräsident Vance auf Konservativen-Konferenz",
+          "summary": "US-Vizepräsident JD Vance ist bei der Jahreskonferenz von Turning Point USA in Phoenix von Teilen des Publikums ausgebuht worden. Trotz Unterbrechungen verteidigte er seine Positionen und reagierte auf die Kritik aus den eigenen Reihen.",
+          "perspectives": "Das Handelsblatt betont, dass die Konferenz für Republikaner eigentlich als eine Art Heimspiel gilt. Der Guardian berichtet zusätzlich, dass die Veranstalter laut Berichten eingespielten Jubel nutzten, um die Störungen im Saal zu übertönen. Die Financial Times sieht in den Reaktionen einen verschärften Kampf um die Präsidentschaftskandidatur 2028.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+            },
+            {
+              "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+              "url": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht/100279190.html"
             },
             {
               "name": "Guardian",
               "country": "UK",
-              "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+              "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
             },
             {
               "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
+              "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1"
             }
           ],
-          "time": "2026-12-18T22:58:07+00:00",
+          "time": "2026-12-19T22:08:57+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+            "source": "New York Times"
           }
         }
       ]
@@ -183,124 +178,94 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Bank of Japan erhöht Leitzins auf höchsten Stand seit 1995",
-          "summary": "Japans Notenbank hat ihren Leitzins in der dritten Anhebung seit Juni auf 1,5 Prozent angehoben. Grund für die Straffung sind der anhaltende Inflationsdruck und die Schwäche der heimischen Währung Yen.",
-          "perspectives": "Die New York Times stellt fest, dass Japan damit offiziell das Ende seiner jahrzehntelangen Phase fallender Preise erklärt habe. Die NZZ berichtet von Spekulationen über neue Eingriffe am Devisenmarkt wegen der Yen-Schwäche, während das Handelsblatt hervorhebt, dass Beobachter mit zwei weiteren Zinsschritten im Jahr 2027 rechnen. Die Financial Times hebt hervor, dass die Zinsen damit auf einem 31-Jahres-Hoch liegen.",
+          "headline": "Cyberattacken-Welle trifft Aldi in Australien",
+          "summary": "Der Lebensmitteldiscounter Aldi sowie weitere Unternehmen in Australien sind Ziel von Hackerangriffen geworden. Die Attacken führten zu Teilausfällen in Filialen. Kunden und Unternehmen werden vor weiteren KI-gestützten Angriffs- und Datenlecks gewarnt.",
+          "perspectives": "Der Spiegel berichtet fokussiert über die Störungen in den Aldi-Filialen sowie Probleme bei einem Konkurrenten. Der Guardian beleuchtet die Warnungen vor einer Welle KI-gestützter Datenlecks und verweist auf Ausfälle beim Konkurrenten Woolworths.",
           "sources": [
             {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/wirtschaft/bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995-ld.10096529"
-            },
-            {
-              "name": "Financial Times",
+              "name": "Guardian",
               "country": "UK",
-              "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b"
+              "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
             },
             {
-              "name": "Handelsblatt",
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html"
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/cyberattacken-auf-aldi-filialen-in-australien-betroffen-a-e20bd149-9c41-4012-a227-c44446ee24ea"
             }
           ],
-          "time": "2026-12-18T07:50:02+00:00",
+          "time": "2026-12-19T13:37:00+00:00",
           "image": {
-            "url": "https://img-msp-prod.nzz.ch/2026/12/18/dcbd9d5f-e06e-42cb-9ec7-728df04865f7.jpg?width=900&height=900&fit=bounds",
-            "source": "NZZ"
+            "url": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=795e507900d7f6fbbd52eb923bb00617",
+            "source": "Guardian"
           }
         },
         {
           "id": "w2",
-          "headline": "Bund übernimmt 50 Prozent an Panzerbauer KNDS",
-          "summary": "Die Bundesrepublik Deutschland steigt mit 50 Prozent bei der französisch-deutschen Panzerschmiede KNDS ein. Deutschland und Frankreich halten künftig gleich viele Anteile an dem Hersteller des Kampfpanzers Leopard 2.",
-          "perspectives": "Die Tagesschau betont den milliardenschweren Rahmen der Transaktion, während das Handelsblatt und die FAZ den Einstieg des Bundes an dem Leopard-2-Hersteller knapp vermelden.",
+          "headline": "Panzerbauer KNDS plant weiterhin Börsengang trotz Bund-Einstieg",
+          "summary": "Der deutsch-französische Rüstungskonzern KNDS hält an seinen Plänen für einen Börsengang fest. Kurz zuvor war bekannt geworden, dass die deutsche Bundesrepublik über die KfW mit 50 Prozent bei dem Unternehmen einsteigt.",
+          "perspectives": "Das Handelsblatt hebt hervor, dass der Einstieg über die KfW erfolgt und der genaue Zeitpunkt des Börsengangs von den Eigentümern und den Marktbedingungen abhängt. Die FAZ stellt den Einstieg des Bundes mit 50 Prozent heraus.",
           "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-faz-200452404.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
-            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-knds-plant-auch-nach-einstieg-des-bundes-seinen-boersengang/100279145.html"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-aldi-in-australien-von-hackerangriff-betroffen-faz-200452404.html"
             }
           ],
-          "time": "2026-12-18T16:20:47+00:00",
+          "time": "2026-12-19T11:32:12+00:00",
           "image": {
-            "url": "https://media0.faz.net/image/75f58cf9a3ae/w7677h4318x0y400/202612/cc3f961c-ffa8-4faf-972a-a8c642e61aef/anthropic-chef-dario-amodei.webp",
-            "source": "FAZ"
+            "url": "https://images.handelsblatt.com/TMj7Z3YNi75H/cover/900/506/0/0/314/313/0.5/0.5/files-employees-work-at-8x8-wheeled-armoured-personnel-carrier-boxer-during-the-opening-of-a-new-p.jpg",
+            "source": "Handelsblatt"
           }
         },
         {
           "id": "w3",
-          "headline": "USA setzen 47 Firmen wegen Nvidia-Streit auf Sanktionsliste",
-          "summary": "Die USA haben Exportbeschränkungen gegen 47 weitere Unternehmen verhängt, um die Weitergabe von KI- und Hochleistungschips nach China zu unterbinden. Die Maßnahme betrifft auch Firmen im Umfeld von Megaspeed, das im Nvidia-Skandal eine Rolle spielt.",
-          "perspectives": "Die Financial Times rückt die offenen Spannungen zwischen US-Finanzminister Bessent und Handelsminister Lutnick in den Fokus, zu denen Trump ein Treffen mit den beiden Kabinettsmitgliedern abhielt. Der Spiegel und die New York Times betonen den Druck auf Handelsminister Lutnick bzw. die US-Regierung wegen mangelnder Kontrolle von KI-Exporten.",
+          "headline": "DGB-Chefin Fahimi hält Arbeitskosten-Kritik für ausgedacht",
+          "summary": "DGB-Chefin Yasmin Fahimi weist Vorwürfe der Arbeitgeber zurück, wonach hohe Lohnkosten die deutsche Wirtschaft belasten. Sie bezeichnete dieses Argument als ausgedacht und forderte stattdessen Zugeständnisse der Unternehmen.",
+          "perspectives": "Die Zeit und die FAZ berichten übereinstimmend, dass Fahimi die Kritik an den Lohnkosten als ausgedacht zurückweist. Die Zeit stellt zudem Fahimis Gegenforderung nach Zugeständnissen von den Betrieben heraus.",
           "sources": [
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Spiegel",
+              "name": "Zeit",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796"
+              "url": "https://www.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe"
             },
             {
-              "name": "Handelsblatt",
+              "name": "FAZ",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html"
+              "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/yasmin-fahimi-hohe-arbeitskosten-kein-grund-fuer-wirtschaftsschwaeche-accg-201791420.html"
             }
           ],
-          "time": "2026-12-18T19:56:18+00:00",
+          "time": "2026-12-19T10:46:03+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://img.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe-foto-1/wide__820x461",
+            "source": "Zeit"
           }
         },
         {
           "id": "w4",
-          "headline": "Bundesnetzagentur genehmigt Portoerhöhung ab Januar",
-          "summary": "Das Briefporto der Deutschen Post wird zum Jahreswechsel spürbar steigen. Die Bundesnetzagentur hat eine Portoerhöhung genehmigt; der Preis für einen Standardbrief oder eine Postkarte steigt ab Januar auf 1,15 Euro.",
-          "perspectives": "Die Zeit hebt hervor, dass es sich um die bisher stärkste Portoerhöhung der Deutschen Post handele, und nennt steigende Personal- und Energiekosten als Begründung. Der Spiegel ergänzt, dass die Post mit sinkenden Briefmengen argumentiert und auch Pakete teurer werden. Die FAZ meldet die Erhöhung lediglich im Unternehmensticker.",
+          "headline": "Diehl zeigt Interesse an Europageschäft von TK Elevator",
+          "summary": "Der deutsche Technologiekonzern Diehl bietet für die europäische Aufzugssparte von TK Elevator. Der Konkurrent Kone muss diese Geschäftsbereiche aus wettbewerbsrechtlichen Gründen veräußern.",
+          "perspectives": "Das Handelsblatt beruft sich auf Medienberichte zum aktuellen Bieterverfahren. Die Financial Times hebt hervor, dass die Industriellenfamilie Diehl mit dem Schritt ihr Portfolio erweitern will und in Konkurrenz zu Finanzinvestoren tritt.",
           "sources": [
             {
-              "name": "FAZ",
+              "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-faz-200452404.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/aufzughersteller-diehl-offenbar-an-europa-geschaeft-von-tk-elevator-interessiert/100279140.html"
             },
             {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/portoerhoehung-deutsche-post-briefporto-standardbrief-kompaktbrief-grossbrief-maxibrief-gxe"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/service/deutsche-post-porto-fuer-standardbriefe-steigt-auf-1-15-euro-a-e3647115-4f2d-49b8-91e8-aaa40fbf7c60"
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1"
             }
           ],
-          "time": "2026-12-18T10:43:00+00:00",
+          "time": "2026-12-19T09:35:09+00:00",
           "image": {
-            "url": "https://media0.faz.net/image/75f58cf9a3ae/w7677h4318x0y400/202612/cc3f961c-ffa8-4faf-972a-a8c642e61aef/anthropic-chef-dario-amodei.webp",
-            "source": "FAZ"
+            "url": "https://images.handelsblatt.com/H4rYVQPidfwz/cover/900/506/0/0/313/312/0.5/0.5/29.04.2026-nordrhein-westfalen-duesseldorf-blick-auf-die-konzernzentrale-von-tk-elevator.-fuer-fast.jpg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -309,203 +274,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "headline": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
-      "time": "2026-12-19T03:31:37+00:00",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+      "time": "2026-12-19T20:06:45+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/8573ee3d-d604-4537-9f8d-c76da2250e8c/AAABooxgx0I/AAABnSSvrFg/16x9-big/ice-brandenburg-100.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Drei Handelsschiffe vor Rumäniens Küste angegriffen – Vorwürfe gegen Russland",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993",
-      "time": "2026-12-18T23:31:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/d5d7ff9f-5436-4c0b-b421-ff25e2f6facc_w520_r2.08_fpx39.4_fpy49.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "DIE NEUESTEN ENTWICKLUNGEN - Explosion in Munitionsfabrik bei Belgrad: Zahl der Todesopfer steigt auf sechzehn Personen",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/international/explosion-in-sprengstofffabrik-bei-belgrad-keine-neuen-offenen-flammen-auf-dem-gelaende-dreitaegige-staatstrauer-verhaengt-ld.10091682",
-      "time": "2026-12-18T17:18:11+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/12/3253c533-256f-4780-b825-cb94710aaabb.jpg?width=900&height=900&fit=bounds"
-    },
-    {
-      "section": "politik",
-      "headline": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-      "time": "2026-12-18T18:53:05+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/c50f13a5-0f70-4ed9-80ff-db5c97c76b81/AAABooo7aYM/AAABnSSvrFg/16x9-big/aigner-176.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-      "time": "2026-12-18T11:30:51+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/6901703a-2d15-4402-a9f5-27bc85315816/AAABoojPAgQ/AAABnSSvrFg/16x9-big/konjunktur-444.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
-      "time": "2026-12-18T12:21:59+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/82ae20f8-7cac-45b3-9164-047e05758e94/AAABookaHDk/AAABnSSvrFg/16x9-big/rechenzentrum-232.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Peru: Tote und Verletzte durch Erdrutsch",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
-      "time": "2026-12-18T07:53:06+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/05317718-cae9-4204-a2c1-ae0d504932c8/AAABoogj8Lo/AAABnSSvrFg/16x9-big/peru-erdrutsch-100.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-      "time": "2026-12-19T04:05:07+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-      "time": "2026-12-18T18:51:46+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Bundeswehr: Reservisten können künftig zu Wehrübungen verpflichtet werden",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/politik/deutschland/bundeswehr-bundestag-beschliesst-pflichtuebungen-fuer-reservisten-a-0fdace72-2e89-4514-a8ab-183e0b4554a3",
-      "time": "2026-12-18T06:21:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/72115147-f8e3-4879-b19c-2ac88a45e10d_w520_r2.08_fpx39.81_fpy44.98.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
-      "time": "2026-12-18T16:36:19+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/bf18cda8-4dd2-44a8-afe5-29547b02ac94/AAABookT1wQ/AAABnSSvrFg/16x9-big/rettungskraefte-lampedusa-100.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Immobilien: Uwe Reppegather kommt nach Geständnis gegen Millionenkaution frei",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-uwe-reppegather-nach-gestaendnis-gegen-millionenkaution-frei/100278514.html",
-      "time": "2026-12-18T13:19:27+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/wtHBkFXsni9K/cover/900/506/0/0/28/79/0.5/0.5/uwe-reppegather.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Sachsen-Anhalt: AfD-Regierung verwässert Verfassungstreue-Prüfung für Staatsbedienstete",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete-a-73ac8b9c-f247-4cda-ad10-69c6032fc7f4",
-      "time": "2026-12-18T13:58:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/d25958f9-bc44-449a-a8b1-9ec1fcdbcc43_w520_r2.08_fpx59.99_fpy49.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
-      "time": "2026-12-18T16:33:43+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/c07daf8e-551c-4127-8bd2-a4527300f0cd/AAABoooPE8M/AAABnSSvrFg/16x9-big/bundesrat-528.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette Hyperglobus ruhen",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/gerhard-schroeder-hyperglobus-100.html",
-      "time": "2026-12-18T14:30:40+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/9808c4b7-82ab-432c-b60e-cf1f943cc900/AAABonTury8/AAABnSSvrFg/16x9-big/schroeder-462.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart",
+      "headline": "Freie Wähler Bayern: Fabian Mehring und Sonja Rahm führen Freie Wähler als Doppelspitze",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe",
-      "time": "2026-12-18T15:29:06+00:00",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/freie-waehler-bayern-fabian-mehring-sonja-rahm-hubert-aiwanger-gxe",
+      "time": "2026-12-19T17:35:11+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe-foto/wide__820x461"
+      "image": "https://img.zeit.de/2026-12/fabian-mehring-sonja-rahm-bild/wide__820x461"
     },
     {
-      "section": "wirtschaft",
-      "headline": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "section": "politik",
+      "headline": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
+      "time": "2026-12-19T16:08:54+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/2aca0bba-f512-4a64-9749-d04d4f7215ae/AAABoLB65dA/AAABnSSvrFg/16x9-big/spd-logo-128.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+      "time": "2026-12-19T15:33:42+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/3df344b2-0241-4d35-8973-0770907f2b77/AAABoo7v_lE/AAABnSSvrFg/16x9-big/festnahme-194.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "time": "2026-12-19T12:25:03+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/114c531f-0c56-4653-afa9-3956597e1b73/AAABoo1Xi3o/AAABnSSvrFg/16x9-big/rumaenien-366.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+      "time": "2026-12-19T14:36:27+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/7907d5c6-53e9-4b9a-8acb-8f5ef0d59fba/AAABoogAlNU/AAABnSSvrFg/16x9-big/epstein-186.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
       "source": "New York Times",
       "country": "US",
-      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-      "time": "2026-12-19T03:21:01+00:00",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+      "time": "2026-12-19T07:46:10+00:00",
       "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "vor der Präsidentschaftswahl: Frankreich setzt umstrittenen Sparhaushalt für 2027 durch",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/ausland/frankreich-setzt-umstrittenen-sparhaushalt-fuer-2027-durch-accg-201791033.html",
+      "time": "2026-12-19T04:27:42+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/8722cef4223d/w6947h3908x0y362/202612/ed1b2794-d345-491f-b7df-c279b0611546/der-franzoesische.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Frankreich: Gesetz stellt klar – Ehe begründet kein Recht auf Sex",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81",
+      "time": "2026-12-19T09:05:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/9289c9dc-7d2a-4119-966e-dc987dcbadf1_w520_r2.08_fpx42.66_fpy50.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
-      "time": "2026-12-18T12:20:42+00:00",
-      "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "US-Parlament: US-Demokraten stellen Gesetzespläne für ihre neuen Mehrheiten vor",
-      "source": "Handelsblatt",
+      "headline": "VW: Ratingagentur Moody's blickt düster in die Zukunft von Volkswagen",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/us-parlament-us-demokraten-stellen-gesetzesplaene-fuer-ihre-neuen-mehrheiten-vor/100279090.html",
-      "time": "2026-12-19T04:05:42+00:00",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ratingagentur-moodys-blickt-duester-in-die-zukunft-a-8219c603-8fa5-4f35-bc06-802c26eee86c",
+      "time": "2026-12-19T11:10:00+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/iD8UCR76z5YW/cover/900/506/400/316/98/518/0.5/0.5/hakeem-jeffries.jpeg"
+      "image": "https://cdn.prod.www.spiegel.de/images/77263eda-27e6-4347-b038-f8a0946dfb38_w520_r2.08_fpx32.54_fpy50.jpg"
     },
     {
       "section": "politik",
-      "headline": "Ein Spaziergang mit Jette Nietzard",
-      "source": "Politico Europe",
-      "country": "EU",
-      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-jette-nietzard/",
-      "time": "2026-12-19T04:05:00+00:00",
+      "headline": "AfD in Sachsen-Anhalt: AfD in Sachsen-Anhalt ändert Vorgaben zur Verfassungstreue für Beamte",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe",
+      "time": "2026-12-19T15:50:27+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Hezbollah Demonstrations Shut Down Beirut Streets",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+      "time": "2026-12-19T14:20:43+00:00",
       "opinion": false,
       "image": null
+    },
+    {
+      "section": "politik",
+      "headline": "Venezuela: US-Elitesoldat wegen Betrugs nach Maduro-Wetten verurteilt",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d",
+      "time": "2026-12-19T04:49:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/b02977cf-cd6d-4458-8825-01b49201b247_w520_r2.08_fpx53.31_fpy49.99.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Japan rückt vom Pazifismus ab: Der Verteidigungshaushalt wird um mehr als die Hälfte erhöht",
+      "source": "NZZ",
+      "country": "CH",
+      "url": "https://www.nzz.ch/international/japan-rueckt-vom-pazifismus-ab-der-verteidigungshaushalt-wird-um-mehr-als-die-haelfte-erhoeht-ld.10096417",
+      "time": "2026-12-19T04:30:00+00:00",
+      "opinion": false,
+      "image": "https://img-msp-prod.nzz.ch/2026/12/18/5e421b15-ad52-4c8c-b0d9-d63a10256285.jpg?width=900&height=900&fit=bounds"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "PayPal-Alternative: Mehr als zwölf Millionen Nutzer von Bezahldienst Wero in Deutschland",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/finanzen/wero-waechst-mehr-als-12-millionen-nutzer-in-deutschland-als-paypal-alternative-accg-201791408.html",
+      "time": "2026-12-19T10:38:21+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/0bd9559bf6a6/w4050h2278x0y205/202612/e0505cf8-dff9-443c-a16e-79ce894de3a5/geld-senden-und-empfangen.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "time": "2026-12-19T06:49:56+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=700&quality=85&auto=format&fit=max&s=f346874c776ea9e197aeed4b72561d3d"
+    },
+    {
+      "section": "politik",
+      "headline": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "time": "2026-12-19T18:33:48+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=700&quality=85&auto=format&fit=max&s=1fc431ff27cfc9123e2c5703b66d8c27"
+    },
+    {
+      "section": "politik",
+      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+      "time": "2026-12-19T19:07:20+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+      "time": "2026-12-20T04:07:34+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Tourismus: Teure Tickets, weniger Ziele: Fliegen wird 2027 schwieriger",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/tourismus-teure-tickets-weniger-ziele-fliegen-wird-2027-schwieriger/100279208.html",
+      "time": "2026-12-20T04:00:13+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/qNtFPgpH8gsF/cover/900/506/0/0/107/106/0.5/0.5/flugzeug.jpg"
     }
   ]
 }
