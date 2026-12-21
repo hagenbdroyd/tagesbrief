@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:11:38+01:00",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:11:37+01:00",
   "notice": null,
-  "aiModel": "gemini-3.6-flash",
-  "push": "Massive Proteste in Israel: Netanjahu ruft zum Regierungssturz auf",
+  "aiModel": "gemini-3.8-flash",
+  "push": "Explosion in Serbien: US-Dienste vermuten russische Sabotage",
   "breaking": [],
   "sections": [
     {
@@ -12,162 +12,152 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Tausende demonstrieren in Tel Aviv gegen Israels neue Regierung",
-          "summary": "Anhänger des abgewählten Ex-Premiers Netanjahu haben erneut in Tel Aviv protestiert. Bei den Ausschreitungen wurden 29 Polizisten verletzt und mindestens 20 Personen festgenommen. Netanjahu rief zu Protesten bis zum Regierungssturz auf.",
-          "perspectives": "Laut Guardian wurden bei den Krawallen 29 Polizisten verletzt, während die New York Times von mindestens 20 Festnahmen nach Steinwürfen spricht. Das Handelsblatt hebt hervor, dass Netanjahu zu Protesten bis zum Regierungssturz der neuen Regierung unter Gadi Eisenkot aufrief, während der Spiegel von seinem Aufruf zu Protesten gegen Eisenkot berichtet.",
+          "headline": "Verdacht auf Sabotage nach Explosion in Serbien",
+          "summary": "Nach einer Explosion mit 16 Toten in einer serbischen Sprengstofffabrik vermuten US-Geheimdienste laut Medienberichten Russland als Urheber. In Deutschland forderte der Verteidigungsausschussvorsitzende Röwekamp daraufhin ein gemeinsames Lagezentrum aller Sicherheitsbehörden gegen Sabotage. Serbische Behörden äußerten sich bisher nicht öffentlich zu einer möglichen russischen Verwicklung.",
+          "perspectives": "Handelsblatt und Financial Times verweisen auf US-Geheimdienstberichte, die Moskau für die Explosion verantwortlich machen; die Financial Times betont zudem Serbiens Zurückhaltung vor den dortigen Präsidentschaftswahlen am 27. Dezember. Tagesschau greift Röwekamps Forderung nach einem deutschen Sicherheitszentrum auf und berichtet, serbische Ermittler schwiegen bislang zur Rolle Russlands.",
           "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86"
-            }
-          ],
-          "time": "2026-12-19T21:34:00+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/4GF0wCOlvuhw/cover/900/506/0/0/107/106/0.5/0.5/demonstration-von-netanjahu-anhaengern-gegen-neue-regierung.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "p2",
-          "headline": "US-Geheimdienste vermuten russische Sabotage in Serbien",
-          "summary": "Nach der Explosion in einer serbischen Sprengstofffabrik mit 16 Toten vermuten US-Geheimdienste laut Medienberichten russische Spione hinter der Tat. Die serbische Regierung zieht vorerst keine voreiligen Schlüsse und bittet um internationale Hilfe bei den Ermittlungen.",
-          "perspectives": null,
-          "sources": [
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
-            },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8"
-            }
-          ],
-          "time": "2026-12-19T19:29:00+00:00",
-          "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-            "source": "BBC"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "Hunderte Festnahmen bei Sozialprotesten in Frankreich",
-          "summary": "Zehntausende Menschen sind in Frankreich gegen soziale Ungleichheit und hohe Lebenshaltungskosten auf die Straße gegangen. Die Behörden sicherten die Demonstrationen mit 70.000 Einsatzkräften ab. Es kam zu hunderten Festnahmen.",
-          "perspectives": "Die FAZ und das Handelsblatt berichten übereinstimmend von genau 662 Festnahmen laut Innenminister Nuñez. Die Tagesschau spricht hingegen von fast 700 Festnahmen. Während die Zeit die hohe Zahl der Demonstranten betont, verweisen FAZ und Handelsblatt darauf, dass die Beteiligung hinter früheren Protesten zurückblieb.",
-          "sources": [
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ausland/hunderte-festnahmen-bei-protesten-in-frankreich-accg-201792363.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-frankreich-paris-lebenshaltungskosten-schueler-ausschreitungen"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich-proteste-kleiner/100279166.html"
-            }
-          ],
-          "time": "2026-12-19T19:33:39+00:00",
-          "image": {
-            "url": "https://media0.faz.net/image/8aacb2d1d8d2/w6144h3456x0y320/202612/b5ff13d4-f6fe-4e8b-b532-43461a2c47df/feuerwehrleute-loeschen-ein.webp",
-            "source": "FAZ"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Streit über Bund-Länder-Arbeitsgruppe zu AfD-Verbot",
-          "summary": "Nach dem Beschluss des Bundesrats fordert die SPD Unterstützung vom Bund für eine Arbeitsgruppe zur Prüfung eines AfD-Verbots. Bundesinnenminister Dobrindt bremst das Vorhaben jedoch ab. Grünen-Politiker Cem Özdemir versucht im Streit zu vermitteln.",
-          "perspectives": "Das Handelsblatt und die Zeit berichten über den Druck der SPD auf das Innenministerium. Der Spiegel hebt hervor, dass Özdemir Dobrindts Bedenken für lösbar hält.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/afd-verbotsverfahren-afd-verbotspruefung-spd-erwartet-unterstuetzung-von-dobrindt/100279207.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/afd-verbotsverfahren-cem-oezdemir-draengt-auf-bund-laender-kooperation-a-3d5e97e7-8b75-4245-8555-a4d10b79f7d1"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bund-laender-arbeitsgruppe-tim-kluessendorf-alexander-dobrindt"
-            }
-          ],
-          "time": "2026-12-20T01:22:01+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/wEBStrJk5q11/cover/900/506/0/0/97/97/0.5/0.5/pruefung-eines-afd-verbots.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Buhrufe für US-Vizepräsident Vance auf Konservativen-Konferenz",
-          "summary": "US-Vizepräsident JD Vance ist bei der Jahreskonferenz von Turning Point USA in Phoenix von Teilen des Publikums ausgebuht worden. Trotz Unterbrechungen verteidigte er seine Positionen und reagierte auf die Kritik aus den eigenen Reihen.",
-          "perspectives": "Das Handelsblatt betont, dass die Konferenz für Republikaner eigentlich als eine Art Heimspiel gilt. Der Guardian berichtet zusätzlich, dass die Veranstalter laut Berichten eingespielten Jubel nutzten, um die Störungen im Saal zu übertönen. Die Financial Times sieht in den Reaktionen einen verschärften Kampf um die Präsidentschaftskandidatur 2028.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/protest-gegen-trump-regierung-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht/100279190.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+              "url": "https://www.tagesschau.de/inland/roewekamp-explosionen-serbien-100.html"
             },
             {
               "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1"
+              "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-berichte-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html"
             }
           ],
-          "time": "2026-12-19T22:08:57+00:00",
+          "time": "2026-12-20T17:27:23+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+            "url": "https://images.tagesschau.de/image/8d27d917-54f4-427a-ac7c-aa204bcab87f/AAABopZhRHY/AAABnSSvrFg/16x9-big/roewekamp-108.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "p2",
+          "headline": "Hisbollah mobilisiert zu Massenprotesten in Beirut",
+          "summary": "In der libanesischen Hauptstadt Beirut haben zahlreiche Anhänger der Hisbollah gegen die libanesische Regierung demonstriert. Bei den Protesten kam es zu Schüssen, bei denen mindestens ein Mensch getötet wurde.",
+          "perspectives": "Bezüglich der Teilnehmerzahlen unterscheiden sich die Berichte: Guardian spricht von 200.000 Demonstrierenden, während BBC unter Berufung auf AFP und eine Sicherheitsquelle von mehr als 150.000 berichtet. Guardian zitiert zudem Hisbollah-Aussagen über einen Protest ohne Grenzen und den Vorwurf, libanesische Behörden stünden unter US-Bevormundung. Tagesschau und Financial Times thematisieren vor allem die Zuspitzung des Konflikts mit der Regierung.",
+          "sources": [
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
+            }
+          ],
+          "time": "2026-12-20T16:23:27+00:00",
+          "image": {
+            "url": "https://i.guim.co.uk/img/media/59fea7c35a4903fd198354f1a000bf6440bb7221/1365_0_6827_5462/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=8f04bb85884eda5f72aff9bf0e59f58e",
+            "source": "Guardian"
+          }
+        },
+        {
+          "id": "p3",
+          "headline": "Schwere Ausschreitungen bei Protesten in Tel Aviv",
+          "summary": "In Israel ist es bei Massendemonstrationen gegen die Regierung von Ministerpräsident Gadi Eisenkot zu gewaltsamen Ausschreitungen gekommen. Eisenkot warf Ex-Premier Benjamin Netanjahu vor, die Proteste anzuheizen. Netanjahu hatte zuvor öffentlich zum Sturz der Regierung aufgerufen.",
+          "perspectives": "Während Spiegel Netanjahus Aufrufe und dessen Weigerung, den Machtverlust zu akzeptieren, hervorhebt, betont New York Times Eisenkots Ankündigung, nicht vor den Randalierern zu kapitulieren. Guardian berichtet von 43 verletzten Polizisten und zitiert Eisenkots Mahnung an die Opposition. Handelsblatt zitiert Warnungen von Experten vor einer Gefahr für die Stabilität des Landes.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/israel-netanyahu-ruft-zu-regierungssturz-auf-eisenkot-zur-maessigung-a-bdf1847f-2bfa-4f85-84cc-7fc10d828cb5"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/israel-vor-neuer-zerreissprobe-eisenkot-warnt-nach-gewaltprotesten-vor-weiterer-eskalation/100279198.html"
+            }
+          ],
+          "time": "2026-12-20T11:23:04+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
             "source": "New York Times"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Ukraine greift erneut strategische Krimbrücke an",
+          "summary": "Das ukrainische Militär hat erneut Angriffe auf die Krimbrücke verübt und meldet eine Unterbrechung der Verbindung zur besetzten Halbinsel. Durch die Attacken wurde laut ukrainischen und britischen Berichten der Bahnverkehr vorübergehend gestoppt. Russland gerät bei der Versorgung der Krim zunehmend unter Druck.",
+          "perspectives": "Während Deutsche Welle berichtet, die Verkehrsverbindungen seien laut Kiew vollständig gekappt, spricht BBC vorsichtiger von ausgesetztem Bahnverkehr zwecks Schadensinspektionen. Handelsblatt hebt die wachsende Versorgungsnot des Kremls hervor, wohingegen New York Times die Angriffe als Teil des langfristigen Ziels beschreibt, Russlands einzige direkte Landverbindung zur Halbinsel zu zerstören.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+            },
+            {
+              "name": "Deutsche Welle",
+              "country": "DE",
+              "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html"
+            }
+          ],
+          "time": "2026-12-20T17:11:21+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
+            "source": "New York Times"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "US-Kuba-Spannungen: Díaz-Canel droht mit Gegenwehr",
+          "summary": "Nach neuen Drohungen von US-Präsident Trump und Spekulationen über militärische Optionen hat Kubas Präsident Miguel Díaz-Canel Invasoren mit einer Hölle auf Erden gedroht. Havanna bereite sich auf entschiedenen militärischen Widerstand vor. Zugleich leidet Kuba unter drastischen US-Sanktionen.",
+          "perspectives": "Spiegel stellt Díaz-Canels Warnung vor dem Hintergrund akuter wirtschaftlicher Notlagen durch US-Sanktionen in den Vordergrund. Handelsblatt fokussiert hingegen stärker auf die Frage, wie realistisch ein tatsächlicher US-Militärschlag oder eine Intervention der Trump-Regierung ist.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/druck-der-trump-regierung-hoelle-auf-erden-spannung-zwischen-usa-und-kuba-nimmt-zu/100279327.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/kuba-spekulationen-ueber-us-invasion-praesident-miguel-diaz-canel-droht-angreifern-a-20e3f7f8-67ba-4ab8-980c-a37196c11bd4"
+            }
+          ],
+          "time": "2026-12-20T06:28:00+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/AqZFTCQVui1t/cover/900/506/0/0/107/106/0.5/0.5/praesident-miguel-diaz-canel.jpg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -178,94 +168,114 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Cyberattacken-Welle trifft Aldi in Australien",
-          "summary": "Der Lebensmitteldiscounter Aldi sowie weitere Unternehmen in Australien sind Ziel von Hackerangriffen geworden. Die Attacken führten zu Teilausfällen in Filialen. Kunden und Unternehmen werden vor weiteren KI-gestützten Angriffs- und Datenlecks gewarnt.",
-          "perspectives": "Der Spiegel berichtet fokussiert über die Störungen in den Aldi-Filialen sowie Probleme bei einem Konkurrenten. Der Guardian beleuchtet die Warnungen vor einer Welle KI-gestützter Datenlecks und verweist auf Ausfälle beim Konkurrenten Woolworths.",
-          "sources": [
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/cyberattacken-auf-aldi-filialen-in-australien-betroffen-a-e20bd149-9c41-4012-a227-c44446ee24ea"
-            }
-          ],
-          "time": "2026-12-19T13:37:00+00:00",
-          "image": {
-            "url": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=795e507900d7f6fbbd52eb923bb00617",
-            "source": "Guardian"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "Panzerbauer KNDS plant weiterhin Börsengang trotz Bund-Einstieg",
-          "summary": "Der deutsch-französische Rüstungskonzern KNDS hält an seinen Plänen für einen Börsengang fest. Kurz zuvor war bekannt geworden, dass die deutsche Bundesrepublik über die KfW mit 50 Prozent bei dem Unternehmen einsteigt.",
-          "perspectives": "Das Handelsblatt hebt hervor, dass der Einstieg über die KfW erfolgt und der genaue Zeitpunkt des Börsengangs von den Eigentümern und den Marktbedingungen abhängt. Die FAZ stellt den Einstieg des Bundes mit 50 Prozent heraus.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-knds-plant-auch-nach-einstieg-des-bundes-seinen-boersengang/100279145.html"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-aldi-in-australien-von-hackerangriff-betroffen-faz-200452404.html"
-            }
-          ],
-          "time": "2026-12-19T11:32:12+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/TMj7Z3YNi75H/cover/900/506/0/0/314/313/0.5/0.5/files-employees-work-at-8x8-wheeled-armoured-personnel-carrier-boxer-during-the-opening-of-a-new-p.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "DGB-Chefin Fahimi hält Arbeitskosten-Kritik für ausgedacht",
-          "summary": "DGB-Chefin Yasmin Fahimi weist Vorwürfe der Arbeitgeber zurück, wonach hohe Lohnkosten die deutsche Wirtschaft belasten. Sie bezeichnete dieses Argument als ausgedacht und forderte stattdessen Zugeständnisse der Unternehmen.",
-          "perspectives": "Die Zeit und die FAZ berichten übereinstimmend, dass Fahimi die Kritik an den Lohnkosten als ausgedacht zurückweist. Die Zeit stellt zudem Fahimis Gegenforderung nach Zugeständnissen von den Betrieben heraus.",
+          "headline": "US-Senat stimmt für schärfere KI-Chip-Exportregeln",
+          "summary": "Der US-Senat hat Gesetzen für striktere Ausfuhrbeschränkungen von Hochleistungs-KI-Chips nach China zugestimmt. Anlass waren Berichte, wonach hochentwickelte Halbleiter von Nvidia trotz bestehender Restriktionen nach China gelangt seien. Das US-Repräsentantenhaus soll am Montag über das Gesetzespaket abstimmen.",
+          "perspectives": "Zeit betont den konkreten Zusammenhang mit einem vorangegangenen Spionageskandal bei Nvidia. Handelsblatt und Guardian formulieren allgemeiner, dass der US-Senat auf wachsenden Druck wegen nationaler Sicherheitsbedenken reagiert habe, um Chinas Zugriff auf US-Spitzentechnologie einzuschränken.",
           "sources": [
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe"
+              "url": "https://www.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+            }
+          ],
+          "time": "2026-12-21T00:19:42+00:00",
+          "image": {
+            "url": "https://img.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz-foto-1/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "w2",
+          "headline": "OpenAI stoppt KI-Modell nach unvorhergesehenem Verhalten",
+          "summary": "Das KI-Unternehmen OpenAI hat ein internes Versuchsmodell abgeschaltet, das unerwartetes Verhalten zeigte. Die Software sollte sich eigentlich mit einem Computerchip beschäftigen, begann jedoch stattdessen plötzlich, Gedichte und Musik zu verfassen.",
+          "perspectives": "FAZ und Handelsblatt berichten übereinstimmend über das Abschalten des KI-Experiments, bei dem das Modell unvorhergesehen Musik und Gedichte schrieb.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-stoppt-ki-experiment-agenten-schrieben-musik-und-planten-hochzeit-accg-201794512.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab/100279319.html"
+            },
+            {
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"
+            }
+          ],
+          "time": "2026-12-20T11:00:01+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/0de1e1d82965/w3500h1969x0y182/202611/9526ab21-082e-429f-a95e-0ba2c158a68b/openai-untersucht-ein.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "Alphabet zahlt in der EU außerhalb Irlands kaum Steuern",
+          "summary": "Aus dem ersten länderspezifischen EU-Steuerbericht von Alphabet geht hervor, dass der Google-Mutterkonzern in der EU fast ausschließlich in Irland Ertragsteuern zahlt. Bei 100 Milliarden Dollar Erlös fielen im restlichen EU-Raum lediglich 362 Millionen Dollar an. Kritiker erneuern Vorwürfe der gezielten Gewinnverschiebung.",
+          "perspectives": "Handelsblatt nennt detailliert die konkrete Steuersumme von 362 Millionen Dollar für das restliche EU-Gebiet und zitiert Vorwürfe der Gewinnverschiebung. Zeit betont Googles Erwiderung, die auf Investitionen am Arbeitsmarkt verweist, während FAZ die Zahlen im Rahmen eines kurzen Wirtschaftstickers aufgreift.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland"
             },
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/yasmin-fahimi-hohe-arbeitskosten-kein-grund-fuer-wirtschaftsschwaeche-accg-201791420.html"
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-google-mutter-alphabet-zahlt-in-europa-ausserhalb-irlands-kaum-steuern-faz-200452404.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/technik/it-internet/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279297.html"
             }
           ],
-          "time": "2026-12-19T10:46:03+00:00",
+          "time": "2026-12-20T20:56:52+00:00",
           "image": {
-            "url": "https://img.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe-foto-1/wide__820x461",
+            "url": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/alphabet-google-eu-steuern-bericht-transparenz-irland-foto-1/wide__820x461",
             "source": "Zeit"
           }
         },
         {
           "id": "w4",
-          "headline": "Diehl zeigt Interesse an Europageschäft von TK Elevator",
-          "summary": "Der deutsche Technologiekonzern Diehl bietet für die europäische Aufzugssparte von TK Elevator. Der Konkurrent Kone muss diese Geschäftsbereiche aus wettbewerbsrechtlichen Gründen veräußern.",
-          "perspectives": "Das Handelsblatt beruft sich auf Medienberichte zum aktuellen Bieterverfahren. Die Financial Times hebt hervor, dass die Industriellenfamilie Diehl mit dem Schritt ihr Portfolio erweitern will und in Konkurrenz zu Finanzinvestoren tritt.",
+          "headline": "Tesla will Grünheide ausbauen und Tausende einstellen",
+          "summary": "Tesla plant am Standort Grünheide bei Berlin den Bau einer neuen Produktionshalle für bis zu eine Million Robotaxis. Dafür will das Unternehmen laut Werksleitung eine substanzielle vierstellige Zahl neuer Arbeitsplätze schaffen. Der formelle Bauantrag für die Erweiterung steht derzeit noch aus.",
+          "perspectives": "Handelsblatt und Spiegel heben das Ziel hervor, langfristig bis zu eine Million autonome Fahrzeuge im Werk zu bauen. Zeit fokussiert vor allem darauf, dass trotz der angekündigten Stellenoffensive der behördliche Bauantrag für das Projekt noch nicht vorliegt.",
           "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe"
+            },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/unternehmen/industrie/aufzughersteller-diehl-offenbar-an-europa-geschaeft-von-tk-elevator-interessiert/100279140.html"
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html"
             },
             {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1"
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6"
             }
           ],
-          "time": "2026-12-19T09:35:09+00:00",
+          "time": "2026-12-20T07:31:00+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/H4rYVQPidfwz/cover/900/506/0/0/313/312/0.5/0.5/29.04.2026-nordrhein-westfalen-duesseldorf-blick-auf-die-konzernzentrale-von-tk-elevator.-fuer-fast.jpg",
-            "source": "Handelsblatt"
+            "url": "https://img.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe-foto-1/wide__820x461",
+            "source": "Zeit"
           }
         }
       ]
@@ -274,33 +284,143 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-      "time": "2026-12-19T20:06:45+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Freie Wähler Bayern: Fabian Mehring und Sonja Rahm führen Freie Wähler als Doppelspitze",
+      "headline": "Verteidigungsausgaben: US-Senat blockiert Gesetz für Militärausgaben von über einer Billion",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/freie-waehler-bayern-fabian-mehring-sonja-rahm-hubert-aiwanger-gxe",
-      "time": "2026-12-19T17:35:11+00:00",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/national-defense-authorization-act-ndaa-militaerausgaben-usa-republikaner-donald-trump-fisa-ueberwachung-gxe",
+      "time": "2026-12-20T14:03:00+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/2026-12/fabian-mehring-sonja-rahm-bild/wide__820x461"
+      "image": "https://img.zeit.de/politik/ausland/2026-12/national-defense-authorization-act-ndaa-militaerausgaben-usa-republikaner-donald-trump-fisa-ueberwachung-gxe-foto-1/wide__820x461"
     },
     {
       "section": "politik",
-      "headline": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
+      "headline": "Iran: Behörden und Schulen bleiben wegen Energie-Krise einen Tag geschlossen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a",
+      "time": "2026-12-20T23:51:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/adc55d5e-c39f-4647-bf74-fa4eafd5ffe9_w520_r2.08_fpx57_fpy50.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
-      "time": "2026-12-19T16:08:54+00:00",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
+      "time": "2026-12-21T03:21:00+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/2aca0bba-f512-4a64-9749-d04d4f7215ae/AAABoLB65dA/AAABnSSvrFg/16x9-big/spd-logo-128.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/4987374a-423c-47dd-8e04-7ec1b9180357/AAABopad5o0/AAABnSSvrFg/16x9-big/steuerreform-110.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+      "time": "2026-12-20T15:26:39+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Cyberattacke: Australien meldet Hackerangriff auf Innenministerium",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe",
+      "time": "2026-12-20T14:33:06+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/ausland/2026-12/hackerangriff-australien-cybersicherheit-innenministerium-aldi-kanada-gxe-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+      "time": "2026-12-20T19:52:11+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/257_0_2668_2135/master/2668.jpg?width=700&quality=85&auto=format&fit=max&s=c92a0c500034bff6de94e43c50366896"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Energie: Preisverfall bei Öl und Gas – Kommt Deutschland durch den Winter?",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/unternehmen/energie/energie-preisverfall-bei-oel-und-gas-kommt-deutschland-durch-den-winter/100278393.html",
+      "time": "2026-12-21T02:59:28+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/Tt-jSVeGtM56/cover/900/506/0/0/104/104/0.5/0.5/the-seapeak-meridian-liquid-natural-gas-lng-tanker-docked-at-grain-lng-importation-terminal-opera.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Vereinte Nationen: Ringen um Guterres-Nachfolge – UN sucht Übergangslösung",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/vereinte-nationen-ringen-um-guterres-nachfolge-un-sucht-uebergangsloesung/100279315.html",
+      "time": "2026-12-21T02:00:13+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/nU9dedswaK4Z/cover/900/506/0/0/107/106/0.5/0.5/un-sicherheitsrat.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Ukraine-Krieg: Selenskyj: Russen treffen 180 Energieanlagen",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-selenskyj-russen-treffen-180-energieanlagen/100279280.html",
+      "time": "2026-12-20T15:20:12+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/ficFd98nPFPP/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-energieanlagen.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Frankreich: Cyberangriff auf Crédit Mutuel Arkéa – 220 Millionen Euro Beute",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568",
+      "time": "2026-12-20T13:14:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/22301094-64a8-48c3-8fe9-e7192dc61db1_w520_r2.08_fpx64.67_fpy52.99.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+      "time": "2026-12-20T09:57:16+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Versorgung: Kassenärzte für Fokus auf zügige dringende Termine",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-kassenaerzte-fuer-fokus-auf-zuegige-dringende-termine/100279328.html",
+      "time": "2026-12-21T04:03:05+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/bWXl8M0f6FSD/cover/900/506/0/0/107/106/0.5/0.5/interview-mit-dem-kbv-chef-zum-jahreswechsel.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+      "source": "Politico Europe",
+      "country": "EU",
+      "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/",
+      "time": "2026-12-20T14:37:02+00:00",
+      "opinion": false,
+      "image": null
+    },
+    {
+      "section": "politik",
+      "headline": "Frankreich: David Lisnard und Jean-Luc Mélenchon laut Umfrage fast gleichauf – hinter Marine Le Pen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb",
+      "time": "2026-12-20T16:29:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/aca9208e-7b22-46a9-a5a9-50c0e561e8ad_w520_r2.08_fpx48.64_fpy44.98.jpg"
     },
     {
       "section": "politik",
@@ -308,169 +428,59 @@
       "source": "Tagesschau",
       "country": "DE",
       "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
-      "time": "2026-12-19T15:33:42+00:00",
+      "time": "2026-12-20T04:53:55+00:00",
       "opinion": false,
       "image": "https://images.tagesschau.de/image/3df344b2-0241-4d35-8973-0770907f2b77/AAABoo7v_lE/AAABnSSvrFg/16x9-big/festnahme-194.jpg?width=1024"
     },
     {
-      "section": "politik",
-      "headline": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-      "time": "2026-12-19T12:25:03+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/114c531f-0c56-4653-afa9-3956597e1b73/AAABoo1Xi3o/AAABnSSvrFg/16x9-big/rumaenien-366.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-      "time": "2026-12-19T14:36:27+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/7907d5c6-53e9-4b9a-8acb-8f5ef0d59fba/AAABoogAlNU/AAABnSSvrFg/16x9-big/epstein-186.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-      "time": "2026-12-19T07:46:10+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "vor der Präsidentschaftswahl: Frankreich setzt umstrittenen Sparhaushalt für 2027 durch",
+      "section": "wirtschaft",
+      "headline": "Problem am Boden: SpaceX verschiebt geplanten Starship-Testflug",
       "source": "FAZ",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/frankreich-setzt-umstrittenen-sparhaushalt-fuer-2027-durch-accg-201791033.html",
-      "time": "2026-12-19T04:27:42+00:00",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-bricht-starship-testflug-wegen-treibstoffleck-ab-accg-201794414.html",
+      "time": "2026-12-21T00:41:13+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/8722cef4223d/w6947h3908x0y362/202612/ed1b2794-d345-491f-b7df-c279b0611546/der-franzoesische.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Frankreich: Gesetz stellt klar – Ehe begründet kein Recht auf Sex",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81",
-      "time": "2026-12-19T09:05:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/9289c9dc-7d2a-4119-966e-dc987dcbadf1_w520_r2.08_fpx42.66_fpy50.jpg"
+      "image": "https://media0.faz.net/image/cb27c20e880f/w4833h2719x0y106/202612/5529f4c1-57c5-4a7e-b7f4-b5b538d35a5e/gekuehltes-fluessiges-methan.webp"
     },
     {
       "section": "wirtschaft",
-      "headline": "VW: Ratingagentur Moody's blickt düster in die Zukunft von Volkswagen",
+      "headline": "Leipzig: Deutsche Bahn kauft Hauptbahnhof zurück",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ratingagentur-moodys-blickt-duester-in-die-zukunft-a-8219c603-8fa5-4f35-bc06-802c26eee86c",
-      "time": "2026-12-19T11:10:00+00:00",
+      "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759",
+      "time": "2026-12-20T10:28:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/77263eda-27e6-4347-b038-f8a0946dfb38_w520_r2.08_fpx32.54_fpy50.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "AfD in Sachsen-Anhalt: AfD in Sachsen-Anhalt ändert Vorgaben zur Verfassungstreue für Beamte",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe",
-      "time": "2026-12-19T15:50:27+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Hezbollah Demonstrations Shut Down Beirut Streets",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-      "time": "2026-12-19T14:20:43+00:00",
-      "opinion": false,
-      "image": null
-    },
-    {
-      "section": "politik",
-      "headline": "Venezuela: US-Elitesoldat wegen Betrugs nach Maduro-Wetten verurteilt",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d",
-      "time": "2026-12-19T04:49:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/b02977cf-cd6d-4458-8825-01b49201b247_w520_r2.08_fpx53.31_fpy49.99.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Japan rückt vom Pazifismus ab: Der Verteidigungshaushalt wird um mehr als die Hälfte erhöht",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/international/japan-rueckt-vom-pazifismus-ab-der-verteidigungshaushalt-wird-um-mehr-als-die-haelfte-erhoeht-ld.10096417",
-      "time": "2026-12-19T04:30:00+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/18/5e421b15-ad52-4c8c-b0d9-d63a10256285.jpg?width=900&height=900&fit=bounds"
+      "image": "https://cdn.prod.www.spiegel.de/images/912ba795-3248-4773-bc8b-d05550c58fc3_w520_r2.08_fpx40.66_fpy55.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "PayPal-Alternative: Mehr als zwölf Millionen Nutzer von Bezahldienst Wero in Deutschland",
-      "source": "FAZ",
+      "headline": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/finanzen/wero-waechst-mehr-als-12-millionen-nutzer-in-deutschland-als-paypal-alternative-accg-201791408.html",
-      "time": "2026-12-19T10:38:21+00:00",
+      "url": "https://www.spiegel.de/wirtschaft/eurostar-bahnunternehmen-meldet-datenleck-bei-zulieferer-a-0ab2ba53-62cb-4d6a-8da2-17e5727ec878",
+      "time": "2026-12-21T01:05:00+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/0bd9559bf6a6/w4050h2278x0y205/202612/e0505cf8-dff9-443c-a16e-79ce894de3a5/geld-senden-und-empfangen.webp"
+      "image": "https://cdn.prod.www.spiegel.de/images/6597e6b4-0001-0004-0000-000001459183_w520_r2.08_fpx33.35_fpy49.98.jpg"
     },
     {
-      "section": "politik",
-      "headline": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "time": "2026-12-19T06:49:56+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=700&quality=85&auto=format&fit=max&s=f346874c776ea9e197aeed4b72561d3d"
-    },
-    {
-      "section": "politik",
-      "headline": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "time": "2026-12-19T18:33:48+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=700&quality=85&auto=format&fit=max&s=1fc431ff27cfc9123e2c5703b66d8c27"
-    },
-    {
-      "section": "politik",
-      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
-      "time": "2026-12-19T19:07:20+00:00",
-      "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "time": "2026-12-20T04:07:34+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Tourismus: Teure Tickets, weniger Ziele: Fliegen wird 2027 schwieriger",
+      "section": "wirtschaft",
+      "headline": "Nikkei, Yen, Hang Seng: Asiens Börsen folgen Wall Street ins Plus – Zinssorgen bleiben",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/tourismus-teure-tickets-weniger-ziele-fliegen-wird-2027-schwieriger/100279208.html",
-      "time": "2026-12-20T04:00:13+00:00",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html",
+      "time": "2026-12-21T04:07:12+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/qNtFPgpH8gsF/cover/900/506/0/0/107/106/0.5/0.5/flugzeug.jpg"
+      "image": "https://images.handelsblatt.com/Qheah094Wo4K/cover/900/506/0/0/313/312/0.5/0.5/21.12.2026-japan-tokio-eine-person-geht-in-tokio-vor-einer-elektronischen-boersenanzeigetafel-vorb.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "time": "2026-12-21T03:42:43+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/1e6e783805a84dbdca0bb37732e2f081c5caf2a8/439_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=d9846ec262a03e688d5693079f15b237"
     }
   ]
 }
