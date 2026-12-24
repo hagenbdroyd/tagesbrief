@@ -1,5 +1,31 @@
 {
-  "updatedAt": "2026-12-24T07:12:30+01:00",
+  "updatedAt": "2026-12-24T21:27:28+01:00",
   "morningPush": "2026-12-24",
-  "breaking": []
+  "breaking": [
+    {
+      "id": "e2026122421270",
+      "time": "2026-12-24T20:03:00+00:00",
+      "pushedAt": "2026-12-24T21:27:28+01:00",
+      "headline": "DR Kongo: Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+      "summary": "Nach heftigen Regenfällen und Erdrutschen in der kongolesischen Hauptstadt Kinshasa sind mindestens 115 Menschen ums Leben gekommen. Die Behörden warnen zudem vor einer Ausbreitung von Cholera.",
+      "reason": "Schwere Naturkatastrophe mit mehr als 100 Todesopfern in der Hauptstadt der Demokratischen Republik Kongo.",
+      "sources": [
+        {
+          "name": "Tagesschau",
+          "country": "DE",
+          "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+        },
+        {
+          "name": "Spiegel",
+          "country": "DE",
+          "url": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057"
+        }
+      ],
+      "image": {
+        "url": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1024",
+        "source": "Tagesschau"
+      },
+      "model": "gemini-3.6-flash"
+    }
+  ]
 }
