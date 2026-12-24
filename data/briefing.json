@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T05:11:35+01:00",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:11:49+01:00",
   "notice": null,
-  "aiModel": "gemini-3.8-flash",
-  "push": "Trump und Eisenkot beraten in Florida – Vorerst kein Militärschlag gegen Iran",
+  "aiModel": "gemini-3.7-flash",
+  "push": "Handelsstreit: USA und China verlängern Zollpause um sechs Monate",
   "breaking": [],
   "sections": [
     {
@@ -12,19 +12,184 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Treffen in Florida: Trump und Eisenkot beraten über Iran",
-          "summary": "US-Präsident Donald Trump und der neue israelische Ministerpräsident Gadi Eisenkot sind erstmals in Florida zusammengetroffen. Nach dem Gespräch erklärte Trump, es gebe derzeit keinen unmittelbaren Plan für ein militärisches Vorgehen gegen den Iran. Zudem bestätigte er laut Financial Times, dass die USA ihre jährlichen Hilfen an Israel einstellen werden.",
-          "perspectives": "Während Zeit und Tagesschau hervorheben, dass Trump militärische Schritte gegen Teheran für vorerst nicht nötig hält, berichtet die Financial Times explizit über den angekündigten Stopp der jährlichen US-Hilfen. Die New York Times betont zudem Trumps Warnung an Iran, sich zu benehmen, sowie das gemeinsame Auftreten beider Politiker als geschlossene Front.",
+          "headline": "Erste Feuerpause im Ukraine-Krieg über die Feiertage angelaufen",
+          "summary": "In der Ukraine ist die erste von drei vereinbarten 48-stündigen Waffenruhen über die Feiertage in Kraft getreten. Vor Beginn der Feuerpause griff Russland Kiew und andere Regionen massiv aus der Luft an, wobei laut BBC mindestens 14 Zivilisten starben. Beide Kriegsparteien warnten sich gegenseitig vor möglichen Brüchen der Absprache.",
+          "perspectives": "Zeit berichtet, dass Kiew bereits eine Verlängerung vorgeschlagen habe, während laut Spiegel Moskau eine längere Feuerpause ablehnte und die Waffenruhe auf Wunsch des Kremls zu einer unüblichen Uhrzeit begann. Tagesschau betont die gegenseitigen Warnungen vor einem Bruch der Vereinbarung. BBC berichtet von mindestens 14 Todesopfern durch vorherige russische Angriffe.",
           "sources": [
             {
-              "name": "Tagesschau",
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+              "url": "https://www.spiegel.de/ausland/fuer-48-stunden-sollen-die-waffen-schweigen-a-313ea32a-72e7-4496-b619-f3fbb07a3f5b"
             },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-gadi-eisenkot-treffen-iran-usa-israel"
+              "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+            }
+          ],
+          "time": "2026-12-23T18:43:15+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/9ba4da6c-20c0-4efa-800a-700ed7cd5b18_w520_r2.08_fpx30_fpy45.jpg",
+            "source": "Spiegel"
+          }
+        },
+        {
+          "id": "p2",
+          "headline": "FDP-Basis votiert für Ende der Brandmauer zur AfD",
+          "summary": "Bei einer bundesweiten Befragung der FDP-Mitglieder haben sich knapp drei Viertel der Teilnehmenden gegen die bisherige Brandmauer zur AfD ausgesprochen. Die Partei soll ihr Abstimmungsverhalten in den Parlamenten künftig allein an inhaltlichen Positionen orientieren. Das Votum ist für die Führungsgremien der Freidemokraten rechtlich nicht bindend.",
+          "perspectives": "Zeit hebt hervor, dass die Wahlbeteiligung bei der Befragung lediglich bei rund 25 Prozent lag, und nennt wie FAZ die Ausrichtung an roten Linien. Spiegel betont, dass Parteichef Kubicki für das Vorhaben geworben hatte, das Votum aber nicht bindend sei. Die NZZ bewertet den Ausgang schärfer als Durchsetzung von Parteichef Wolfgang Kubicki im internen Machtkampf, wodurch der Weg für rechte Mehrheiten bereitet werde.",
+          "sources": [
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/deutsche-liberale-stimmen-gegen-brandmauer-kurs-ld.10100660"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/fdp-mitgliederbefragung-rote-linien-brandmauer-wolfgang-kubicki"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/politik/deutschland/mehrheiten-mit-afd-stimmen-fdp-basis-stimmt-gegen-die-brandmauer-in-parlament-a-a99f1ec2-943c-4905-859f-07afac24c05a"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/inland/fdp-basis-stimmt-gegen-die-brandmauer-201803236.html"
+            }
+          ],
+          "time": "2026-12-23T16:09:42+00:00",
+          "image": {
+            "url": "https://img-msp-prod.nzz.ch/2026/12/23/03188f42-5e61-4797-9bdb-3ebe455b9168.jpg?width=900&height=900&fit=bounds",
+            "source": "NZZ"
+          }
+        },
+        {
+          "id": "p3",
+          "headline": "Catherine Pollard wird kommissarische UN-Generalsekretärin",
+          "summary": "Die UN-Vollversammlung hat die Diplomatin Catherine Pollard zur Interims-Generalsekretärin der Vereinten Nationen bestimmt. Sie übernimmt die Amtsgeschäfte ab dem 1. Januar für zwei Monate. Der Schritt war notwendig geworden, weil sich der Sicherheitsrat bisher nicht auf eine reguläre Nachfolge für António Guterres einigen konnte.",
+          "perspectives": "Zeit stellt heraus, dass Pollard als erste Frau überhaupt an der Spitze der UN steht. Spiegel bezeichnet den Beschluss der Generalversammlung als historisch einmaligen Vorgang nach dem Scheitern des Sicherheitsrats. NZZ beschreibt die Ernennung als Übergangslösung nach monatelangem diplomatischem Ringen im Sicherheitsrat, während Tagesschau die Bestätigung durch die UN-Vollversammlung für zwei Monate sachlich wiedergibt.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/catherine-pollard-un-generalsekretaerin-guyana-antonio-guterres"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/uno-bestaetigt-catherine-pollard-als-vorlaeufige-generalsekretaerin-ld.10099224"
+            }
+          ],
+          "time": "2026-12-23T21:40:29+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/26d7d266-0e0c-4bf9-ade8-0abb6699bbfe/AAABoqYCKYs/AAABnSSvrFg/16x9-big/pollard-118.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Finnlands Luftwaffe fängt Flugobjekt an Grenze zu Russland ab",
+          "summary": "Finnische Kampfjets haben im östlichen Grenzgebiet ein Flugobjekt verfolgt und abgeschossen. Der Flugkörper war zuvor unerlaubt in den finnischen Luftraum eingedrungen. Es handelte sich nach ersten Behördenangaben sehr wahrscheinlich um ein unbemanntes Luftfahrzeug oder einen Flugkörper.",
+          "perspectives": "Zeit und Tagesschau berichten, dass das Flugobjekt aus Richtung Russland gekommen sei. BBC betont hingegen, dass finnische Behörden eine Herkunft direkt aus Russland bisher nicht offiziell bestätigen wollten, und NZZ merkt an, die Herkunft sei unklar. Tagesschau hebt zudem hervor, dass es im Baltikum und in Finnland immer wieder zu Luftraumverletzungen kommt.",
+          "sources": [
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/finnische-luftwaffe-schiesst-unbekanntes-flugobjekt-ab-ld.10100654"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/drohne-finnland-luftwaffe-havukkamaki-pihtipudas-gxe"
+            }
+          ],
+          "time": "2026-12-23T15:35:44+00:00",
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+            "source": "BBC"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Serbiens Studentenbewegung nominiert Dejan Šoškić als Premier",
+          "summary": "Rund zwei Monate nach dem Sturz von Präsident Aleksandar Vučić hat die serbische Studentenbewegung einen Kandidaten für das Amt des Ministerpräsidenten präsentiert. Der Wirtschaftsprofessor und frühere Zentralbankchef Dejan Šoškić soll künftig die Regierung führen.",
+          "perspectives": "Spiegel stellt heraus, dass Šoškić 2012 aus Protest gegen Vučić sein Amt als Notenbank-Gouverneur niederlegte, während FAZ allgemein auf einen Rücktritt aus Protest gegen eine politische Entscheidung verweist. BBC hebt hervor, dass Šoškić einer der wenigen der Studentenliste mit Führungserfahrung an der Spitze einer bedeutenden staatlichen Institution ist. Tagesschau merkt an, dass der 59-Jährige unter den Studenten nicht unumstritten sei.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/warum-serbiens-studenten-auf-dejan-soski-setzen-accg-201801449.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/serbien-studentenbewegung-benennt-ex-banker-dejan-soskic-als-regierungschef-a-3d8601a6-f84f-42ee-ad8c-7aa8978c007c"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
+            }
+          ],
+          "time": "2026-12-23T08:03:46+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/f08cfd4096a0/w3956h2225x0y257/202610/a57918c8-12e6-40e5-83e0-aa04b0aa8ec2/ihn-wollen-die-studenten.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "p6",
+          "headline": "Trump und Israels Premier beraten über Iran-Politik",
+          "summary": "US-Präsident Donald Trump ist erstmals mit dem neuen israelischen Premierminister Gadi Eisenkot zusammengetroffen. Nach den Gesprächen erklärte Trump, es gebe derzeit keine Pläne für weitere gemeinsame Militärschläge gegen den Iran. Zudem bekräftigte Trump seine Absicht, die jährlichen US-Militärhilfen für Israel zu beenden.",
+          "perspectives": "BBC und Tagesschau berichten übereinstimmend, dass Eisenkot Trump trotz Differenzen als besten Freund Israels gewürdigt habe. New York Times analysiert, dass Eisenkot einen anderen Kurs verfolge als sein Vorgänger Benjamin Netanjahu. Financial Times stellt Trumps Festlegung in den Vordergrund, die jährliche US-Finanzhilfe einzustellen.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
             },
             {
               "name": "Financial Times",
@@ -32,180 +197,48 @@
               "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
             },
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
-            }
-          ],
-          "time": "2026-12-23T00:45:15+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/15ab8380-5621-4408-b1e2-668d0c6997d8/AAABoqBELsw/AAABnSSvrFg/16x9-big/eisenkot-trump-104.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p2",
-          "headline": "Kanzler Merz blockiert Bund-Länder-Gruppe zu AfD-Verbot",
-          "summary": "Bundeskanzler Friedrich Merz lehnt die vom Bundesrat vorgeschlagene Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens ab. Zwölf Bundesländer hatten sich zuvor für ein solches gemeinsames Gremium ausgesprochen. Die Absage löste scharfe parteiübergreifende Kritik bei Ministerpräsidenten sowie innerhalb der SPD aus.",
-          "perspectives": "Das Handelsblatt berichtet über Merz’ Ablehnung und verweist auf geplante Gespräche im neuen Jahr, während die Tagesschau neutral über die Absage und die Kritik daran berichtet. Der Spiegel hebt die parteiübergreifende Empörung in den Landeshauptstädten hervor und wirft Merz eine Blockade vor. Die FAZ stellt die Reaktion der designierten SPD-Vorsitzenden Schwesig heraus, die Merz mahnte, den Beschluss der Länder ernst zu nehmen.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/gespraeche-von-bund-und-laendern-streit-ueber-afd-vorpruefung-loesung-im-neuen-jahr/100279865.html"
-            },
-            {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-spd-ministerpraesidenten-werfen-kanzler-beim-afd-umgang-blockade-vor-a-abd0d9d2-9528-46ec-885d-8c96d27fa8b2"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/inland/debatte-um-afd-verbot-friedrich-merz-stellt-sich-gegen-ministerpraesidenten-accg-201797807.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
             }
           ],
-          "time": "2026-12-22T11:34:00+00:00",
+          "time": "2026-12-23T07:39:06+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/MHAwR6bJm98V/cover/900/506/0/0/107/107/0.5/0.5/olaf-lies-und-friedrich-merz.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "Ukraine: Schwere russische Angriffe vor geplanter Waffenruhe",
-          "summary": "Unmittelbar vor Beginn einer geplanten Feiertags-Waffenruhe hat Russland Ziele in der Ukraine mit ballistischen Raketen angegriffen. In Kiew führten die Einschläge zu weitreichenden Ausfällen bei Strom- und Wasserversorgung. In Saporischschja kamen mehrere Zivilisten ums Leben.",
-          "perspectives": "Der Guardian spricht unter Berufung auf Behörden von mindestens sieben Toten in zwei ukrainischen Städten, während die Tagesschau sechs Todesopfer infolge eines fast dreistündigen Beschusses in Saporischschja meldet. Der Spiegel berichtet von etwa 15 Einschlägen in Kiew und ukrainischen Gegenangriffen, die den Flugbetrieb in Moskau lahmlegten. Die FAZ hebt vor allem den Stromausfall in weiten Teilen der ukrainischen Hauptstadt hervor.",
-          "sources": [
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-armee-greift-kiew-mit-ballistischen-raketen-an-faz-110683325.html"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-            }
-          ],
-          "time": "2026-12-22T21:33:45+00:00",
-          "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/191c5504-49ef-4f93-a644-d7e7b8f8564b_w520_r2.08_fpx66.67_fpy50.jpg",
-            "source": "Spiegel"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Explosion in Serbien: Verdacht auf Sabotage durch Drohnen",
-          "summary": "Nach der Explosionskatastrophe in einer serbischen Sprengstofffabrik mit mindestens 20 Toten und über 1.700 Verletzten verdichten sich Hinweise auf Sabotage. Einem Bericht der New York Times zufolge könnten Drohnen im Auftrag eines russischen Geheimdienstes detoniert sein. Serbien schließt Fremdeinwirkung nicht aus, während Russland jede Beteiligung bestreitet.",
-          "perspectives": "Die New York Times berichtet unter Berufung auf westliche Geheimdienstkreise von mutmaßlichen Drohnenangriffen als Teil einer russischen Sabotagekampagne in Europa, was NZZ und Spiegel aufgreifen. Die BBC stellt hingegen heraus, dass serbische Behörden weiter ergebnisoffen ermitteln und der Kreml Vorwürfe einer Verwicklung als haltlos zurückweist.",
-          "sources": [
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/explosion-in-sprengstofffabrik-bei-belgrad-keine-neuen-offenen-flammen-auf-dem-gelaende-dreitaegige-staatstrauer-verhaengt-ld.10091682"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o"
-            }
-          ],
-          "time": "2026-12-22T12:57:35+00:00",
-          "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/8eb98690-3ad0-43eb-8604-c644f6050ff0_w520_r2.08_fpx49_fpy60.jpg",
-            "source": "Spiegel"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Spannungen in der Karibik: US-Militär hält Manöver bei Kuba ab",
-          "summary": "Die US-Streitkräfte haben Manöver nahe Kuba begonnen und Truppen auf den Stützpunkt Guantánamo verlegt. Berichten zufolge prüft das Pentagon mögliche Angriffe auf kubanische Militärziele wie Drohnenflotten. In der Region wächst die Sorge vor einer militärischen Eskalation.",
-          "perspectives": "Das Handelsblatt und der Spiegel berichten sachlich über US-Militärübungen und wachsende Spannungen in der Karibik. Die New York Times nennt konkrete Vorbereitungen des Pentagons für Angriffe auf militärische Infrastruktur wie Kubas Drohnenflotte. Die NZZ formuliert schärfer und verweist auf Befürchtungen eines von Washington erwogenen Regimewechsels nach dem Vorbild Venezuelas.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/us-militaer-us-militaer-fuehrt-uebungen-bei-kuba-durch/100279823.html"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/ein-staatsstreich-ueber-die-feiertage-trump-soll-vor-einer-militaerischen-intervention-in-kuba-stehen-ld.10098757"
-            }
-          ],
-          "time": "2026-12-22T04:30:00+00:00",
-          "image": {
-            "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg",
+            "url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
             "source": "New York Times"
           }
         },
         {
-          "id": "p6",
-          "headline": "Trump-Stiftung kauft US-Zentrale des Roten Kreuzes",
-          "summary": "Die US-Regierung plan den Verkauf des historischen Hauptsitzes des Amerikanischen Roten Kreuzes in Washington für 25 Millionen Dollar an Donald Trumps Bibliotheksstiftung. Der Komplex soll künftig dem Weißen Haus angegliedert werden. Vertreter der Demokraten kündigten rechtliche und parlamentarische Schritte an, um den Deal zu stoppen.",
-          "perspectives": "Die Financial Times und der Spiegel heben die scharfe Kritik der US-Demokraten hervor, die den Kaufpreis als Spottpreis weit unter Marktwert und als Selbstbedienung einstufen. Die New York Times hebt hervor, dass das Rote Kreuz wie gesetzlich vorgeschrieben vorerst im Gebäude verbleiben könne, und berichtet gemeinsam mit der BBC über die Darstellung der US-Regierung, wonach der Verkauf rechtmäßig sei.",
+          "id": "p7",
+          "headline": "USA und China verlängern Zoll-Stillhalteabkommen um sechs Monate",
+          "summary": "Die Regierungen der USA und Chinas haben ihre Handelspause um sechs Monate verlängert, laut Trump bis zum 10. Juli des kommenden Jahres. Damit bleiben angedrohte Strafzölle vorerst ausgesetzt. Trotz der Einigung bleiben die Spannungen hoch, insbesondere wegen des Zwists um den Export von KI-Chips.",
+          "perspectives": "Tagesschau berichtet über Trumps Ankündigung eines Fristendes bis zum 10. Juli, während Financial Times berichtet, dass US-Finanzminister Scott Bessent die Verlängerung des Busan-Abkommens bis Juli verkündete. Zeit betont den Wunsch von Trump und Xi Jinping, weitere Zolleskalationen zu vermeiden. Handelsblatt hebt hervor, dass der Streit über KI-Chips schwelt und Peking mit Gegenmaßnahmen droht.",
           "sources": [
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
             },
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-usa-verlaengern-pause-im-zollstreit-mit-china-um-sechs-monate/100280065.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
             },
             {
               "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba"
+              "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
             }
           ],
-          "time": "2026-12-22T10:32:00+00:00",
+          "time": "2026-12-23T23:07:50+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
-            "source": "New York Times"
+            "url": "https://img.zeit.de/politik/ausland/2026-12/handelsfrieden-usa-china-zollstreit-donald-trump-xi-jinping-foto-1/wide__820x461",
+            "source": "Zeit"
           }
         }
       ]
@@ -216,119 +249,119 @@
       "items": [
         {
           "id": "w1",
-          "headline": "US-Gesetz zu Chip-Exporten sorgt für Protest in EU und China",
-          "summary": "Der US-Kongress hat weitreichende Exportkontrollen für fortschrittliche KI-Halbleiter nach China beschlossen, die auch ausländische Partner binden sollen. Die Entscheidung löste international Empörung aus. Betroffen sind insbesondere europäische Zulieferer wie ASML und deren deutsche Partner.",
-          "perspectives": "Die FAZ berichtet über das Gesetz und verweist auf die Folgen des Nvidia-Skandals, während die Tagesschau sachlich die wirtschaftlichen Risiken für ASML und deutsche Zulieferer aufzeigt. Die NZZ berichtet von einer überschrittenen roten Linie, merkt jedoch an, dass die EU zunächst verhandeln wolle. Die New York Times fokussiert auf weltweite Gegenreaktionen aus China, Europa und Japan.",
+          "headline": "SpaceX bremst Starlink-Satelliten in der Ukraine",
+          "summary": "Das Raumfahrtunternehmen SpaceX hat zugegeben, die Übertragungsgeschwindigkeit seines Starlink-Dienstes in der Ukraine künstlich gedrosselt zu haben. Der Schritt wurde damit begründet, dass ukrainische Truppen das System unerlaubt für militärische Drohneneinsätze genutzt hätten. Nach ukrainischer Kritik kündigte SpaceX nun eine teilweise Lockerung der Begrenzungen an.",
+          "perspectives": "BBC und New York Times berichten, dass SpaceX die Beschränkungen mit unerlaubter Nutzung für Militärdrohnen begründet. Financial Times hebt hervor, dass SpaceX erstmals einschränkende Eingriffe in das System einräumt, und bezieht sich dabei auf Starshield. Spiegel berichtet, dass SpaceX die Tempolimits nach Beschwerden aus der Ukraine nun teilweise wieder aufhebt.",
           "sources": [
             {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/wirtschaft/die-usa-ueberschreiten-eine-rote-linie-europaeer-empoeren-sich-ueber-amerikanische-chipkontrollen-mit-gegenmassnahmen-will-die-eu-aber-noch-zuwarten-ld.10099713"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
-            },
-            {
-              "name": "FAZ",
+              "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/us-kongress-veraergert-eu-mit-neuem-chipkontrollgesetz-gegen-china-201799016.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html"
-            }
-          ],
-          "time": "2026-12-22T13:19:58+00:00",
-          "image": {
-            "url": "https://img-msp-prod.nzz.ch/2026/12/16/c739fb43-1929-4d48-80c9-519fd6c28947.jpg?width=900&height=900&fit=bounds",
-            "source": "NZZ"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "Übernahmekampf: Commerzbank-Vorstände bieten Rücktritt an",
-          "summary": "Im Ringen um eine Übernahme durch die italienische UniCredit haben vier Vorstände der Commerzbank ihren Rückzug angeboten. Vorstandschefin Bettina Orlopp und drei weitere Spitzenmanager schlugen die Unterzeichnung von Aufhebungsverträgen vor. Der Schritt soll eine weitere Eskalation auf der Hauptversammlung abwenden.",
-          "perspectives": "Die Tagesschau berichtet neutral über das Rücktrittsangebot zur Deeskalation des Übernahmekonflikts. Die FAZ schreibt wertend, der Vorstand sei vor der UniCredit eingeknickt, und verweist auf Millionenabfindungen. Die NZZ interpretiert den Rückzug als endgültige Kapitulation der Bank und als freien Weg für die Pläne von UniCredit-Chef Orcel.",
-          "sources": [
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/wirtschaft/der-rueckzug-des-vorstands-markiert-die-endgueltige-kapitulation-der-commerzbank-ld.10099446"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/commerzbank-gegen-unicredit-vier-vorstaende-stimmen-rueckzug-gegen-millionenabfindungen-zu-accg-201798168.html"
-            }
-          ],
-          "time": "2026-12-22T07:59:19+00:00",
-          "image": {
-            "url": "https://img-msp-prod.nzz.ch/2026/12/22/a3bd4fd3-b33d-4f85-b507-66b36cd48816.jpg?width=900&height=900&fit=bounds",
-            "source": "NZZ"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "SpaceX fängt erstmals beide Stufen der Starship-Rakete auf",
-          "summary": "Dem Raumfahrtunternehmen SpaceX ist bei einem Starship-Testflug erstmals das Auffangen beider Raketenstufen gelungen. Sowohl die Oberstufe als auch der Booster wurden beim Landeanflug erfolgreich gesichert. Das Manöver gilt als Meilenstein für die vollständige Wiederverwendbarkeit von Schwerlastraketen.",
-          "perspectives": "Die BBC hebt den historischen Rekord hervor, da zum ersten Mal weltweit beide Stufen einer orbitalen Rakete geborgen werden konnten. Die FAZ stellt die Reaktion von Elon Musk in den Mittelpunkt, der von einem Durchbruch sprach. Das Handelsblatt betont vor allem die langfristige Bedeutung der Technik für Musks Pläne zur Erschließung des Mars.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-bei-starship-test-erstmals-beide-raketenstufen-aufgefangen/100279830.html"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html"
+              "url": "https://www.spiegel.de/politik/spacex-hebt-tempolimit-fuer-starlink-in-ukraine-teilweise-auf-a-bd2b04ac-ad62-40f1-9954-ffb105b353c2"
             },
             {
               "name": "BBC",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o"
-            }
-          ],
-          "time": "2026-12-22T20:13:34+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/uZumTG8BYRlc/cover/900/506/0/0/107/106/0.5/0.5/neuer-starship-testflug.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "w4",
-          "headline": "Musk spendet SpaceX-Aktien im Milliardenwert für Kinderkonten",
-          "summary": "Elon Musk und sein Unternehmen SpaceX spenden Unternehmensaktien im Wert von 20 Milliarden Dollar für sogenannte Trump-Konten US-amerikanischer Kinder. Es ist die bislang größte gemeinnützige Spende des Unternehmers.",
-          "perspectives": "Die New York Times beziffert den Spendenwert konkret auf 20 Milliarden Dollar und stuft die Zuwendung als Musks bisher größte Spende ein. Der Spiegel berichtet, dass ein großer Run von Eltern auf die Konten bisher ausgeblieben sei und Skepsis vorherrsche. Die FAZ beleuchtet vor allem Vorteile, die sich Musk von der Aktion erhoffen könne.",
-          "sources": [
+              "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+            },
             {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/finanzen/elon-musk-verschenkt-spacex-aktien-an-amerikanische-kinder-201799451.html"
+              "name": "Financial Times",
+              "country": "UK",
+              "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1"
             },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+              "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+            }
+          ],
+          "time": "2026-12-23T22:02:22+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/0dd5ceaa-7158-42d9-9d85-425fa1de4669_w520_r2.08_fpx66.65_fpy49.99.jpg",
+            "source": "Spiegel"
+          }
+        },
+        {
+          "id": "w2",
+          "headline": "OpenAI-Chef fordert staatliche US-Behörde für KI-Kontrolle",
+          "summary": "Sam Altman, Chef des Entwicklers OpenAI, hat sich für die Einrichtung einer speziellen US-Bundesbehörde zur Regulierung Künstlicher Intelligenz ausgesprochen. Die Agentur solle klare Sicherheitsgrenzen für fortschrittliche Modelle durchsetzen. Bislang begegnet die US-Regierung Forderungen nach strenger staatlicher Aufsicht mit Zurückhaltung.",
+          "perspectives": "FAZ und Handelsblatt berichten übereinstimmend über den Vorstoß Altmans. FAZ ordnet den Schritt kritisch ein und merkt an, dass Warnungen vor außer Kontrolle geratener Technologie in Washington bisher verhallten. Bisher nur von Handelsblatt, FAZ und NZZ aufgegriffen.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-sam-altman-fordert-behoerde-zur-ki-regulierung-accg-201803687.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280075.html"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736"
+            }
+          ],
+          "time": "2026-12-23T16:35:27+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/c91ad4f92a5f/w5117h2878x0y64/202612/8bf3cb2b-24f1-4af2-a733-c4e6b39edbe7/sam-altman-spricht-mitte.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "Deutsche Immobilienpreise fallen erstmals seit zwei Jahren",
+          "summary": "Häuser und Wohnungen in Deutschland haben sich im dritten Quartal 2026 um 0,3 Prozent im Vergleich zum Vorjahreszeitraum verbilligt. Damit ist laut Statistischem Bundesamt eine zweijährige Serie von Preisanstiegen zu Ende gegangen. Der Rückgang zeigte sich dabei nicht in allen Regionen gleichmäßig.",
+          "perspectives": "Zeit beziffert das Minus im dritten Quartal 2026 auf 0,3 Prozent, während Handelsblatt das Ende einer Serie von sieben Zuwachsquartalen in Folge hervorhebt. Tagesschau stellt die regionalen Unterschiede in den Mittelpunkt und berichtet, dass die Preise vor allem in Metropolen sanken, während sie auf dem Land teilweise stiegen.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2026-12/wohnimmobilienpreise-deutschland-staedte-eigentumswohnungen-bauzinsen-gxe"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html"
+            }
+          ],
+          "time": "2026-12-23T08:01:24+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/f5c7882d-0010-437d-bcfd-1dc02da7f56c/AAABoqI-G00/AAABnSSvrFg/16x9-big/wohnungsbau-366.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "Deutsche Finanzfirmen schalten Dienste wegen Cyberbedrohung ab",
+          "summary": "Mehrere deutsche Banken und Finanzdienstleister haben über die Weihnachtsfeiertage Online-Services und Kundenportale vorsorglich deaktiviert. Betroffen sind Institute wie Paycenter, Signal Iduna, Hanseatic Bank und Kontist. Behörden hatten vor gravierenden, KI-gestützten Cyberangriffen über die Feiertage gewarnt.",
+          "perspectives": "Handelsblatt berichtet, dass die Abschaltungen bei mehreren Anbietern teils präventiv, teils infolge akuter Vorfälle erfolgten. FAZ hebt hervor, dass Paycenter zunächst von einer Betriebsunterbrechung sprach, dahinter jedoch ein Cyberangriff stecke. Spiegel greift Ratschläge einer Zentralbank-Aufseherin auf, wonach Bürger für Notfälle Bargeldreserven bereithalten sollten.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/elon-musk-milliardenspende-in-spacex-aktien-fuer-us-kinderkonten-a-f1e5a35d-8dcb-4c23-8818-135687a78bc3"
+              "url": "https://www.spiegel.de/wirtschaft/hacker-angriffe-auf-banken-wie-viel-bargeld-sollte-man-zu-hause-haben-a-e247f2de-034f-4666-8caf-b8232fe08e8f"
             }
           ],
-          "time": "2026-12-22T11:36:00+00:00",
+          "time": "2026-12-23T14:37:00+00:00",
           "image": {
-            "url": "https://media0.faz.net/image/67c61b853cb2/w6144h3456x0y320/202610/43601.0.2643228681/ein-sehr-spektakulaerer-mann.webp",
-            "source": "FAZ"
+            "url": "https://images.handelsblatt.com/ZTaXVFO6gMuO/cover/900/506/0/0/306/305/0.5/0.5/cyberbedrohung-feiertage-finanzbranche-ausfaelle.jpg",
+            "source": "Handelsblatt"
           }
         }
       ]
@@ -337,203 +370,243 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-      "source": "Tagesschau",
+      "headline": "Zivilgesellschaft: Umbau bei „Demokratie Leben“: Vier von zehn Projekten neu",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
-      "time": "2026-12-22T12:28:56+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/zivilgesellschaft-umbau-bei-demokratie-leben-vier-von-zehn-projekten-neu/100280095.html",
+      "time": "2026-12-24T04:00:07+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/81f0d294-a4e6-400b-97ed-e0fc6140d85e/AAABmThgBpQ/AAABnSSvrFg/16x9-big/ekrem-imamoglu-110.jpg?width=1024"
+      "image": "https://images.handelsblatt.com/PmKy7WZqhadh/cover/900/506/0/0/140/140/0.5/0.5/karin-prien.jpg"
     },
     {
       "section": "politik",
-      "headline": "Uno-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/international/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-ld.10099224",
-      "time": "2026-12-22T06:19:43+00:00",
+      "headline": "Peru landslide death toll jumps as rescue efforts continue",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+      "time": "2026-12-24T03:38:18+00:00",
       "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/21/8900bd44-2a17-4b0f-bb53-485744fc7787.jpg?width=900&height=900&fit=bounds"
-    },
-    {
-      "section": "politik",
-      "headline": "Anschlagsversuch: Offenbar Anschlag auf Rüstungsfirma in Südbaden vereitelt",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
-      "time": "2026-12-22T15:09:04+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe-bild-2/wide__820x461"
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Statistisches Bundesamt: Deutsche Staatsschulden steigen auf 2807 Milliarden Euro",
+      "headline": "Neuzulassungen: Mehr als eine Million neue SUVs auf deutschen Straßen",
       "source": "FAZ",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-staatsschulden-bei-2807-milliarden-euro-schuldenquote-steigt-bis-2030-auf-78-prozent-201799195.html",
-      "time": "2026-12-22T13:07:48+00:00",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/suv-boom-in-deutschland-erstmals-ueber-eine-million-neuzulassungen-accg-201803775.html",
+      "time": "2026-12-24T03:32:27+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/c245d9ec52ca/w4947h2783x0y258/202612/2d16324a-9b30-4588-a60e-7af13d433d9e/lars-klingbeil-ist.webp"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Agrar: Baywa-Gläubiger geben grünes Licht für Sanierung",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/agrar-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung/100279811.html",
-      "time": "2026-12-22T16:36:50+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/bfM95lfrardp/cover/900/506/520/520/0/0/0.5/0.5/archiv-03.07.2025-bayern-bamberg-der-baywa-schriftzug-steht-auf-fahnen-am-technikzentrum-des-un.jpg"
+      "image": "https://media0.faz.net/image/0b17f0cca873/w5593h3146x296y0/202612/47b8c449-eccc-43c0-8abd-9fa94514300b/autos-stehen-bei-stuttgart-im.webp"
     },
     {
       "section": "politik",
-      "headline": "Serbien: Belgrads Bürgermeister nach Korruptionsvorwürfen festgenommen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/aleksandar-sapic-buergermeister-belgrad-festnahme-vermoegensangabe",
-      "time": "2026-12-22T23:12:55+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/aleksandar-sapic-buergermeister-belgrad-festnahme-vermoegensangabe-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Laurens Nothdurft: AfD-Minister Nothdurft war Beauftragter eines rechtsextremen Verlags",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/laurens-nothdurft-afd-sachsen-anhalt-jugendschutzbeauftragter-rechtsextremismus",
-      "time": "2026-12-22T19:07:51+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/mario-nothdurft-afd-sachsen-anhalt-jugendschutzbeauftragter-rechtsextremismus-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Grenzkontrollen: Bundespolizei kontrolliert 2027 seltener an deutschen Landesgrenzen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung",
-      "time": "2026-12-22T18:38:31+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/grenzkontrollen-deutschland-bundespolizei-mobile-fahndung-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Abgeordnetenkammer: Italiens Haushalt für 2027 nimmt erste parlamentarische Hürde",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/abgeordnetenkammer-italiens-haushalt-fuer-2027-nimmt-erste-parlamentarische-huerde/100279831.html",
-      "time": "2026-12-22T20:43:38+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/Rn7LLQQJurDs/cover/900/506/0/0/227/227/0.5/0.5/archiv-08.09.2026-italien-rom-ein-blick-in-die-abgeordnetenkammer-waehrend-einer-sitzung.-zu-dp.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Pflege: Städte und Kreise scheitern mit Klage gegen Elternunterhalt-Grenze",
+      "headline": "Rechtsextremer Gewalttäter als Büroleiter: Richterbund fordert Erklärung von AfD-Justizminister Bennet Brämer",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7",
-      "time": "2026-12-22T09:19:00+00:00",
+      "url": "https://www.spiegel.de/politik/rechtsextremer-gewalttaeter-als-bueroleiter-richterbund-fordert-erklaerung-von-afd-justizminister-bennet-braemer-a-9484bb03-2c8f-4b25-a5e2-cc18b33c1b67",
+      "time": "2026-12-24T03:07:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/4965cbc7-87a9-4154-8f2a-2ce27674adfd_w520_r2.08_fpx33.34_fpy50.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/41d320ba-398d-4da0-a92b-c21e6e6e7b4f_w520_r2.08_fpx52.66_fpy51.jpg"
     },
     {
       "section": "politik",
-      "headline": "Zelenskyy names Ukraine’s new ambassadors to US and UK",
+      "headline": "EU-Haushalt: Weber: Von Merz geforderte Kürzungen wären gefährlich für EU",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/ausland/manfred-weber-warnt-weitere-eu-haushaltskuerzungen-waeren-gefaehrlich-accg-201803703.html",
+      "time": "2026-12-24T02:33:40+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/5435d591438a/w3665h2062x0y191/202612/db46f155-48ef-43f5-ab06-5e0e23d510b7/manfred-weber-csu-spricht.webp"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Künstliche Intelligenz: SK Hynix investiert zehn Milliarden Dollar in KI und Halbleiter",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-sk-hynix-investiert-zehn-milliarden-dollar-in-ki-und-halbleiter/100280084.html",
+      "time": "2026-12-24T02:18:23+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/AOAGexexO4Qs/cover/900/506/0/0/314/313/0.5/0.5/file-photo-people-wait-in-a-line-to-experience-the-sk-hynix-booth-during-the-28th-semiconductor-exh.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "time": "2026-12-24T02:00:38+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=700&quality=85&auto=format&fit=max&s=927fa5804b9bb19351bc8339791acb63"
+    },
+    {
+      "section": "politik",
+      "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+      "time": "2026-12-24T01:46:12+00:00",
+      "opinion": false,
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+      "time": "2026-12-24T01:19:48+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-guatemala-visas-btlc/23int-guatemala-visas-btlc-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Nissan turns to rivals Toyota and Honda in fight for survival",
       "source": "Financial Times",
       "country": "UK",
-      "url": "https://www.ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97?syn-25a6b1a6=1",
-      "time": "2026-12-22T14:24:22+00:00",
+      "url": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+      "time": "2026-12-24T00:50:47+00:00",
       "opinion": false,
       "image": null
     },
     {
-      "section": "politik",
-      "headline": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-      "time": "2026-12-22T04:31:34+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Westjordanland: Israel räumt Siedler-Außenposten",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/ausland/westjordanland-israel-raeumt-siedler-aussenposten-a-85f1307f-d9d8-444b-a7f1-1034ded4e7a7",
-      "time": "2026-12-22T11:03:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/dc10ab0d-087f-4542-8291-98dd96191c8e_w520_r2.08_fpx63.98_fpy49.99.jpg"
-    },
-    {
       "section": "wirtschaft",
-      "headline": "Milliarden-Steuerschaden: Staatsanwaltschaft Frankfurt sieht bei Cum-Cum keinen Anfangsverdacht",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/finanzen/cum-cum-aktiengeschaefte-frankfurter-generalstaatsanwaltschaft-sieht-keinen-anfangsverdacht-201794946.html",
-      "time": "2026-12-22T13:27:50+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/54edff4b3364/w6144h3456x0y190/202611/190e2d20-3772-4e56-b41a-baabe642bf35/zahlreiche-banken-und.webp"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Deutsche Bahn: Aufsichtsrat der Bahn steht vor Führungswechsel",
+      "headline": "Energiekrise: Chefin der Wirtschaftsweisen erwartet steigende Spritpreise",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz",
-      "time": "2026-12-22T18:10:19+00:00",
+      "url": "https://www.zeit.de/wirtschaft/2026-12/spritpreise-monika-schnitzer-tankrabatt-spritpreisdeckel",
+      "time": "2026-12-24T00:48:28+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/werner-gatzer-deutsche-bahn-aufsichtsrat-rueckzug-christoph-franz-foto-1/wide__820x461"
+      "image": "https://img.zeit.de/wirtschaft/2026-12/spritpreise-monika-schnitzer-tankrabatt-spritpreisdeckel-foto-1/wide__820x461"
     },
     {
       "section": "politik",
-      "headline": "Vor Wahl 2027: Fünf Sterne und Linksparteien vereint gegen Meloni",
+      "headline": "Bundespräsident: Steinmeier wirbt in Weihnachtsansprache für Dankbarkeit",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/weihnachtsansprache-bundespraesident-frank-walter-steinmeier-demokratie",
+      "time": "2026-12-24T00:21:15+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/2026-12/weihnachtsansprache-bundespraesident-steinmeier-bild/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+      "time": "2026-12-24T00:10:13+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+      "time": "2026-12-24T00:05:57+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-somalis-photo-hqjg/23dc-somalis-photo-hqjg-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
+      "time": "2026-12-23T23:32:00+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/rzKhkYEEKuyd/cover/900/506/0/0/313/312/0.5/0.5/a-drone-view-shows-damaged-buildings-after-an-explosion-at-a-defense-facility-in-baric-serbia-dec.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Brasilien: Festnahmen wegen Anschlägsplänen zur Lulas Vereidigung",
       "source": "FAZ",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/italien-linksparteien-und-fuenf-sterne-einigen-sich-auf-buendnis-gegen-giorgia-meloni-201799867.html",
-      "time": "2026-12-22T14:58:02+00:00",
+      "url": "https://www.faz.net/aktuell/politik/ausland/brasilien-anschlaege-um-lulas-amtseinfuehrung-geplant-201803579.html",
+      "time": "2026-12-23T21:46:38+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/457e3a48d12e/w7252h4079x0y377/202612/1d57a7a9-d065-4215-b338-0da168dbc268/naehern-sich-an-die.webp"
+      "image": "https://media0.faz.net/image/88da4bb7069d/w5616h3159x0y58/202612/ae5e70c0-1c55-46e1-80d9-8046667fe04e/im-visier-des-terrors-der.webp"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Luxuskonzern: Familie Arnault will 426 Euro je Aktie für restliche Christian-Dior-Anteile bieten",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/luxuskonzern-familie-arnault-will-426-euro-je-aktie-fuer-restliche-christian-dior-anteile-bieten/100280059.html",
+      "time": "2026-12-23T21:07:55+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/EIoLYVGvVKGv/cover/900/506/0/0/105/104/0.5/0.5/a-louis-vuitton-store-at-the-lotte-corp.-world-mall-at-night-in-seoul-south-korea-on-friday-dec..jpg"
     },
     {
       "section": "politik",
-      "headline": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "headline": "Präsidentschaftswahl in Frankreich: Frankreich verlegt Präsidentschaftswahl wegen möglicher Proteste vor",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/frankreich-praesidentschaftswahl-termin-verschiebung-stichwahl",
+      "time": "2026-12-23T18:46:22+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/ausland/2026-12/frankreich-praesidentschaftswahl-termin-verschiebung-stichwahl-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-      "time": "2026-12-22T08:59:05+00:00",
+      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
+      "time": "2026-12-23T17:38:26+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABop2TKyk/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1024"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung",
-      "time": "2026-12-22T11:59:02+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung-foto-1/wide__820x461"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Netzentgelt neu geregelt: Solarstrom darf nicht mehr gratis ins Netz",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/solarstrom-darf-nicht-mehr-gratis-ins-netz-f-a-z-201795159.html",
-      "time": "2026-12-22T17:01:35+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/70c5dca03b54/w5566h3131x0y413/202608/43601.0.2489492429/bislang-privilegiert-wer.webp"
+      "image": "https://images.tagesschau.de/image/1d960a1d-3d21-49cb-8f05-0cc840c5aa58/AAABoqPJppE/AAABnSSvrFg/16x9-big/grenzuebergang-brandenburg-100.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-      "time": "2026-12-22T13:26:38+00:00",
+      "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "source": "BBC",
+      "country": "UK",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+      "time": "2026-12-23T16:56:28+00:00",
       "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22beirut-port-swap-wfhl/22beirut-port-swap-wfhl-mediumSquareAt3X.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Isabel Schnabel: „Wir haben den Inflationsdruck zu spät erkannt“",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/finanzen/isabel-schnabel-wir-haben-den-inflationsdruck-zu-spaet-erkannt-201796732.html",
+      "time": "2026-12-23T16:17:46+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/a83a98d3f38d/w3240h1822x0y91/870ba94b-9c5f-46e3-81b8-0f973ab1f5d6-IsabelSchnabel-1780118.jpg/ezb-direktoriumsmitglied.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
+      "time": "2026-12-23T13:49:48+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/7bac3362-ff60-4ec3-9b0c-e2508fa4478b/AAABoqLbUZk/AAABnSSvrFg/16x9-big/magyar-vdl-102.jpg?width=1024"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Bundeskartellamt: Tesla darf schwäbischen Maschinenbauer Emag kaufen",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe",
+      "time": "2026-12-23T11:05:29+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Friedrich Merz: Joachim Gauck Gauck stellt Führungsfähigkeit des Kanzlers infrage",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f",
+      "time": "2026-12-23T08:47:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/077bbe71-0a22-44ee-89a6-d76d4b564cc3_w520_r2.08_fpx52.66_fpy55.jpg"
     }
   ]
 }
