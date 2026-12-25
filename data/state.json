@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:12:27+01:00",
+  "updatedAt": "2026-12-25T19:12:32+01:00",
   "morningPush": "2026-12-25",
   "breaking": [
     {
@@ -23,6 +23,41 @@
       ],
       "image": {
         "url": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1024",
+        "source": "Tagesschau"
+      },
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "id": "e2026122519120",
+      "time": "2026-12-25T16:24:41+00:00",
+      "pushedAt": "2026-12-25T19:12:32+01:00",
+      "headline": "Russischer Marschflugkörper über Finnland abgeschossen",
+      "summary": "Nach Angaben des finnischen Grenzschutzes und von Präsident Alexander Stubb handelt es sich bei einem über Finnland abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Ein vorsätzlicher Angriff auf das NATO-Mitglied liegt laut Stubb jedoch nicht vor.",
+      "reason": "Militärischer Vorfall mit Beteiligung eines NATO-Staates und Russlands.",
+      "sources": [
+        {
+          "name": "Tagesschau",
+          "country": "DE",
+          "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+        },
+        {
+          "name": "New York Times",
+          "country": "US",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        },
+        {
+          "name": "NZZ",
+          "country": "CH",
+          "url": "https://www.nzz.ch/international/russische-rakete-in-finnland-das-ist-ueber-den-vorfall-bekannt-ld.10101603"
+        },
+        {
+          "name": "FAZ",
+          "country": "DE",
+          "url": "https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html"
+        }
+      ],
+      "image": {
+        "url": "https://images.tagesschau.de/image/2555e630-6155-40bf-8eca-be4169d5e541/AAABoq4okKY/AAABnSSvrFg/16x9-big/finnland-marschflugkoerper-100.jpg?width=1024",
         "source": "Tagesschau"
       },
       "model": "gemini-3.6-flash"
