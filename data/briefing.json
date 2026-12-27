@@ -1,182 +1,441 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T05:11:36+01:00",
-  "notice": "Die KI war gerade nicht erreichbar. Hier deshalb nur die neuesten Schlagzeilen, ohne Zusammenfassung.",
-  "aiModel": null,
-  "push": null,
+  "generatedAt": "2026-12-27T10:21:08+01:00",
+  "notice": null,
+  "aiModel": "gemini-3.7-flash",
+  "push": "Israel tötet ranghohen Hisbollah-Kommandeur bei Luftschlag nahe Beirut",
   "breaking": [],
   "sections": [
     {
       "id": "politik",
       "title": "Politik & Welt",
-      "items": []
+      "items": [
+        {
+          "id": "p1",
+          "headline": "US-Truppenverlegung schürt Sorgen vor Militärschlag gegen Kuba",
+          "summary": "Die USA haben Kriegsschiffe und Tankflugzeuge in die Nähe von Kuba verlegt, was Spekulationen über militärische Angriffe verstärkt. US-Medien berichten über mögliche Schläge gegen Kubas Drohnenflotte, während Havanna eine Kapitulation ausschließt. Die US-Regierung verstärkt damit den Druck auf den Inselstaat weiter.",
+          "perspectives": "Die NZZ stellt heraus, dass Marco Rubio zur Vorsicht mahne und Havanna jede Kapitulation ausschließe. Die Zeit berichtet spezifisch über US-Pläne für Angriffe auf Kubas Drohnenflotte. Die Tagesschau betont die Kritik von US-Demokraten an dem US-Präsidenten, während die BBC Äußerungen des UN-Botschafters Mike Waltz zitiert, der das kubanische Regime als wackelig bezeichnet.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/2026-12/us-angriff-kuba-drohnenflotte-guantanamo-bay-gxe"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/moegliche-militaeroperation-gegen-kuba-marco-rubio-hat-erst-plaene-vorbereitet-jetzt-mahnt-er-zur-vorsicht-ld.10101785"
+            }
+          ],
+          "time": "2026-12-27T07:43:18+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "p2",
+          "headline": "Schwere Ausschreitungen bei Protesten gegen Israels neue Regierung",
+          "summary": "In Tel Aviv haben Anhänger des abgewählten Ex-Premiers Netanjahu gegen die neue Regierung von Gadi Eisenkot protestiert. Bei den Kundgebungen kam es zu Ausschreitungen, bei denen mehrere Polizisten verletzt wurden.",
+          "perspectives": "Der Guardian zitiert Premier Eisenkot mit Warnungen vor gefährlicher Hetze und Festnahmen wegen Mordkomplotten, während die Deutsche Welle hervorhebt, dass Ex-Premier Netanjahu zwar zu neuen Kundgebungen, aber ausdrücklich zur Gewaltlosigkeit aufgerufen habe. Die New York Times berichtet im Gegensatz zu den anderen Quellen über anti-arabische Parolen unter den Demonstranten. Das Handelsblatt fokussiert sich vor allem darauf, dass ein massives Polizeiaufgebot die Zusammenstöße am dritten Samstag in Folge nicht verhindern konnte.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/demonstrationen-ausschreitungen-bei-protesten-gegen-regierung-in-israel/100280356.html"
+            },
+            {
+              "name": "Deutsche Welle",
+              "country": "DE",
+              "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+            }
+          ],
+          "time": "2026-12-27T01:52:53+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/j9L2pBy3z3A3/cover/900/506/0/0/107/106/0.5/0.5/demonstration-von-regierungsgegnern-in-tel-aviv.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "p3",
+          "headline": "Israel tötet führenden Hisbollah-Kommandeur im Libanon",
+          "summary": "Bei einem israelischen Luftschlag südlich von Beirut ist der Hisbollah-Generalstabschef Abu Issa getötet worden. Es ist der erste gezielte Angriff dieser Art seit dem Amtsantritt von Israels Premierminister Gadi Eisenkot. Die vom Iran unterstützte Miliz hat den Tod ihres Spitzenkommandeurs inzwischen bestätigt.",
+          "perspectives": "Die Tagesschau betont, dass es sich um den ersten israelischen Angriff seit Monaten handele, während die BBC ihn als bedeutendsten Schlag seit dem Amtsantritt von Premierminister Eisenkot einstuft. Der Spiegel erwähnt zusätzlich einen geplanten Trauerzug in Beirut. Der Guardian hebt hervor, dass die Miliz den Tod ihres Militärchefs nach dem Angriff südlich von Beirut selbst offiziell bekannt gegeben hat.",
+          "sources": [
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+            },
+            {
+              "name": "BBC",
+              "country": "UK",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+            },
+            {
+              "name": "Guardian",
+              "country": "UK",
+              "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+            }
+          ],
+          "time": "2026-12-27T05:40:00+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/2e4aabe4-3a6d-488e-b26a-f58bdaaad60d_w520_r2.08_fpx54_fpy50.jpg",
+            "source": "Spiegel"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Serbien wählt neues Staatsoberhaupt nach Rücktritt von Vučić",
+          "summary": "Nach dem Rücktritt von Staatschef Vučić wählt Serbien einen neuen Präsidenten. Nach dem Sieg der Studentenliste bei der Wahl gilt deren Kandidat Radomir Saičić als Favorit. Die Wahl soll den politischen Machtwechsel im Land festigen.",
+          "perspectives": "Die New York Times stellt die Frage in den Mittelpunkt, ob sich die neue serbische Führung gegen Moskau stellt, nachdem Vorwürfe eines russischen Anschlags auf eine Fabrik laut wurden. Das Handelsblatt verknüpft die Wahl ebenfalls direkt mit der verheerenden Fabrikexplosion, sieht den Urnengang aber vor allem als Ende der Ära Vučić. Zeit und Tagesschau heben vor allem die Rolle der Studentenbewegung und deren Reformkurs hervor.",
+          "sources": [
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/radomir-saicic-praesident-wahl-serbien-studenten-liste"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/serbien-praesidentenwahl-soll-den-umfassenden-machtwechsel-festigen/100280402.html"
+            },
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+            }
+          ],
+          "time": "2026-12-27T04:03:54+00:00",
+          "image": {
+            "url": "https://img.zeit.de/politik/ausland/2026-12/serbien-portraet-radomir-saicic-bild/wide__820x461",
+            "source": "Zeit"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "OSZE einigt sich auf künftige Vorsitzstaaten bis 2030",
+          "summary": "Die Organisation für Sicherheit und Zusammenarbeit in Europa hat ihren monatelangen Führungsstreit beigelegt. Norwegen übernimmt den OSZE-Vorsitz von der Schweiz, gefolgt von Aserbaidschan, Österreich und Armenien in den Folgejahren. Damit ist die Leitung der Organisation bis 2030 gesichert.",
+          "perspectives": "Die NZZ hebt den diplomatischen Erfolg der Schweiz hervor, der eine überraschend nachhaltige Stabilisierung der zuvor blockierten Organisation gelungen sei. Die Zeit benennt konkret alle vier Nachfolger – Norwegen, Aserbaidschan, Österreich und Armenien. Die Tagesschau betont hingegen vor allem, dass die Einigung im Vorfeld beinahe am Konflikt über den Ukraine-Krieg gescheitert wäre.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/einigung-in-letzter-minute-norwegen-uebernimmt-den-osze-vorsitz-von-der-schweiz-ld.10101979"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2026-12/osze-vorsitz-norwegen-aserbaidschan-oesterreich-armenien"
+            }
+          ],
+          "time": "2026-12-26T23:05:48+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        }
+      ]
     },
     {
       "id": "wirtschaft",
       "title": "Wirtschaft & Börse",
-      "items": []
+      "items": [
+        {
+          "id": "w1",
+          "headline": "Chinas Autobranche: Gewinne brechen trotz hoher Exporte ein",
+          "summary": "Chinas Autohersteller exportieren so viele Elektrofahrzeuge wie nie zuvor, leiden auf dem heimischen Markt jedoch unter einer tiefen Krise. Aktuelle Branchendaten zeigen, dass die Gewinne der chinesischen Hersteller um fast 30 Prozent eingebrochen sind. Günstige E-Autos aus China stellen dennoch eine starke Konkurrenz für deutsche Hersteller dar.",
+          "perspectives": "Das Handelsblatt nennt mit einem Einbruch um fast 30 Prozent eine konkrete Zahl für den Gewinneinbruch und verweist auf die schwere Krise im chinesischen Heimatmarkt. Der Spiegel betont vor allem die Konkurrenzsituation für deutsche Autobauer durch billige Importe.",
+          "sources": [
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/konjunktur-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein/100280380.html"
+            }
+          ],
+          "time": "2026-12-27T04:22:45+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/ccee812c-b963-4e44-b51b-fe2236669147_w520_r2.08_fpx33.26_fpy49.98.jpg",
+            "source": "Spiegel"
+          }
+        },
+        {
+          "id": "w2",
+          "headline": "Mindestens 20 Krankenkassen senken Beiträge zum Jahreswechsel",
+          "summary": "Zum Jahreswechsel senken mindestens 20 gesetzliche Krankenkassen ihre Beiträge für Mitglieder. Versicherte können dadurch bis zu 230 Euro im Jahr sparen. Gleichzeitig treten für 2027 neue Vorgaben und Zuzahlungsregeln im Gesundheitssystem in Kraft.",
+          "perspectives": "Die FAZ fokussiert sich auf konkrete finanzielle Entlastungen und beziffert mögliche Einsparungen auf bis zu 230 Euro im Jahr. Die Tagesschau beleuchtet hingegen die Kehrseite und berichtet über künftige Mehrbelastungen durch Zuzahlungen bei Klinikaufenthalten und Medikamenten ab 2027.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/finanzen/welche-krankenkassen-jetzt-guenstiger-werden-accg-201799841.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
+            }
+          ],
+          "time": "2026-12-26T16:33:47+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/0a3aec5ded3d/w6000h3375x0y606/202612/ba7825aa-c85d-4866-b3ea-212cc0af71ea/durch-beitragssenkungen.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "Krankenkassen kritisieren Linnemanns Termin-Garantie beim Facharzt",
+          "summary": "Gesundheitsminister Linnemann plant eine Garantie, wonach Kassenpatienten in dringenden Fällen binnen sieben Werktagen einen Facharzttermin erhalten sollen. Der Spitzenverband der gesetzlichen Krankenkassen lehnt den Vorschlag als unzureichend ab. Eine starre Frist gehe an den eigentlichen Versorgungsbedarfen vorbei.",
+          "perspectives": "Die FAZ nennt als einziges Medium die Zahl des GKV-Spitzenverbands, wonach rund 95 Prozent der Behandlungsfälle von der Sieben-Tage-Regel überhaupt nicht erfasst würden. Tagesschau und Spiegel berichten allgemeiner über die Skepsis der Kassen gegenüber dem Regierungsplan, verzichten dabei jedoch auf diese statistische Einordnung.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/inland/sieben-tage-garantie-fuer-facharzttermin-reicht-laut-kassen-nicht-accg-201806634.html"
+            }
+          ],
+          "time": "2026-12-27T00:43:01+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "Europas Industrie warnt vor subventionierter China-Konkurrenz",
+          "summary": "Vertreter der europäischen Industrie beklagen unfaire Wettbewerbsbedingungen durch hochsubventionierte Konzerne aus China. Während der deutsche Schiffbau über staatliche Förderprogramme debattiert, erheben auch führende Schweizer Bahnhersteller schwere Vorwürfe gegen die chinesische Preispolitik. Die Branche fordert Gegenmaßnahmen.",
+          "perspectives": "Die NZZ lässt den Industriellen Peter Spuhler zu Wort kommen, der die subventionierte Konkurrenz aus Fernost emotional als Sauerei verurteilt. Das Handelsblatt berichtet nüchterner und richtet den Fokus auf den deutschen Schiffbau sowie die Frage, ob Deutschland wie andere Staaten mit Industrieprogrammen reagieren muss.",
+          "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/industrie-deutscher-schiffbau-klagt-ueber-verzerrten-wettbewerb/100280392.html"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296"
+            }
+          ],
+          "time": "2026-12-26T20:45:00+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/BqQ-EQnzkt4i/cover/900/506/0/0/107/106/0.5/0.5/werftarbeiten.jpg",
+            "source": "Handelsblatt"
+          }
+        }
+      ]
     }
   ],
   "more": [
     {
       "section": "politik",
-      "headline": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+      "headline": "Ukraine-Krieg: Nach Weihnachtspause schießt Russland wieder mit Raketen",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nach-weihnachtspause-schiesst-russland-wieder-mit-raketen/100280260.html",
+      "time": "2026-12-26T13:19:42+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/qMoHJHtwqYJ6/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-charkiw.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Verteidigung: Finnland und Polen melden mutmaßliche Luftraumverletzungen durch Russland",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
+      "time": "2026-12-26T18:10:00+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/QzWkRftijcMQ/cover/900/506/0/0/0/625/0.5/0.5/archiv-12.05.2026-belgien-bruessel-der-finnische-verteidigungsminister-antti-haekkaenen-spricht-mi.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
-      "time": "2026-12-27T04:03:54+00:00",
+      "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+      "time": "2026-12-26T19:45:20+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/85c579ca-38fa-47bd-9396-cfd1afe56da4/AAABorTcQKw/AAABnSSvrFg/16x9-big/serbien-wahl-124.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "time": "2026-12-27T04:00:40+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=700&quality=85&auto=format&fit=max&s=bec6a6958b934191e80e2b81d270dc16"
-    },
-    {
-      "section": "politik",
-      "headline": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+      "headline": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
-      "time": "2026-12-27T03:51:34+00:00",
+      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+      "time": "2026-12-26T17:01:02+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/b52728e8-92b2-4f13-9558-79788760b999/AAABorVywrU/AAABnSSvrFg/16x9-big/brasilien-hitze-100.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/75828850-c87d-4584-af30-36ee6d2ecb7c/AAABorL7Qdc/AAABnSSvrFg/16x9-big/kataib-hisbollah-soldaten-waffen-100.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Jahr der Negativrekorde: Rhein im Wandel - Was kommt auf Menschen und Umwelt zu?",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/jahr-der-negativrekorde-rhein-im-wandel-was-kommt-auf-menschen-und-umwelt-zu/100280374.html",
-      "time": "2026-12-27T03:30:12+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/7RbT901sv5Xf/cover/900/506/0/0/107/106/0.5/0.5/niedrigwasser-im-rhein.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Fahrpreise im Nahverkehr: Bus- und Bahnfahrten werden 2027 vielerorts wieder teurer",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/fahrpreise-im-nahverkehr-bus-und-bahnfahrten-werden-2027-vielerorts-wieder-teurer/100280372.html",
-      "time": "2026-12-27T03:15:06+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/47BCjRcVNXff/cover/900/506/0/0/69/68/0.5/0.5/bus-und-bahnfahrten-werden-2027-vielerorts-wieder-teurer.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Jugendliche Raser: E-Scooter per App frisieren? Worauf Eltern achten können",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/mobilitaet/motor/jugendliche-raser-e-scooter-per-app-frisieren-worauf-eltern-achten-koennen/100280363.html",
-      "time": "2026-12-27T02:59:04+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/hFa0VOvkfomO/cover/900/506/0/0/107/106/0.5/0.5/e-scooter-fahrer-auf-dem-fahrradweg.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "USA unter Trump: Spekulationen über US-Militäreinsatz in Kuba: Havanna schließt „Kapitulation“ aus",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-spekulationen-ueber-kuba-havanna-schliesst-kapitulation-aus-faz-19444916.html",
-      "time": "2026-12-27T02:19:53+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/ae9fd2edd474/w4176h2349x0y435/202612/c88bae83-0170-409d-ad0b-e8a9ad5da5ec/der-kubanische-praesident.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Japan’s infrastructure ‘time bombs’",
-      "source": "Financial Times",
-      "country": "UK",
-      "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
-      "time": "2026-12-27T02:00:10+00:00",
-      "opinion": false,
-      "image": null
-    },
-    {
-      "section": "politik",
-      "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
-      "source": "Financial Times",
-      "country": "UK",
-      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
-      "time": "2026-12-27T02:00:10+00:00",
-      "opinion": false,
-      "image": null
-    },
-    {
-      "section": "politik",
-      "headline": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "time": "2026-12-27T01:57:17+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/332e39bb545e4db46aa7b03110b5b106d3468faa/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=534c451371a39f1353ece8899f5b6bf9"
-    },
-    {
-      "section": "politik",
-      "headline": "SPD: Tim Klüssendorf kündigt außenpolitischen Kurswechsel in der SPD an",
+      "headline": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
       "source": "Zeit",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-aussenpolitik-sicherheitspolitik-rit-muetzenich-ralf-stegner-ukraine-leitantrag",
-      "time": "2026-12-27T01:16:07+00:00",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-fraktionsuebergreifendes-gruppenverfahren-bundestag-bundesrat-parteienfinanzierung-gxe",
+      "time": "2026-12-27T06:25:41+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/spd-generalsekretaer-tim-kluessendorf-bild-2/wide__820x461"
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-verbot-bundestag-gruppenantrag-katharina-droege-gruene/wide__820x461"
     },
     {
       "section": "politik",
-      "headline": "Kuba: US-Militär verlegt mehrere Tankflugzeuge nach Florida",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe",
-      "time": "2026-12-27T01:10:21+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Einigung in letzter Minute: Norwegen übernimmt den OSZE-Vorsitz von der Schweiz",
+      "headline": "LIVE-TICKER - Iran-Krieg: Tanker vor Saudiarabien von Geschoss getroffen",
       "source": "NZZ",
       "country": "CH",
-      "url": "https://www.nzz.ch/international/einigung-in-letzter-minute-norwegen-uebernimmt-den-osze-vorsitz-von-der-schweiz-ld.10101979",
-      "time": "2026-12-27T01:06:49+00:00",
+      "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
+      "time": "2026-12-27T08:20:04+00:00",
       "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/03/90f85328-d4a8-422a-ba1f-e683ee9a54a2.jpg?width=900&height=900&fit=bounds"
+      "image": "https://img-msp-prod.nzz.ch/2026/12/27/8c8f31c5-765d-4131-bed5-618fe89430d7.jpg?width=900&height=900&fit=bounds"
     },
     {
       "section": "politik",
-      "headline": "Wartezeiten: Sieben-Tage-Garantie für Facharzttermin reicht laut Kassen nicht",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/inland/sieben-tage-garantie-fuer-facharzttermin-reicht-laut-kassen-nicht-accg-201806634.html",
-      "time": "2026-12-27T00:43:01+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/828160a87773/w5508h3098x0y574/202611/691f5016-98a8-4737-ba5b-d76f5b80018f/die-vom.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+      "headline": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
       "source": "New York Times",
       "country": "US",
-      "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-      "time": "2026-12-27T00:43:01+00:00",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "time": "2026-12-26T20:45:09+00:00",
       "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg"
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg"
     },
     {
       "section": "politik",
-      "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "headline": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "time": "2026-12-27T07:15:17+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=700&quality=85&auto=format&fit=max&s=87866fade0dfa6b4cd66aae4cf4ded95"
+    },
+    {
+      "section": "politik",
+      "headline": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+      "time": "2026-12-26T15:45:43+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "time": "2026-12-26T13:45:26+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=6c92cd83fda8d659a5ceb370f493f48c"
+    },
+    {
+      "section": "politik",
+      "headline": "Schöffenwahl: Stefanie Hubig kündigt Unterstützung für Länder bei Schöffenwahl an",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/schoeffenwahl-stefanie-hubig-spd-ehrenamtliche-richter",
+      "time": "2026-12-27T04:14:39+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/schoeffenwahl-stefanie-hubig-spd-ehrenamtliche-richter-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+      "time": "2026-12-26T15:50:13+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "source": "BBC",
       "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-      "time": "2026-12-27T00:40:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+      "time": "2026-12-26T15:19:58+00:00",
       "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "source": "Deutsche Welle",
+      "country": "DE",
+      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
+      "time": "2026-12-26T10:48:00+00:00",
+      "opinion": false,
+      "image": null
+    },
+    {
+      "section": "politik",
+      "headline": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "source": "Deutsche Welle",
+      "country": "DE",
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
+      "time": "2026-12-26T10:10:00+00:00",
+      "opinion": false,
+      "image": null
+    },
+    {
+      "section": "politik",
+      "headline": "Standort: Lage in der Industrie spitzt sich zu – Produktion geht zurück",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html",
+      "time": "2026-12-26T09:25:52+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/d3n7fjE3GN8q/cover/900/506/0/0/53/54/0.5/0.5/wettbewerbsfaehige-stromkosten-und-verlaessliche-energiepolitische-rahmenbedingungen-sind-entscheidend.jpg"
     },
     {
       "section": "wirtschaft",
@@ -190,133 +449,33 @@
     },
     {
       "section": "wirtschaft",
-      "headline": "INTERVIEW - Stadler-Patron Peter Spuhler fordert Abwehrmassnahmen: «Es ist eine Sauerei, wie chinesische Unternehmen mit subventionierten Preisen in Europa einbrechen»",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
-      "time": "2026-12-26T20:45:00+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/10/30/3516c29d-1b6e-4c4d-a4b3-587cadf09515.jpg?width=900&height=900&fit=bounds"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Gastronomie ohne Alkohol: Was der Verzicht für Restaurants bedeutet",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0",
-      "time": "2026-12-26T20:12:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/7d88524b-73f2-4ea7-a230-4ee494ace4db_w520_r2.08_fpx47_fpy54.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Shishas: Der Mercedes unter den Wasserpfeifen?",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/elektronische-shishas-wasserpfeifen-industrie-deutschland",
-      "time": "2026-12-26T18:54:54+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/elektronische-shishas-wasserpfeifen-industrie/wide__820x461"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Boxing Day sales footfall down 11% year on year",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-      "time": "2026-12-26T18:08:04+00:00",
-      "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Testament: Vererben wie Warren Buffett",
+      "headline": "Dax-JahresVerlierer: Rüstung von Rheinmetall läuft, die Aktie aber nicht",
       "source": "FAZ",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/finanzen/warren-buffetts-testament-was-deutschland-bei-der-erbschaftsteuer-aendern-muss-201784847.html",
-      "time": "2026-12-26T17:02:15+00:00",
+      "url": "https://www.faz.net/aktuell/finanzen/rheinmetall-warum-die-aktie-trotz-ruestungsboom-50-prozent-verlor-accg-201802170.html",
+      "time": "2026-12-26T13:20:50+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/ef226229dcc3/w3419h1923x81y27/201905/431.0.15340900/warren-buffett-war-ueber-seine.webp"
+      "image": "https://media0.faz.net/image/9f1039302140/w4754h2674x123y0/202610/e09dd1b0-ca13-4380-9e13-9f1c895c1c4d/produktion-bei-rheinmetall.webp"
     },
     {
       "section": "wirtschaft",
-      "headline": "KI-Ausbau: Rechenzentren müssen keine Umweltsünde sein",
-      "source": "FAZ",
+      "headline": "Silberpreis: Schafft Silber das Comeback nach dem Crash?",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rechenzentren-in-deutschland-wie-sie-nachhaltiger-und-effizienter-werden-accg-201678083.html",
-      "time": "2026-12-26T16:11:02+00:00",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/silberpreis-schafft-silber-das-comeback-nach-dem-crash/100273680.html",
+      "time": "2026-12-26T14:00:00+00:00",
       "opinion": false,
-      "image": "https://media0.faz.net/image/3d399335e987/w6048h3402x0y622/202606/43601.0.2233245381/bau-des-rechenzentrums-green.webp"
+      "image": "https://images.handelsblatt.com/NtUx0chEYJR6/cover/900/506/0/0/139/139/0.5/0.5/silber.jpg"
     },
     {
-      "section": "wirtschaft",
-      "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-      "time": "2026-12-26T15:35:16+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "time": "2026-12-26T15:31:45+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Kinderwunsch: »Im ersten Lebensjahr haben wir 15.000 Euro Erspartes aufgebraucht«",
-      "source": "Zeit",
+      "section": "politik",
+      "headline": "Italien: Wie Rom Genehmigungszeiten von Jahren auf Monate verkürzt",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.zeit.de/wirtschaft/2026-12/kinderwunsch-geburtenrate-familie-finanzen-moeglichkeiten",
-      "time": "2026-12-26T13:31:03+00:00",
+      "url": "https://www.handelsblatt.com/politik/international/italien-wie-rom-genehmigungszeiten-von-jahren-auf-monate-verkuerzt/100272093.html",
+      "time": "2026-12-26T10:00:00+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/wirtschaft/2026-12/kinderwunsch-geburtenrate-familie-finanzen-moeglichkeiten-bild/wide__820x461"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Künstliche Intelligenz: Digitalminister Karsten Wildberger hält Handwerk für zukunftssicher",
-      "source": "Spiegel",
-      "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-karsten-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3",
-      "time": "2026-12-26T10:34:00+00:00",
-      "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/c1a33452-6f5d-4bd3-9039-289ce5798e73_w520_r2.08_fpx55_fpy46.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "source": "BBC",
-      "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-      "time": "2026-12-26T09:50:53+00:00",
-      "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "source": "Guardian",
-      "country": "UK",
-      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-      "time": "2026-12-26T08:00:16+00:00",
-      "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=d8e04dedb33129ac1e19fc9de5c3880f"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
-      "time": "2026-12-26T07:31:31+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/442b9370-07f9-4dee-af04-94b55a7c4398/AAABlgq8RWw/AAABnSSvrFg/16x9-big/wein-glas-alkohol-101.jpg?width=1024"
+      "image": "https://images.handelsblatt.com/rrz6nh1KHZp7/cover/900/506/0/0/0/442/0.5/0.5/ipa88757287-rome-fenix-2026-national-youth-festival-photo-by-giorgia-meloni-publicationxnotxinxit.jpg"
     }
   ]
 }
