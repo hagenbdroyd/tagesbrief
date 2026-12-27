@@ -1,42 +1,7 @@
 {
-  "updatedAt": "2026-12-27T17:12:28+01:00",
+  "updatedAt": "2026-12-27T22:27:47+01:00",
   "morningPush": "2026-12-27",
   "breaking": [
-    {
-      "id": "e2026122519120",
-      "time": "2026-12-25T16:24:41+00:00",
-      "pushedAt": "2026-12-25T19:12:32+01:00",
-      "headline": "Russischer Marschflugkörper über Finnland abgeschossen",
-      "summary": "Nach Angaben des finnischen Grenzschutzes und von Präsident Alexander Stubb handelt es sich bei einem über Finnland abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Ein vorsätzlicher Angriff auf das NATO-Mitglied liegt laut Stubb jedoch nicht vor.",
-      "reason": "Militärischer Vorfall mit Beteiligung eines NATO-Staates und Russlands.",
-      "sources": [
-        {
-          "name": "Tagesschau",
-          "country": "DE",
-          "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
-        },
-        {
-          "name": "New York Times",
-          "country": "US",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-        },
-        {
-          "name": "NZZ",
-          "country": "CH",
-          "url": "https://www.nzz.ch/international/russische-rakete-in-finnland-das-ist-ueber-den-vorfall-bekannt-ld.10101603"
-        },
-        {
-          "name": "FAZ",
-          "country": "DE",
-          "url": "https://www.faz.net/aktuell/politik/ukraine/russischer-marschflugkoerper-ueber-finnland-war-es-ein-gezielter-angriff-accg-201805484.html"
-        }
-      ],
-      "image": {
-        "url": "https://images.tagesschau.de/image/2555e630-6155-40bf-8eca-be4169d5e541/AAABoq4okKY/AAABnSSvrFg/16x9-big/finnland-marschflugkoerper-100.jpg?width=1024",
-        "source": "Tagesschau"
-      },
-      "model": "gemini-3.6-flash"
-    },
     {
       "id": "e2026122717120",
       "time": "2026-12-27T15:37:15+00:00",
@@ -59,6 +24,41 @@
       "image": {
         "url": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1024",
         "source": "Tagesschau"
+      },
+      "model": "gemini-3.6-flash"
+    },
+    {
+      "id": "e2026122722270",
+      "time": "2026-12-27T21:09:46+00:00",
+      "pushedAt": "2026-12-27T22:27:47+01:00",
+      "headline": "Machtwechsel in Serbien: Oppositionskandidat Saičić gewinnt Wahl",
+      "summary": "Der Chemieprofessor Radomir Saičić von der Studentenbewegung hat laut ersten Prognosen die Präsidentenwahl in Serbien mit über 80 Prozent der Stimmen gewonnen. Er wird damit Nachfolger von Aleksandar Vučić.",
+      "reason": "Machtwechsel bzw. Sturz/Ablösung der bisherigen Führung in einem wichtigen Staat nach einer Wahl.",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "country": "DE",
+          "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5"
+        },
+        {
+          "name": "NZZ",
+          "country": "CH",
+          "url": "https://www.nzz.ch/international/saicic-entscheidet-laut-einer-prognose-die-praesidentenwahl-in-serbien-klar-fuer-sich-ld.10102336"
+        },
+        {
+          "name": "Tagesschau",
+          "country": "DE",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+        },
+        {
+          "name": "Zeit",
+          "country": "DE",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/serbien-praesident-wahl-saicic-studentenbewegung"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.prod.www.spiegel.de/images/4b95bd74-8e25-4eaa-a86c-74a82b72e5a6_w520_r2.08_fpx34.67_fpy50.jpg",
+        "source": "Spiegel"
       },
       "model": "gemini-3.6-flash"
     }
