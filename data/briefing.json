@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T05:11:48+01:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:11:36+01:00",
   "notice": null,
   "aiModel": "gemini-3.6-flash",
-  "push": "US-Gesetz zu KI-Chip-Exporten tritt ohne Trumps Unterschrift in Kraft",
+  "push": "US-Militärschlag gegen Kuba: Trump lässt Ziele in Havanna bombardieren",
   "breaking": [],
   "sections": [
     {
@@ -12,200 +12,147 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Radomir Saičić gewinnt Präsidentschaftswahl in Serbien",
-          "summary": "Der Kandidat der Studentenbewegung, Radomir Saičić, hat die Präsidentschaftswahl in Serbien gewonnen. Er löst damit den bisherigen Staatschef Aleksandar Vučić ab. Der Sieg schließt den politischen Machtwechsel nach dem Erfolg bei der Parlamentswahl ab.",
-          "perspectives": "BBC nennt nach Angaben des Wahlbeobachters CRTA einen Stimmenanteil von 83,7 Prozent für Saičić. FAZ und Spiegel berichten von gut beziehungsweise mehr als 80 Prozent der Stimmen. Die NZZ hebt Saičićs Hintergrund als Chemieprofessor hervor.",
+          "headline": "US-Militärschlag gegen Kuba sorgt für internationale Kritik",
+          "summary": "Die USA haben nach Angaben von Präsident Donald Trump Militäranlagen im Hafen von Havanna angegriffen, um eine angebliche Bedrohung zu beseitigen. Die kubanische Regierung weist die Vorwürfe zurück und erklärt, keine Gefahr darzustellen. Der UN-Sicherheitsrat setzt wegen der Luftangriffe eine Sondersitzung an.",
+          "perspectives": "Während Donald Trump den Schlag laut NZZ als vollen Erfolg bezeichnet, betont die New York Times, dass Kuba laut eigenen Angaben keine Gefahr darstellte. Die Tagesschau berichtet, dass die deutsche Bundesregierung im US-Vorgehen einen möglichen Völkerrechtsverstoß sieht. Der Spiegel verweist zudem darauf, dass UN-Generalsekretär Guterres die Angriffe ebenfalls als Verstoß gegen das Völkerrecht verurteilt.",
           "sources": [
             {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ausland/radomir-saii-gewinnt-praesidentenwahl-in-serbien-triumphal-accg-201808132.html"
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+              "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1"
             },
             {
               "name": "NZZ",
               "country": "CH",
-              "url": "https://www.nzz.ch/international/saicic-entscheidet-laut-einer-prognose-die-praesidentenwahl-in-serbien-klar-fuer-sich-ld.10102336"
+              "url": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
             }
           ],
-          "time": "2026-12-27T20:45:26+00:00",
+          "time": "2026-12-28T16:06:19+00:00",
           "image": {
-            "url": "https://media0.faz.net/image/d036888d8c2e/w5877h3306x0y306/202612/a622e3ce-ff9b-498c-bf36-96b539ad90ed/radomir-sai-i.webp",
-            "source": "FAZ"
+            "url": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo630-hlbw/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+            "source": "New York Times"
           }
         },
         {
           "id": "p2",
-          "headline": "US-Gesetz für KI-Chip-Exporte tritt ohne Trumps Unterschrift in Kraft",
-          "summary": "US-Präsident Donald Trump verzichtet sowohl auf eine Unterschrift als auch auf ein Veto gegen ein Gesetz zu Exportkontrollen für KI-Chips. Die Neuregelung tritt damit am 1. Januar in Kraft. Trump befürchtet schwere Belastungen im Verhältnis zu China.",
-          "perspectives": "Die Financial Times zitiert Trump mit der Aussage, das Gesetz sei schlecht und gefährlich. Das Handelsblatt berichtet, Trump habe intern vor einem dritten Weltkrieg gewarnt. Der Spiegel hebt hervor, dass China bereits Gegenmaßnahmen angedroht hat.",
-          "sources": [
-            {
-              "name": "Spiegel",
-              "country": "DE",
-              "url": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html"
-            }
-          ],
-          "time": "2026-12-27T23:24:00+00:00",
-          "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/7db0332a-370e-425b-b20a-723a9c50fa7b_w520_r2.08_fpx33.32_fpy49.99.jpg",
-            "source": "Spiegel"
-          }
-        },
-        {
-          "id": "p3",
-          "headline": "Sorge vor US-Militäreinsatz gegen Kuba wächst",
-          "summary": "Die USA haben ihre Militärpräsenz nahe Kuba verstärkt. US-Präsident Donald Trump bezeichnete Kubas Drohnen- und Raketenarsenal als Bedrohung. Havanna schließt eine Kapitulation aus.",
-          "perspectives": "Die New York Times berichtet, dass US-Abgeordnete beider Parteien Trump vor einem Militäreinsatz warnen. Die NZZ hebt die Kampfbereitschaft der kubanischen Führung hervor.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/spannungen-mit-kuba-trump-warnt-vor-kubas-raketen-und-drohnen/100280479.html"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/usa-verschaerfen-drohungen-gegen-kuba-steht-ein-militaerschlag-bevor-ld.10102197"
-            }
-          ],
-          "time": "2026-12-27T16:29:25+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/9d7048ea-7f4e-4492-921a-1eca406ed856/AAABorj0ha8/AAABnSSvrFg/16x9-big/usa-kriegsschiff-kuba-100.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "Israelischer Luftschlag tötet Hisbollah-Kommandeur im Libanon",
-          "summary": "Bei einem israelischen Luftangriff nahe Beirut wurde der Militärchef der Hisbollah, Abu Issa, getötet. Es handelt sich um die erste gezielte Tötung eines hochrangigen Hisbollah-Führers seit dem Amtsantritt von Israels Premierminister Gadi Eisenkot.",
-          "perspectives": "Die NZZ hebt hervor, dass es der erste derartige Schlag unter dem neuen Ministerpräsidenten Eisenkot ist. Die Tagesschau stellt die Bestätigung des Todes durch die Hisbollah und die BBC den Trauerzug in den Vordergrund. Der Guardian berichtet ergänzend über anschließende Luftangriffe im Beqaa-Tal.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/israel-toetet-hizbullah-stabschef-in-der-naehe-von-beirut-ld.10102157"
-            },
-            {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-            }
-          ],
-          "time": "2026-12-27T10:11:58+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "Finnische Luftwaffe schießt russischen Marschflugkörper ab",
-          "summary": "Finnlands Luftwaffe hat einen russischen Marschflugkörper vom Typ Ch-101 über finnischem Hoheitsgebiet abgeschossen. Die finnische Polizei bestätigte den Vorfall und ermittelt zum Ziel des Flugkörpers.",
-          "perspectives": "Die NZZ hebt hervor, dass der Abschuss in der Nähe eines finnischen Munitionslagers erfolgte. Die Financial Times ordnet das Ereignis zusammen mit Vorfällen in Polen und Moldau ein.",
+          "headline": "SPD-Politiker will geheime Kanzlerwahl abschaffen",
+          "summary": "Der SPD-Politiker Dirk Wiese schlägt vor, die Wahl des Bundeskanzlers im Bundestag künftig namentlich statt geheim durchzuführen. Bürger sollten genau nachvollziehen können, wie ihre Abgeordneten abstimmen. Unabhängig davon strebt Matthias Miersch erneut den SPD-Fraktionsvorsitz an.",
+          "perspectives": "Handelsblatt und FAZ heben den Vorstoß von Dirk Wiese für eine transparente Kanzlerwahl hervor. Die Zeit ergänzt, dass Matthias Miersch trotz des Wechsels an der Parteispitze eine zweite Amtszeit als Fraktionschef anstrebt und eine Verknüpfung von Arbeitsrecht und Steuerreform ablehnt. Die Berichterstattung verläuft ansonsten übereinstimmend.",
           "sources": [
             {
               "name": "FAZ",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ausland/polizei-bestaetigt-ueber-finnland-abgeschossenes-flugobjekt-war-russischer-marschflugkoerper-accg-201808194.html"
+              "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-spd-politiker-wiese-will-geheime-kanzlerwahl-abschaffen-faz-110093143.html"
             },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/russland-finnland-marschflugkoerper-ch-101-ermittlungen"
+              "url": "https://www.zeit.de/politik/deutschland/2026-12/matthias-miersch-spd-fraktionschef-einkommensteuerreform"
             },
             {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/international/ein-russischer-marschflugkoerper-mit-sprengstoff-dringt-in-den-finnischen-luftraum-ein-das-ist-ueber-den-vorfall-bekannt-ld.10101603"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1"
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen/100280711.html"
             }
           ],
-          "time": "2026-12-27T12:49:14+00:00",
+          "time": "2026-12-28T23:01:05+00:00",
           "image": {
-            "url": "https://media0.faz.net/image/6d5c786c9104/w1200h675x0y113/202612/20f06c0a-e253-4b8f-8526-20cdc9d2f74c/das-vom-finnischen-grenzschutz.webp",
+            "url": "https://media0.faz.net/image/99816398f812/w5904h3321x0y494/202612/c2f2c6d0-89eb-46de-890e-7e0beb897ffc/eine-bundestagsabgeordnete.webp",
             "source": "FAZ"
           }
         },
         {
-          "id": "p6",
-          "headline": "Mindestens 21 Tote bei Massenpanik vor Konzert in Kamerun",
-          "summary": "Vor einem Rap-Konzert des Musikers Tiakola in Kameruns Hauptstadt Yaoundé sind bei einer Massenpanik mindestens 21 Menschen getötet worden. Mehr als 30 weitere Personen wurden verletzt. Der Andrang vor dem Militärstadion überstieg die Kapazitäten deutlich.",
-          "perspectives": "Die BBC berichtet unter Berufung auf einen Regierungsminister, dass weit mehr Besucher als erlaubt erschienen seien und Organisatoren festgenommen wurden. Tagesschau, Guardian und New York Times betonen die Überfüllung und die engen Zugänge als Ursache der Katastrophe.",
+          "id": "p3",
+          "headline": "Putin entschuldigt sich für Rakete im finnischen Luftraum",
+          "summary": "Russlands Präsident Wladimir Putin hat sich bei seinem finnischen Amtskollegen Alexander Stubb für das Eindringen eines russischen Marschflugkörpers entschuldigt. Laut Putin handelte es sich bei dem Vorfall in der vergangenen Woche um eine technische Störung.",
+          "perspectives": "Tagesschau und Spiegel heben Putins Erklärung hervor, wonach ein technischer Fehler zum Eindringen des Flugkörpers führte. Das Handelsblatt betont zudem, dass Putin versicherte, sich der Schwere des Vorfalls im finnischen Luftraum bewusst zu sein.",
           "sources": [
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html"
+            },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
+              "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
             },
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94"
+            }
+          ],
+          "time": "2026-12-28T16:40:00+00:00",
+          "image": {
+            "url": "https://images.handelsblatt.com/3Kjat-iiQaDW/cover/900/506/0/0/108/107/0.5/0.5/finnische-luftwaffe-schiesst-mutmassliche-drohne-ab.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Politneuling Saičić wird neuer Präsident Serbiens",
+          "summary": "Nach der Wahl in Serbien übernimmt der Chemieprofessor Radomir Saičić das Präsidentenamt. Er kündigte an, sich strikt an die Verfassung zu halten und grenzt sich damit vom bisherigen Machtgefüge ab.",
+          "perspectives": "Die NZZ beschreibt Saičić als diplomatischen Neuling, dessen Hauptversprechen ein konsequenter Verfassungspatriotismus sei. Die FAZ hebt hervor, dass einige seiner Aussagen irritieren. Die New York Times stellt heraus, dass die neue Führung vor der unmittelbaren Aufgabe steht, sich zu Vorwürfen bezüglich eines mutmaßlichen russischen Angriffs auf eine serbische Fabrik zu verhalten.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/radomir-saii-gewinnt-praesidentenwahl-in-serbien-klar-201809181.html"
             },
             {
               "name": "New York Times",
               "country": "US",
-              "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+              "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
             },
             {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/international/ein-politischer-neuling-und-chemieprofessor-wird-praesident-serbiens-wer-ist-radomir-saicic-ld.10102131"
             }
           ],
-          "time": "2026-12-27T16:48:23+00:00",
+          "time": "2026-12-28T04:30:00+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1024",
-            "source": "Tagesschau"
+            "url": "https://media0.faz.net/image/3204e544847f/w7982h4490x0y39/202612/9c5c7e02-2415-47c5-8bf8-500814cf573f/ein-professor-als-praesident.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Bangladesch verweigert Ex-Regierungschefin Hasina Einreise",
+          "summary": "Die 2024 nach Indien geflohene frühere Premierministerin von Bangladesch, Sheikh Hasina, ist an der Grenze bei dem Versuch gescheitert, in ihr Heimatland zurückzukehren. Sie kündigte einen erneuten Versuch an.",
+          "perspectives": "Tagesschau und FAZ berichten übereinstimmend, dass Hasina die Einreise verwehrt wurde und sie im Januar einen zweiten Anlauf starten möchte. Die New York Times betont ergänzend, dass der Versuch ihrer Rückkehr an der Grenze von großem Aufsehen begleitet war.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/sheikh-hasina-scheitert-an-der-grenze-bangladesch-verweigert-rueckkehr-accg-201809200.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
+            }
+          ],
+          "time": "2026-12-28T09:24:21+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-mediumSquareAt3X.jpg",
+            "source": "New York Times"
           }
         }
       ]
@@ -216,76 +163,109 @@
       "items": [
         {
           "id": "w1",
-          "headline": "Industrie rechnet trotz Produktionsplus mit Stellenabbau",
-          "summary": "Laut einer Umfrage des Instituts der deutschen Wirtschaft rechnen Unternehmen aus immer mehr Branchen mit einer höheren Produktion. Dennoch plant ein Viertel der Industriebetriebe einen Abbau von Arbeitsplätzen. Ursachen sind hohe Energiekosten und Bürokratie.",
-          "perspectives": "Das Handelsblatt stellt den Optimismus der Unternehmen bezüglich der Produktion heraus. Tagesschau und Spiegel heben dagegen den drohenden Stellenabbau in der Industrie hervor.",
+          "headline": "Flugbegleiter lassen Lufthansa-Tarifkompromiss scheitern",
+          "summary": "Die Mitglieder der Kabinengewerkschaft UFO haben das mit der Lufthansa ausgehandelte Tarifpaket mehrheitlich abgelehnt. Damit drohen dem Konzern neue Tarifverhandlungen und mögliche Arbeitskämpfe.",
+          "perspectives": "Tagesschau und Spiegel nennen exakt die gleiche Abstimmungsquote, wonach nur gut ein Drittel der Gewerkschaftsmitglieder dem Kompromiss zustimmte. Die Tagesschau stellt die drohenden Verhandlungen und Arbeitskämpfe heraus, während der Spiegel berichtet, dass die Gewerkschaft nun weitere Optionen auslotet.",
           "sources": [
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/unternehmen/branchenausblick-unternehmen-gehen-optimistischer-in-das-neue-jahr/100267369.html"
+              "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-verbaende-hoffen-industrie-streicht-stellen-buerger-sorgen-sich-a-b9237b1a-6740-422e-ada4-9b596c0a27fa"
+              "url": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern-faz-200452404.html"
             }
           ],
-          "time": "2026-12-27T13:31:00+00:00",
+          "time": "2026-12-28T12:36:19+00:00",
           "image": {
-            "url": "https://images.tagesschau.de/image/fa52bc3a-4ea6-4cc4-8242-13cb81a78849/AAABorezFMM/AAABnSSvrFg/16x9-big/ebm-papst-112.jpg?width=1024",
+            "url": "https://images.tagesschau.de/image/0ab6bc2b-a7fb-4db6-ab95-c27380baa144/AAABorzUebk/AAABnSSvrFg/16x9-big/ufo-gewerkschaft-102.jpg?width=1024",
             "source": "Tagesschau"
           }
         },
         {
           "id": "w2",
-          "headline": "Krankenkassen üben scharfe Kritik an der Krankenhausreform",
-          "summary": "Die gesetzlichen Krankenkassen kritisieren die geplante Krankenhausreform als teuer und wirkungslos. Wegen zahlreicher Ausnahmeregelungen werde sich an der Versorgung der Patienten nichts verbessern. Auch eine geplante Sieben-Tage-Garantie für Facharzttermine halten die Kassen für unzureichend.",
-          "perspectives": "Der Spiegel zitiert die Krankenkassen mit der Einschätzung, die bisherige Umsetzung sei ein Trauerspiel. Die Zeit hebt hervor, dass sich laut Kassen genau nichts ändern werde. Die Tagesschau stellt die Kritik am Termin-Garantie-Plan in den Vordergrund.",
+          "headline": "Arbeitsagentur erwartet auch 2027 schwierigen Arbeitsmarkt",
+          "summary": "Die Bundesagentur für Arbeit rechnet für das Jahr 2027 mit rund drei Millionen Arbeitslosen und einer anhaltend schwierigen Lage. Hauptgründe sind der industrielle Stellenabbau und ein Mangel an Ausbildungsplätzen. Eine Umfrage zeigt zugleich sinkende Erwartungen bei den Unternehmensinvestitionen.",
+          "perspectives": "Die Tagesschau greift die Prognose von BA-Chefin Nahles mit drei Millionen Arbeitsuchenden auf und verweist auf die verhaltenen Ausbildungszahlen. Die FAZ legt den Schwerpunkt auf die Ergebnisse der Verbandsumfrage und bezeichnet die Erwartungen an Beschäftigung und Investitionen als verheerend.",
           "sources": [
             {
-              "name": "Spiegel",
+              "name": "FAZ",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/deutschland/2026-12/krankenhausreform-gkv-spitzenverband-laender-ausnahmen"
+              "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-wirtschaft-2027-investitionen-koennten-noch-weiter-sinken-201809432.html"
             },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
+              "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
             }
           ],
-          "time": "2026-12-27T09:13:39+00:00",
+          "time": "2026-12-28T10:09:19+00:00",
           "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/7c5a0961-bd7e-4e4c-b607-71a9ab6f82c5_w520_r2.08_fpx66.67_fpy50.jpg",
-            "source": "Spiegel"
+            "url": "https://media0.faz.net/image/ea6c5535f53e/w6000h3375x0y313/202612/9f46da1f-b7e1-48dd-abe0-cd0fdea47175/am-laufenden-band.webp",
+            "source": "FAZ"
           }
         },
         {
           "id": "w3",
-          "headline": "Klimaschäden kosten Deutschland in diesem Jahr 20 Milliarden Euro",
-          "summary": "Hitze, Dürre, Waldbrände und Niedrigwasser haben in Deutschland in diesem Jahr so hohe Kosten verursacht wie noch nie. Nach Berechnungen des Handelsblatt Research Institute belaufen sich die Schäden für Umwelt, Gesundheit und Wirtschaft auf 20 Milliarden Euro.",
-          "perspectives": "Bisher nur von Handelsblatt berichtet.",
+          "headline": "Singapur leitet Verfahren im Nvidia-Chipstreit ein",
+          "summary": "Die Justiz in Singapur geht gerichtlich gegen die Firma Megaspeed wegen der mutmaßlichen illegalen Weiterleitung von Nvidia-Chips nach China vor. Parallel kündigte US-Präsident Trump an, ein Gesetz zur Verschärfung von Chipexportkontrollen ohne seine Unterschrift passieren zu lassen.",
+          "perspectives": "Die New York Times hebt den internationalen Druck auf den Stadtstaat Singapur hervor, der nicht als Durchgangsstation für gesperrte US-Technologie dienen soll. Die Tagesschau betont Trumps Entscheidung, das Gesetz zur Exportbeschränkung von KI-Chips weder zu unterzeichnen noch per Veto zu blockieren.",
           "sources": [
             {
-              "name": "Handelsblatt",
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+            },
+            {
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/pro/die-lex-nvidia-eroeffnet-im-konflikt-zwischen-den-usa-und-china-eine-neue-front-ld.10102703"
+            },
+            {
+              "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/unternehmen/energie/klima-klimawandel-kostet-deutschland-in-diesem-jahr-20-milliarden-euro/100271028.html"
+              "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
             }
           ],
-          "time": "2026-12-28T03:00:00+00:00",
+          "time": "2026-12-28T04:44:17+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/yFZAdwCgqotZ/cover/900/506/0/0/314/313/0.5/0.5/koeln.jpg",
-            "source": "Handelsblatt"
+            "url": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-mediumSquareAt3X.jpg",
+            "source": "New York Times"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "Deutsche Bahn schwört Kunden auf zwei Jahre Baustellen ein",
+          "summary": "Reisende der Deutschen Bahn müssen sich auch in den kommenden zwei Jahren auf Verspätungen und Ausfälle einstellen. Der Konzern begründet die anhaltenden Einschränkungen mit umfangreichen Sanierungsarbeiten am Schienennetz.",
+          "perspectives": "FAZ, Spiegel und Tagesschau berichten übereinstimmend von einer bevorstehenden zweijährigen Geduldsprobe für Fahrgäste. Während FAZ und Spiegel die negativen Auswirkungen auf die Pünktlichkeit in den Vordergrund rücken, verweist die Tagesschau zusätzlich auf das Lob der Konzernführung für bisher erreichte Baufortschritte.",
+          "sources": [
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-bahn-mehr-als-20-milliarden-euro-fliessen-in-das-schienennetz-201809561.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/bahnfahren-bleibt-auch-2027-eine-geduldsprobe-a-35e1bb35-6f10-47fd-805f-0c849d7822b9"
+            }
+          ],
+          "time": "2026-12-28T06:46:00+00:00",
+          "image": {
+            "url": "https://media0.faz.net/image/d1f79baf8292/w7458h4195x309y930/202611/218d780b-fa6a-4fa6-b09a-b18392c42603/arbeiten-am-gleis-fuer-2027.webp",
+            "source": "FAZ"
           }
         }
       ]
@@ -294,203 +274,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/inland/deutsche-ruestungsexporte-2026-bundesregierung-uebertrifft-rekord-um-55-prozent-accg-201808428.html",
-      "time": "2026-12-28T03:47:14+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/96730c9b526d/w3000h1687x0y125/202504/43601.0.945827497/kampfpanzer-der-bundeswehr-vom.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Rentenreform: Chef der Rentenkommission warnt vor Scheitern der Reformpläne",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/deutschland/2026-12/rentenreform-schwarz-rote-koalition-frank-juergen-weise-alterssicherungskommission",
-      "time": "2026-12-28T00:56:43+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/deutschland/2026-12/rentenreform-schwarz-rote-koalition-frank-juergen-weise-alterssicherungskommission-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Ukraine-Krieg: Russland will an Neujahrs-Waffenruhe festhalten",
+      "headline": "Immobilienmarkt: Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russland-will-an-neujahrs-waffenruhe-festhalten/100280487.html",
-      "time": "2026-12-28T01:31:35+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/immobilienmarkt-trotz-hoher-zinsen-wohnungskauf-vielerorts-guenstiger/100280743.html",
+      "time": "2026-12-29T04:00:34+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/5fV2zUwu64vi/cover/900/506/0/0/106/105/0.5/0.5/winter-in-kiew-archivbild.jpg"
+      "image": "https://images.handelsblatt.com/rsxTc0hpch9U/cover/900/506/0/0/107/106/0.5/0.5/immobilienmarkt-hamburg.jpg"
     },
     {
       "section": "politik",
-      "headline": "Ukraine-Krieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
-      "source": "Spiegel",
+      "headline": "Versorgung: Praxistest für das Sparpaket - Werden Termine knapper?",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca",
-      "time": "2026-12-27T15:40:00+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/versorgung-praxistest-fuer-das-sparpaket-werden-termine-knapper/100280745.html",
+      "time": "2026-12-29T04:00:20+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/df5c334e-2b8e-4bf5-8e10-04ff6b461028_w520_r2.08_fpx60.67_fpy54.99.jpg"
+      "image": "https://images.handelsblatt.com/UguvPOB6buNW/cover/900/506/0/0/107/106/0.5/0.5/arztpraxis.jpg"
     },
     {
       "section": "politik",
-      "headline": "US-Präsident: Donald Trump will Überweisungen nach Somalia per Dekret verbieten",
-      "source": "Zeit",
+      "headline": "Orte der Begegnung: Bier und Gemeinschaft – Grüne werben für Kneipenhilfe",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier",
-      "time": "2026-12-27T19:59:37+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/orte-der-begegnung-bier-und-gemeinschaft-gruene-werben-fuer-kneipenhilfe/100280738.html",
+      "time": "2026-12-29T03:55:05+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/usa-donald-trump-somalia-somalier-bild/wide__820x461"
+      "image": "https://images.handelsblatt.com/46HiY1RifVuP/cover/900/506/0/0/107/106/0.5/0.5/gruenen-co-fraktionschefin-droege.jpg"
     },
     {
       "section": "politik",
-      "headline": "Mosambik: 34 Christen von Islamisten enthauptet",
-      "source": "Spiegel",
+      "headline": "Lesbische Elternpaare: Zwei Mütter ab Geburt? – Hubig schlägt begrenzte Reform vor",
+      "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/mosambik-34-menschen-von-islamisten-enthauptet-a-79ac866a-e756-498f-90fb-dfe35602bc39",
-      "time": "2026-12-27T19:52:00+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/lesbische-elternpaare-zwei-muetter-ab-geburt-hubig-schlaegt-begrenzte-reform-vor/100280736.html",
+      "time": "2026-12-29T03:40:05+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/ac576598-2fbc-46d2-abfb-9f398f926b60_w520_r2.08_fpx59.6_fpy50.jpg"
+      "image": "https://images.handelsblatt.com/KqsntqIKkSPl/cover/900/506/0/0/107/106/0.5/0.5/mutter-mit-baby-unterwegs.jpg"
     },
     {
       "section": "politik",
-      "headline": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-      "time": "2026-12-27T19:34:21+00:00",
+      "headline": "At least three killed as powerful storm batters US east coast",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+      "time": "2026-12-29T03:38:53+00:00",
       "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-sudan-ethiopia-0-kqfp/27int-sudan-ethiopia-0-kqfp-mediumSquareAt3X.jpg"
+      "image": "https://i.guim.co.uk/img/media/a309ea23e09424b288107208ad143152f8b154fe/270_0_2700_2160/master/2700.jpg?width=700&quality=85&auto=format&fit=max&s=6770d5c446d40abcd4ea78c892e168f8"
     },
     {
       "section": "politik",
-      "headline": "„Konstruktives Engagement“: OSZE einigt sich in letzter Minute auf Vorsitz",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/politik/ausland/osze-einigung-diese-vier-laender-uebernehmen-den-vorsitz-accg-201808142.html",
-      "time": "2026-12-27T18:46:21+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/8bd5d6e38156/w5500h3094x0y524/202612/24c5c570-434c-40c4-9052-a8b331cca7b6/der-osze-vorsitzende-ignazio.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+      "headline": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
       "source": "Tagesschau",
       "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
-      "time": "2026-12-27T18:14:03+00:00",
+      "url": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+      "time": "2026-12-29T03:12:51+00:00",
       "opinion": false,
-      "image": "https://images.tagesschau.de/image/5ff340e4-c77e-4827-ae0f-e333f7d03157/AAABori1qnM/AAABnSSvrFg/16x9-big/proteste-israel-198.jpg?width=1024"
+      "image": "https://images.tagesschau.de/image/bbacbaa5-28c0-4a7d-b213-0ac35a688b15/AAABor-7Txg/AAABnSSvrFg/16x9-big/sudan-fluechtlinge-118.jpg?width=1024"
     },
     {
       "section": "politik",
-      "headline": "Krieg gegen den Iran: US-Luftwaffe war wohl nicht ausreichend auf Irankrieg vorbereitet",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/us-luftwaffe-iran-bericht-krieg-munition-personalmangel",
-      "time": "2026-12-27T23:34:29+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/us-luftwaffe-iran-internen-bericht-krieg-vorbereitung-foto-1/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "Planning for united Ireland to be stepped up, says deputy Irish PM",
-      "source": "Financial Times",
-      "country": "UK",
-      "url": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1",
-      "time": "2026-12-27T17:41:45+00:00",
-      "opinion": false,
-      "image": null
-    },
-    {
-      "section": "politik",
-      "headline": "Irankrieg: Iran will nukleare Aktivitäten »stärker als zuvor« fortsetzen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
-      "time": "2026-12-27T15:46:51+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/iran-mohammed-eslami-atomenergie-bild/wide__820x461"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Fresenius SE: Etappensieg für Ex-Chef im Streit um Boni",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/streit-um-verguetungen-fresenius-muss-wohl-bonus-an-frueheren-chef-zahlen-accg-201807389.html",
-      "time": "2026-12-27T15:30:32+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/086146eedacf/w3543h1993x0y185/202102/43600.0.61745976/als-er-den-medizinkonzern-noch.webp"
-    },
-    {
-      "section": "politik",
-      "headline": "Sheikh Hasina mobilisiert Bangladesh: Grenzübertritt oder Bluff?",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/international/sheikh-hasina-vor-der-heimkehr-bluff-oder-neuer-politischer-aufbruch-ld.10101987",
-      "time": "2026-12-27T15:07:21+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/27/d64a3dc6-e408-4847-a2eb-6405adb4c328.jpg?width=900&height=900&fit=bounds"
-    },
-    {
-      "section": "politik",
-      "headline": "Immobilien: „Warum Mieten für Wohlhabende deckeln?“ – Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
+      "headline": "Energie: Batteriespeicher können neue Gaskraftwerke nur schwer ersetzen",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/immobilien-vonovia-chef-will-mieten-staerker-ans-einkommen-koppeln/100280436.html",
-      "time": "2026-12-27T14:50:54+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/energie-batteriespeicher-koennen-neue-gaskraftwerke-nur-schwer-ersetzen/100279348.html",
+      "time": "2026-12-29T03:00:32+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/dHRcoXeV0wku/cover/900/506/0/0/379/246/0.5/0.5/hauptversammlung-des-wohnungsunternehmens-vonovia-nur-far-redaktionelle-zwecke-editorial-use.jpg"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Fusion in Tabakindustrie: Übernahme-Poker um Imperial Brands in der Verlängerung",
-      "source": "FAZ",
-      "country": "DE",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/uebernahme-von-imperial-brands-altria-und-japan-tobacco-verlaengern-frist-bis-15-januar-accg-201807340.html",
-      "time": "2026-12-27T13:52:34+00:00",
-      "opinion": false,
-      "image": "https://media0.faz.net/image/d198fe52ea2a/w4000h2250x0y0/202611/b43a9cac-5fb7-49d0-866c-986f424027e3/winston-zigaretten-wie-sie.webp"
-    },
-    {
-      "section": "wirtschaft",
-      "headline": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
-      "time": "2026-12-27T13:24:53+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/whLjtmniy2b-/cover/900/506/0/0/107/106/0.5/0.5/coinbase.jpeg"
+      "image": "https://images.handelsblatt.com/j4GOkeOOwpTf/cover/900/506/0/0/722/297/0.5/0.5/15.06.2026-rheinland-pfalz-worms-container-mit-batteriespeichern-stehen-auf-einem-eingezaeunten-un.jpg"
     },
     {
       "section": "politik",
-      "headline": "AfD: Die Grünen bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+      "headline": "Ausbildung: Wohnheimbau für Azubis soll Ausbildungsmarkt stabilisieren",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/ausbildung-wohnheimbau-fuer-azubis-soll-ausbildungsmarkt-stabilisieren/100280727.html",
+      "time": "2026-12-29T03:00:10+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/s7vPzHAg2mfT/cover/900/506/0/0/107/106/0.5/0.5/andrea-nahles.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Israels Armee: Israel treibt Nutzung autonomer Kampfeinheiten voran",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/israel-armee-robotik-autonome-waffensysteme-ejal-zamir-dan-goldfus",
+      "time": "2026-12-29T02:33:58+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/ausland/2026-12/israel-armee-robotik-autonome-waffensysteme-ejal-zamir-dan-goldfus-foto-1/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Verena Hubertz: Bauministerin Hubertz doch nicht prinzipiell gegen Vergesellschaftung",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/verena-hubertz-spd-vergesellschaftung-investitionsschutzgesetz-wohnungskonzerne",
+      "time": "2026-12-29T00:01:10+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/bundestag-bild/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Extremismus: Deutsche Islamisten wurden aus Syrien in irakische Gefängnisse verlegt",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/islamisten-syrien-irak-gefaengnisse-bka",
+      "time": "2026-12-29T00:00:31+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/ausland/2026-12/syrien-is-niederlage-bild/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/politik/deutschland/afd-die-gruenen-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556",
-      "time": "2026-12-27T12:56:00+00:00",
+      "url": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3",
+      "time": "2026-12-28T23:19:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/a6bfb8ca-eec2-411c-806c-09b30e124ad8_w520_r2.08_fpx46.54_fpy51.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/606923f1-02f9-44ca-823b-535fb7d82a53_w520_r2.08_fpx47.23_fpy54.98.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Hauseinsturz in Leverkusen: Der Ersthelfer sagt: »Ich hörte noch Geräusche unter meinen Füßen«",
+      "source": "Zeit",
+      "country": "DE",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/leverkusen-hauseinsturz-feuerwehr-polizei",
+      "time": "2026-12-28T19:50:18+00:00",
+      "opinion": false,
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/leverkusen-hauseinsturz-feuerwehr-polizei-bild-2/wide__820x461"
+    },
+    {
+      "section": "politik",
+      "headline": "Libyen: Khalifa Haftar lässt Sohn Saddam als neuen Oberbefehlshaber im Osten des Landes vereidigen",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/ausland/libyen-khalifa-haftar-laesst-sohn-saddam-als-neuen-oberbefehlshaber-im-osten-des-landes-vereidigen-a-93cf89fa-2ba5-471f-b66c-9800eeb1cc29",
+      "time": "2026-12-28T18:53:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/d0ffe3e1-6da6-4cf7-ac6a-dc2735ebe0a4_w520_r2.08_fpx49.32_fpy50.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Elektroautos: Hohe Nachfrage 2026 lässt Neuwagen deutlich teurer werden",
-      "source": "Spiegel",
+      "headline": "Textildiscounter in der Krise: Warum die Billigstrategie von KiK an ihre Grenzen stößt",
+      "source": "FAZ",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667",
-      "time": "2026-12-27T12:22:00+00:00",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kik-schliesst-filialen-warum-die-billigstrategie-an-ihre-grenzen-stoesst-201771119.html",
+      "time": "2026-12-28T18:18:52+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/bb67b0d9-7149-48f8-8f6a-18522603f244_w520_r2.08_fpx63.33_fpy45.jpg"
+      "image": "https://media0.faz.net/image/95fce9e1a35b/w4750h2672x140y580/202612/0f562ec1-c140-4156-838b-74f6c74e8776/mit-niedrigen-preisen-ist-kik.webp"
     },
     {
-      "section": "wirtschaft",
-      "headline": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
+      "section": "politik",
+      "headline": "Kommission soll sich mit Krawallen in Israel befassen",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+      "time": "2026-12-28T17:22:16+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/acb9dbcc-4f39-459e-92d2-2f9ce69b4a41/AAABor2snD0/AAABnSSvrFg/16x9-big/proteste-israel-200.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Michael Kretschmer will wieder Gas und Öl aus Russland beziehen",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb",
-      "time": "2026-12-27T08:30:00+00:00",
+      "url": "https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen-a-150089f2-f5be-40ee-a33a-1294fbe9d769",
+      "time": "2026-12-28T17:14:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/ccee812c-b963-4e44-b51b-fe2236669147_w520_r2.08_fpx33.26_fpy49.98.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/beb3c06e-e359-4f4f-ad57-8f4ee3f19c9d_w520_r2.08_fpx58.01_fpy46.99.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Gründer: Bund verdoppelt Förderobergrenze für Start-up-Investoren",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/gruender-bund-verdoppelt-foerderobergrenze-fuer-start-up-investoren/100280686.html",
+      "time": "2026-12-28T16:16:28+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/my8MvWF8dQO-/cover/900/506/0/0/92/761/0.5/0.5/archiv-17.12.2026-berlin-katherina-reiche-cdu-bundesministerin-fuer-wirtschaft-und-energie-au.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Hilfen für Arme: Sozialverbände kritisieren Nullrunden bei der Grundsicherung",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/hilfen-fuer-arme-sozialverbaende-kritisieren-nullrunden-bei-der-grundsicherung/100280645.html",
+      "time": "2026-12-28T15:05:09+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/qfUaPSN1s9db/cover/900/506/0/0/111/110/0.5/0.5/jobcenter-bundesagentur-fuer-arbeit.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Rüstung: Exporte übersteigen Wert von 20 Milliarden Euro – neuer Rekord",
+      "source": "Spiegel",
+      "country": "DE",
+      "url": "https://www.spiegel.de/politik/deutschland/deutsche-ruestungsexporte-uebersteigen-wert-von-20-milliarden-euro-neuer-rekord-a-0ed4a5b6-2a98-469c-b21b-5645d2fc5e4b",
+      "time": "2026-12-28T07:58:00+00:00",
+      "opinion": false,
+      "image": "https://cdn.prod.www.spiegel.de/images/6cc5e6ca-d9bc-43de-9705-bc31831e3d9a_w520_r2.08_fpx38_fpy54.98.jpg"
     }
   ]
 }
