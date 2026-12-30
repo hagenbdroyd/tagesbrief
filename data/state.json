@@ -1,67 +1,7 @@
 {
-  "updatedAt": "2026-12-29T07:12:31+01:00",
-  "morningPush": "2026-12-29",
+  "updatedAt": "2026-12-30T07:12:28+01:00",
+  "morningPush": "2026-12-30",
   "breaking": [
-    {
-      "id": "e2026122717120",
-      "time": "2026-12-27T15:37:15+00:00",
-      "pushedAt": "2026-12-27T17:12:28+01:00",
-      "headline": "Mehr als 20 Tote bei Massenpanik vor Konzert in Kamerun",
-      "summary": "Bei einer Massenpanik vor einem Rap-Konzert in Kameruns Hauptstadt sind mindestens 20 Menschen getötet worden. Der Andrang am Einlass des Stadions war von den Veranstaltern unterschätzt worden.",
-      "reason": "Schweres Unglück mit vielen Toten.",
-      "sources": [
-        {
-          "name": "Tagesschau",
-          "country": "DE",
-          "url": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
-        },
-        {
-          "name": "BBC",
-          "country": "UK",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
-        }
-      ],
-      "image": {
-        "url": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1024",
-        "source": "Tagesschau"
-      },
-      "model": "gemini-3.6-flash"
-    },
-    {
-      "id": "e2026122722270",
-      "time": "2026-12-27T21:09:46+00:00",
-      "pushedAt": "2026-12-27T22:27:47+01:00",
-      "headline": "Machtwechsel in Serbien: Oppositionskandidat Saičić gewinnt Wahl",
-      "summary": "Der Chemieprofessor Radomir Saičić von der Studentenbewegung hat laut ersten Prognosen die Präsidentenwahl in Serbien mit über 80 Prozent der Stimmen gewonnen. Er wird damit Nachfolger von Aleksandar Vučić.",
-      "reason": "Machtwechsel bzw. Sturz/Ablösung der bisherigen Führung in einem wichtigen Staat nach einer Wahl.",
-      "sources": [
-        {
-          "name": "Spiegel",
-          "country": "DE",
-          "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5"
-        },
-        {
-          "name": "NZZ",
-          "country": "CH",
-          "url": "https://www.nzz.ch/international/saicic-entscheidet-laut-einer-prognose-die-praesidentenwahl-in-serbien-klar-fuer-sich-ld.10102336"
-        },
-        {
-          "name": "Tagesschau",
-          "country": "DE",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
-        },
-        {
-          "name": "Zeit",
-          "country": "DE",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/serbien-praesident-wahl-saicic-studentenbewegung"
-        }
-      ],
-      "image": {
-        "url": "https://cdn.prod.www.spiegel.de/images/4b95bd74-8e25-4eaa-a86c-74a82b72e5a6_w520_r2.08_fpx34.67_fpy50.jpg",
-        "source": "Spiegel"
-      },
-      "model": "gemini-3.6-flash"
-    },
     {
       "id": "e2026122808270",
       "time": "2026-12-28T07:17:53+00:00",
