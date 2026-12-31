@@ -1,36 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:12:28+01:00",
-  "morningPush": "2026-12-30",
-  "breaking": [
-    {
-      "id": "e2026122808270",
-      "time": "2026-12-28T07:17:53+00:00",
-      "pushedAt": "2026-12-28T08:27:29+01:00",
-      "headline": "US-Militärschlag gegen Kuba: Trump meldet Zerstörung von Anlagen",
-      "summary": "Die USA haben nach Angaben von US-Präsident Donald Trump einen Präzisionsangriff auf eine Militäranlage sowie eine Marinewerft im Hafen von Havanna durchgeführt.",
-      "reason": "Ein Militärschlag der USA gegen ein Land wie Kuba stellt ein neues, überraschendes und folgenreiches historisches Ereignis dar.",
-      "sources": [
-        {
-          "name": "NZZ",
-          "country": "CH",
-          "url": "https://www.nzz.ch/international/moegliche-militaeroperation-gegen-kuba-marco-rubio-hat-erst-plaene-vorbereitet-jetzt-mahnt-er-zur-vorsicht-ld.10101785"
-        },
-        {
-          "name": "Spiegel",
-          "country": "DE",
-          "url": "https://www.spiegel.de/ausland/donald-trump-verkuendet-angriff-auf-kuba-zerstoerung-von-militaereinrichtungen-in-havanna-a-414461d5-238e-4c4c-ac33-1651d8a139c1"
-        },
-        {
-          "name": "Zeit",
-          "country": "DE",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/us-militaer-hat-laut-donald-trump-kuba-angegriffen"
-        }
-      ],
-      "image": {
-        "url": "https://img-msp-prod.nzz.ch/2026/12/26/e3c216df-c45e-4287-87b4-064d5b812b8d.jpg?width=900&height=900&fit=bounds",
-        "source": "NZZ"
-      },
-      "model": "gemini-3.6-flash"
-    }
-  ]
+  "updatedAt": "2026-12-31T07:12:24+01:00",
+  "morningPush": "2026-12-31",
+  "breaking": []
 }
