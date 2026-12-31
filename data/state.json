@@ -1,5 +1,31 @@
 {
-  "updatedAt": "2026-12-31T07:12:24+01:00",
+  "updatedAt": "2026-12-31T09:12:47+01:00",
   "morningPush": "2026-12-31",
-  "breaking": []
+  "breaking": [
+    {
+      "id": "e2026123109120",
+      "time": "2026-12-31T06:57:46+00:00",
+      "pushedAt": "2026-12-31T09:12:47+01:00",
+      "headline": "Mindestens 23 Tote bei schwerem Busunglück in der Türkei",
+      "summary": "Ein Reisebus auf dem Weg nach Georgien ist auf glatter Straße im Osten der Türkei verunglückt und rund 50 Meter tief abgestürzt. Dabei kamen mindestens 23 Menschen ums Leben.",
+      "reason": "Schweres Unglück mit vielen Toten (Katastrophen-Regel).",
+      "sources": [
+        {
+          "name": "Tagesschau",
+          "country": "DE",
+          "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
+        },
+        {
+          "name": "Guardian",
+          "country": "UK",
+          "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+        }
+      ],
+      "image": {
+        "url": "https://images.tagesschau.de/image/4ade4c75-0e40-4526-8035-89eaadd16e4d/AAABossLuvQ/AAABnSSvrFg/16x9-big/bus-unglueck-tuerkei-102.jpg?width=1024",
+        "source": "Tagesschau"
+      },
+      "model": "gemini-3.6-flash"
+    }
+  ]
 }
