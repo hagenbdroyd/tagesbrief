@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:12:47+01:00",
+  "updatedAt": "2026-12-31T10:27:44+01:00",
   "morningPush": "2026-12-31",
   "breaking": [
     {
@@ -26,6 +26,31 @@
         "source": "Tagesschau"
       },
       "model": "gemini-3.6-flash"
+    },
+    {
+      "id": "e2026123110270",
+      "time": "2026-12-31T09:06:05+00:00",
+      "pushedAt": "2026-12-31T10:27:44+01:00",
+      "headline": "Rund 60 Menschen nach Lawinenabgang in Kaschmir befürchtet tot",
+      "summary": "Nach einem Lawinenabgang ist im indischen Teil Kaschmirs ein Dorf verschüttet worden. Behörden befürchten rund 60 Todesopfer, während Rettungsteams das Gebiet zu erreichen versuchen.",
+      "reason": "Katastrophe mit vielen Toten nach den Eilmeldungs-Regeln.",
+      "sources": [
+        {
+          "name": "Guardian",
+          "country": "UK",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+        },
+        {
+          "name": "BBC",
+          "country": "UK",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"
+        }
+      ],
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/4344a6fc0e789d7733731c3d00083cb81edab44a/197_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=33545fe07b20f5b321b54b3bb78cace2",
+        "source": "Guardian"
+      },
+      "model": "gemini-3.7-flash"
     }
   ]
 }
