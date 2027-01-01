@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:27:44+01:00",
+  "updatedAt": "2027-01-01T01:42:24+01:00",
   "morningPush": "2026-12-31",
   "breaking": [
     {
@@ -51,6 +51,41 @@
         "source": "Guardian"
       },
       "model": "gemini-3.7-flash"
+    },
+    {
+      "id": "e2027010101420",
+      "time": "2026-12-31T23:20:27+00:00",
+      "pushedAt": "2027-01-01T01:42:24+01:00",
+      "headline": "Trump erhöht US-Zölle auf kanadische Autos auf 35 Prozent",
+      "summary": "US-Präsident Donald Trump hat die Zölle auf Pkw und Autoteile aus Kanada von 25 auf 35 Prozent angehoben. Der Schritt lässt Befürchtungen vor einer erneuten Eskalation im Handelskonflikt in Nordamerika laut werden.",
+      "reason": "Neues Dekret des US-Präsidenten zu überraschenden Zöllen.",
+      "sources": [
+        {
+          "name": "New York Times",
+          "country": "US",
+          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+        },
+        {
+          "name": "BBC",
+          "country": "UK",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+        },
+        {
+          "name": "Financial Times",
+          "country": "UK",
+          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+        },
+        {
+          "name": "Guardian",
+          "country": "UK",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        }
+      ],
+      "image": {
+        "url": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+        "source": "New York Times"
+      },
+      "model": "gemini-3.6-flash"
     }
   ]
 }
