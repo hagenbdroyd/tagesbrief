@@ -1,9 +1,9 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T05:11:30+01:00",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:11:31+01:00",
   "notice": null,
-  "aiModel": "gemini-3.6-flash",
-  "push": "Größter Gefangenenaustausch im Ukraine-Krieg mit über 3.400 Soldaten vollzogen",
+  "aiModel": "gemini-3.8-flash",
+  "push": "USA und Israel fliegen schwere Luftangriffe auf den Iran – Teheran schlägt zurück",
   "breaking": [],
   "sections": [
     {
@@ -12,157 +12,175 @@
       "items": [
         {
           "id": "p1",
-          "headline": "Größter Gefangenenaustausch im Ukraine-Krieg abgeschlossen",
-          "summary": "Russland und die Ukraine haben mehr als 3.400 gefangene Soldaten ausgetauscht. Trotz einer vereinbarten 48-stündigen Waffenruhe über den Jahreswechsel werfen sich beide Seiten Verstöße vor. Laut Kiew seien bei russischen Angriffen drei Menschen getötet worden.",
-          "perspectives": "Tagesschau berichtet über den Abschluss des bisher größten Austauschprogramms mit mehr als 3.400 Freigelassenen, während Handelsblatt allgemein den Gefangenenaustausch meldet. BBC verweist darauf, dass die Feuerpause trotz gegenseitiger Vorwürfe weitgehend halte, während Spiegel über Kyjiws Vorwürfe massiver russischer Verstöße berichtet.",
+          "headline": "USA und Israel fliegen schwere Angriffe auf den Iran",
+          "summary": "Die USA und Israel haben Ziele im gesamten Iran angegriffen. Donald Trump hält eine Tötung des obersten Führers Modschtaba Chamenei für möglich, während Teheran mit Raketen auf Israel reagiert.",
+          "perspectives": "Während die Tagesschau lediglich von Angriffen auf iranische Großstädte und Reaktionen berichtet, melden der Guardian und das Handelsblatt, dass die Attacken gezielt Irans oberstem Führer gegolten hätten. Die Zeit zitiert Trump mit der Aussage, die Wahrscheinlichkeit für Chameneis Tod liege bei 50 Prozent, während das Handelsblatt Trumps Angaben als vage einstuft. Der Guardian erwähnt zudem als einziges dieser Medien den US-Einsatz der gelenkten Großbombe GBU-43.",
           "sources": [
             {
-              "name": "BBC",
+              "name": "Guardian",
               "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
             },
             {
-              "name": "Spiegel",
+              "name": "Zeit",
               "country": "DE",
-              "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03"
+              "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kiew-und-moskau-tauschen-gefangene-aus-waffenruhe-in-kraft/100281194.html"
+              "url": "https://www.handelsblatt.com/politik/international/iran-krieg-trump-haelt-tod-von-irans-oberstem-fuehrer-fuer-moeglich/100281434.html"
             },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+              "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
             }
           ],
-          "time": "2026-12-31T11:11:31+00:00",
+          "time": "2027-01-02T01:58:28+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-            "source": "BBC"
+            "url": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada",
+            "source": "Guardian"
           }
         },
         {
           "id": "p2",
-          "headline": "USA erhöhen Zölle auf kanadische Autos auf 35 Prozent",
-          "summary": "US-Präsident Donald Trump hat die Importzölle auf kanadische Pkw und Autoteile auf 35 Prozent angehoben. Der Schritt eskaliert den Handelskonflikt in Nordamerika erneut. Kanada reagierte mit scharfer Kritik und warnt vor wirtschaftlichen Folgen für die gesamte Automobilbranche.",
-          "perspectives": "Während die Zeit betont, dass die Zölle niedriger ausfallen als Trumps ursprüngliche Zolldrohung, und die Financial Times auf die Kritik aus Kanada verweist, hebt die BBC Expertenwarnungen vor Störungen des Automobilsektors hervor und die New York Times warnt vor einer Gegeneskalation.",
+          "headline": "US-Geheimdienstberichte zu Kubas Drohnenprogramm nach Angriffen",
+          "summary": "Nach US-Militärschlägen gegen Kuba haben Washingtons Geheimdienste Angaben zu Havannas Drohnenprogramm dargelegt. Die USA bereiten laut Medienberichten eine mögliche zweite Angriffswelle vor.",
+          "perspectives": "Laut der Financial Times beschreiben US-Geheimdienstchefs Kubas Drohnenentwicklung als teilweise defensiv und weisen darauf hin, dass moderne Komponenten fehlten. Die Zeit hebt hervor, dass Russland und China beim Aufbau geholfen haben sollen, während der US-Bericht keine unmittelbare Bedrohung nenne. Der Spiegel verweist unter Berufung auf das Wall Street Journal zudem darauf, dass die USA offensive Militärausrüstung für Folgeschläge in Stellung bringen.",
           "sources": [
             {
-              "name": "BBC",
-              "country": "UK",
-              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5"
             },
             {
               "name": "Financial Times",
               "country": "UK",
-              "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
-            },
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+              "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1"
             },
             {
               "name": "Zeit",
               "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt"
+              "url": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste"
             }
           ],
-          "time": "2027-01-01T00:59:00+00:00",
+          "time": "2027-01-01T19:14:06+00:00",
           "image": {
-            "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-            "source": "BBC"
+            "url": "https://cdn.prod.www.spiegel.de/images/8bc1dd59-9fc2-440c-9991-b681fcb3751c_w520_r2.08_fpx66.67_fpy50.jpg",
+            "source": "Spiegel"
           }
         },
         {
           "id": "p3",
-          "headline": "USA erwägen neue Militärschläge gegen den Iran",
-          "summary": "Berichten zufolge berät US-Präsident Trump über neue Angriffe auf iranische Ziele, woraufhin die Ölpreise stark stiegen. Trump selbst erklärte kurz darauf, es sei unmittelbar nichts geplant.",
-          "perspectives": "Guardian und Financial Times heben den deutlichen Anstieg der Ölpreise nach den Berichten über Trumps Beratungen hervor. Financial Times und FAZ betonen Trumps Aussage, dass keine Angriffe unmittelbar bevorstehen.",
+          "headline": "Ukraine: Neujahrs-Feuerpause endet nach russischen Angriffen",
+          "summary": "Nach dem Auslaufen einer kurzen Neujahrs-Waffenruhe hat die Ukraine erneut Raketenalarm ausgelöst. Trotz der vereinbarten Feuerpause kamen laut Kiewer Angaben sechs Zivilisten bei russischen Angriffen ums Leben.",
+          "perspectives": "Das Handelsblatt, der Spiegel und die Tagesschau berichten übereinstimmend über sechs getötete Zivilisten während der Waffenruhe. Der Spiegel konkretisiert, dass unter den Opfern in Charkiw ein Kind gewesen sei, während es in der Hauptstadt Kyjiw ruhig geblieben sei. Das Handelsblatt berichtet von tausenden russischen Angriffen, während der Spiegel spezifisch von tausenden Drohnenangriffen vor dem Ende der Pause spricht.",
           "sources": [
             {
-              "name": "FAZ",
+              "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html"
-            },
-            {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
-            },
-            {
-              "name": "Guardian",
-              "country": "UK",
-              "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
-            }
-          ],
-          "time": "2026-12-31T17:05:15+00:00",
-          "image": {
-            "url": "https://media0.faz.net/image/620af9c86ca1/w5838h3284x0y304/202701/54eb902d-c4f9-49da-9ae8-7c33f07ffc7b/soldaten-der-libanesischen.webp",
-            "source": "FAZ"
-          }
-        },
-        {
-          "id": "p4",
-          "headline": "CIA-Bericht stellt Trumps Begründung für Kuba-Angriff infrage",
-          "summary": "Nach Berichten von US-Medien widerspricht ein interner CIA-Bericht der Darstellung von US-Präsident Trump zum Angriff auf Kuba. Trump hatte die Militärschläge mit einer direkten Bedrohung durch kubanische Drohnen begründet. Laut der Geheimdienstanalyse besaß Havanna jedoch keine Drohnen mit entsprechender Reichweite.",
-          "perspectives": "Tagesschau und Zeit heben hervor, dass die CIA-Analyse Trumps Argumentation widerlege, wobei die Zeit konkret betont, dass die Drohnen die USA nicht erreichen könnten. NZZ verweist darauf, dass Fachleute die Bedrohung bezweifeln, Washington jedoch von einer Gefährdung von Tankern ausging.",
-          "sources": [
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
-            },
-            {
-              "name": "Zeit",
-              "country": "DE",
-              "url": "https://www.zeit.de/politik/ausland/2026-12/cia-kuba-drohnenprogramm-donald-trump-usa-gxe"
-            },
-            {
-              "name": "NZZ",
-              "country": "CH",
-              "url": "https://www.nzz.ch/wirtschaft/kuba-usa-rechtfertigen-angriff-mit-drohnengefahr-fuer-gastanker-und-lng-exporte-ld.10104467"
-            }
-          ],
-          "time": "2026-12-31T04:30:00+00:00",
-          "image": {
-            "url": "https://images.tagesschau.de/image/ee8805f1-9df6-4be2-8ee7-ee187503cd7d/AAABosxT6Is/AAABnSSvrFg/16x9-big/trump-kuba-110.jpg?width=1024",
-            "source": "Tagesschau"
-          }
-        },
-        {
-          "id": "p5",
-          "headline": "USA verbieten Import chinesischer Autos bis mindestens 2042",
-          "summary": "US-Präsident Trump hat ein Gesetz unterzeichnet, das den Verkauf chinesischer Fahrzeuge in den USA für die nächsten 15 Jahre verbietet. Washington begründet die Maßnahme mit nationaler Sicherheit und dem Schutz heimischer Arbeitsplätze. China warf den USA Protektionismus vor und protestierte scharf.",
-          "perspectives": "Spiegel und Tagesschau stellen die empörte Reaktion Chinas und die Vorwürfe des Protektionismus in den Vordergrund. New York Times betont die langfristige Ausperrung des weltweit größten Autoexporteurs, während FAZ auf mögliche Gegenmaßnahmen Pekings verweist.",
-          "sources": [
-            {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
-            },
-            {
-              "name": "Tagesschau",
-              "country": "DE",
-              "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html"
+              "url": "https://www.handelsblatt.com/politik/international/ukraine-raketenalarm-in-kiew-kurz-nach-ende-der-neujahrs-waffenruhe/27982126.html"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db"
+              "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
             }
           ],
-          "time": "2026-12-31T07:46:00+00:00",
+          "time": "2027-01-01T12:15:57+00:00",
           "image": {
-            "url": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg",
+            "url": "https://images.handelsblatt.com/TExa7WPVOfJb/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-kiew.jpg",
+            "source": "Handelsblatt"
+          }
+        },
+        {
+          "id": "p4",
+          "headline": "Großbritannien führt lebenslanges Tabak-Kaufverbot ab Jahrgang 2009 ein",
+          "summary": "In Großbritannien ist ein Gesetz in Kraft getreten, das allen ab dem 1. Januar 2009 Geborenen den Kauf von Tabakwaren dauerhaft verbietet. Ziel der Regierung ist die schrittweise Schaffung einer rauchfreien Generation.",
+          "perspectives": "Die New York Times, die Tagesschau und die Zeit stellen übereinstimmend das Stichtagsmodell für alle ab 2009 Geborenen dar. Die Zeit verweist zusätzlich auf hohe angedrohte Bußgelder bei Verstößen, während der Spiegel ergänzend betont, dass E-Zigaretten von dem Verbot ausgenommen bleiben.",
+          "sources": [
+            {
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+            },
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/politik/ausland/2027-01/tabak-kaufverbot-grossbritannien-gesetz-rauchen-e-zigaretten-gxe"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f"
+            }
+          ],
+          "time": "2027-01-01T09:09:00+00:00",
+          "image": {
+            "url": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg",
             "source": "New York Times"
+          }
+        },
+        {
+          "id": "p5",
+          "headline": "Verdacht auf Cyberangriffe gegen Brandenburger Landtag und CDU",
+          "summary": "Die CDU hat ihr parteiinternes Mitgliedernetzwerk nach der Veröffentlichung gefälschter Beiträge vorübergehend abgeschaltet. Zeitgleich nahm der Brandenburger Landtag nach Problemen bei einem IT-Dienstleister Systeme vom Netz.",
+          "perspectives": "Der Spiegel und das Handelsblatt berichten, dass auf dem CDU-Portal fremde Beiträge publiziert wurden; das Handelsblatt präzisiert, dass darin indirekt der Rücktritt von Bundeskanzler Friedrich Merz gefordert worden sei. Die Zeit stellt zudem die parallele Abschaltung der Dienste des Landtags Brandenburg in den Vordergrund, die auf den Angriff auf einen externen Dienstleister zurückzuführen sei.",
+          "sources": [
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/politik/deutschland/cdu-mitgliedernetz-nach-mutmasslichem-hackerangriff-abgeschaltet-a-6def5df6-e042-423f-91aa-0c1ca1596b47"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/digital/2027-01/cyberangriff-glomas-it-dienstleister-landtag-brandenburg-gxe"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/cyberkriminalitaet-hacker-attackieren-interne-plattform-der-cdu/100281390.html"
+            }
+          ],
+          "time": "2027-01-01T13:37:25+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/05b95925-9af4-4b2f-8255-d48459c24a10_w520_r2.08_fpx35.33_fpy44.98.jpg",
+            "source": "Spiegel"
+          }
+        },
+        {
+          "id": "p6",
+          "headline": "Griechenland untersagt Social-Media-Nutzung für unter 15-Jährige",
+          "summary": "In Griechenland ist zum Jahreswechsel ein Verbot sozialer Medien für Jugendliche unter 15 Jahren wirksam geworden. Es handelt sich um die erste derartige Regelung innerhalb der Europäischen Union.",
+          "perspectives": "Während der Spiegel vor allem die EU-weite Vorreiterrolle der Altersgrenze hervorhebt, betont die FAZ die praktischen Umsetzungsfragen: Bürger sollten Konten melden und Plattformen diese löschen, wobei unklar bleibe, wie gegen Konzerne mit Sitz im Ausland vorgegangen werden könne.",
+          "sources": [
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/ausland/social-media-griechenland-verbietet-instagram-tiktok-und-co-fuer-unter-15-jaehrige-a-60489fd1-b9c3-4b35-ab0a-e5385a96af9d"
+            },
+            {
+              "name": "FAZ",
+              "country": "DE",
+              "url": "https://www.faz.net/aktuell/politik/ausland/social-media-verbot-fuer-unter-15-jaehrige-in-griechenland-accg-201818812.html"
+            }
+          ],
+          "time": "2027-01-01T08:32:43+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/7270e64c-0dd3-4442-9580-0f5d0585ea12_w520_r2.08_fpx52_fpy50.jpg",
+            "source": "Spiegel"
           }
         }
       ]
@@ -173,104 +191,147 @@
       "items": [
         {
           "id": "w1",
-          "headline": "EU verbietet Einfuhr von russischem Flüssigerdgas vollständig",
-          "summary": "Eine neue EU-Verordnung untersagt die Einfuhr von russischem Flüssigerdgas (LNG) in die Europäische Union vollständig. Die Maßnahme ist Teil der fortlaufenden Sanktionen gegen Moskau infolge des Angriffskrieges gegen die Ukraine.",
-          "perspectives": "Bisher nur von Handelsblatt berichtet.",
+          "headline": "USA heben Autozölle gegen Kanada auf 35 Prozent an",
+          "summary": "US-Präsident Donald Trump hat die Importzölle auf kanadische Autos und Fahrzeugteile von 25 auf 35 Prozent erhöht. Die kanadische Regierung unter Premierminister Mark Carney wirft den USA einen Bruch von Handelsabkommen vor und droht mit Gegenmaßnahmen.",
+          "perspectives": "Die Tagesschau nennt die konkrete Zollerhöhung von bisher 25 auf 35 Prozent, während die NZZ die Erhöhung auf 35 Prozent anführt. Der Spiegel spricht von Kanadas Vorwurf des Wortbruchs, während laut Tagesschau Premier Carney von einem Abkommensverstoß spricht; die New York Times hebt hervor, dass viele Kanadier eher Gegenwehr fordern, anstatt dem US-Druck nachzugeben.",
           "sources": [
             {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/energie-fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen/100281325.html"
-            }
-          ],
-          "time": "2027-01-01T03:30:07+00:00",
-          "image": {
-            "url": "https://images.handelsblatt.com/EW-k47-DWjwc/cover/900/506/0/0/107/106/0.5/0.5/energie-terminal-deutsche-ostsee.jpg",
-            "source": "Handelsblatt"
-          }
-        },
-        {
-          "id": "w2",
-          "headline": "USA verhängen Zölle auf Kupfer – Preise schnellen hoch",
-          "summary": "US-Präsident Trump hat Abgaben von 15 Prozent auf den Import von raffiniertem Kupfer angekündigt, die ab Januar gelten sollen. Für das Folgejahr ist eine Erhöhung auf 30 Prozent planned. An den Rohstoffmärkten führte die Ankündigung zu einem sofortigen Preisanstieg.",
-          "perspectives": "Financial Times und Spiegel heben den sprunghaften Anstieg der Kupferpreise nach der Ankündigung hervor. Handelsblatt ergänzt den weiteren Zeitplan, wonach die Zölle im Jahr 2028 auf 30 Prozent steigen sollen.",
-          "sources": [
+              "name": "New York Times",
+              "country": "US",
+              "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+            },
             {
-              "name": "Financial Times",
-              "country": "UK",
-              "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+              "name": "NZZ",
+              "country": "CH",
+              "url": "https://www.nzz.ch/wirtschaft/vergeltung-statt-versoehnung-donald-trump-erhoeht-die-zoelle-fuer-kanadische-autos-auf-35-prozent-kanada-schiesst-zurueck-ld.10105730"
             },
             {
               "name": "Spiegel",
               "country": "DE",
-              "url": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec"
-            },
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
-            }
-          ],
-          "time": "2026-12-31T07:19:53+00:00",
-          "image": {
-            "url": "https://cdn.prod.www.spiegel.de/images/d54ef31e-051c-4137-bb9f-9cb25a0efbd6_w520_r2.08_fpx50_fpy44.jpg",
-            "source": "Spiegel"
-          }
-        },
-        {
-          "id": "w3",
-          "headline": "Tankrabatt in Deutschland beendet – Schlangen an Zapfsäulen",
-          "summary": "Mit dem Jahreswechsel ist der Tankrabatt in Deutschland ausgelaufen und die Preisgrenzen für Tankstellen entfallen. Vor Mitternacht bildeten sich an zahlreichen Zapfsäulen lange Schlangen von Autofahrern. Experten erwarten rasch steigende Kraftstoffpreise im neuen Jahr.",
-          "perspectives": "FAZ und Handelsblatt berichten von langen Schlangen und chaotischen Zuständen an den Tankstellen vor Mitternacht. Handelsblatt verweist zudem auf das Ende der 12-Uhr-Regel, während Tagesschau die Folgen für Autofahrer und Fragen zum Spritpreisdeckel aufgreift.",
-          "sources": [
-            {
-              "name": "Handelsblatt",
-              "country": "DE",
-              "url": "https://www.handelsblatt.com/politik/deutschland/kraftstoffkosten-spritpreise-springen-um-mitternacht/100281300.html"
-            },
-            {
-              "name": "FAZ",
-              "country": "DE",
-              "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html"
+              "url": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef"
             },
             {
               "name": "Tagesschau",
               "country": "DE",
-              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
+              "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html"
             }
           ],
-          "time": "2026-12-31T14:25:33+00:00",
+          "time": "2027-01-01T06:02:13+00:00",
           "image": {
-            "url": "https://images.handelsblatt.com/twAVtXstWzSR/cover/900/506/0/0/107/107/0.5/0.5/tankrabatt-und-12-uhr-regel-beim-tanken-enden.jpg",
-            "source": "Handelsblatt"
+            "url": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+            "source": "New York Times"
           }
         },
         {
-          "id": "w4",
-          "headline": "Luxuskonzern Kering vernichtet Waren im Millionenwert",
-          "summary": "Der Gucci-Mutterkonzern Kering musste aufgrund neuer EU-Regeln offenlegen, dass er im Jahr 2025 über 150.000 unverkaufte Luxusartikel vernichtet hat. Zudem bat Konzernchef Luca de Meo um Entschuldigung für abfällige Bemerkungen über Kunden.",
-          "perspectives": "Handelsblatt und Zeit heben die Vernichtung von über 150.000 Artikeln hervor, wobei das Handelsblatt auf die neuen EU-Regeln zur Offenlegung hinweist. New York Times konzentriert sich auf die öffentliche Entschuldigung von Kering-Chef Luca de Meo nach seinen Äußerungen über Kunden.",
+          "id": "w2",
+          "headline": "USA sperren chinesische Autos aus – Peking kündigt Reaktion an",
+          "summary": "Ein neues US-Gesetz untersagt den Import und Verkauf chinesischer Automobile in den USA bis mindestens 2042. Die Regierung in Peking verurteilte die Maßnahme und drohte mit entschlossenen Schritten.",
+          "perspectives": "Die FAZ und das Handelsblatt erwähnen die lange Laufzeit des US-Banns bis zum Jahr 2042, wobei die FAZ zusätzlich Marken wie BYD nennt. Der Spiegel und die Zeit betonen übereinstimmend, dass China zwar Gegenmaßnahmen ankündigte, vorerst aber noch keine konkreten Details benannt hat.",
           "sources": [
             {
-              "name": "Zeit",
+              "name": "FAZ",
               "country": "DE",
-              "url": "https://www.zeit.de/wirtschaft/2026-12/kering-gucci-luxusartikel-entsorgung"
+              "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289"
             },
             {
               "name": "Handelsblatt",
               "country": "DE",
-              "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-mutter-kering-entsorgt-2025-mehr-als-150.000-luxusartikel/100281263.html"
+              "url": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html"
             },
             {
-              "name": "New York Times",
-              "country": "US",
-              "url": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html"
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2027-01/us-importverbot-autos-china-donald-trump-gesetz-vergeltung-gxe"
             }
           ],
-          "time": "2026-12-31T04:53:33+00:00",
+          "time": "2027-01-01T07:54:17+00:00",
           "image": {
-            "url": "https://img.zeit.de/wirtschaft/unternehmen/2026-12/asian-nations-react-to-u-s-president-trump-s-liberation-day-tariffs-bild-2/wide__820x461",
-            "source": "Zeit"
+            "url": "https://media0.faz.net/image/706324b5de7c/w3667h2063x0y101/202701/52ceee09-bb0f-4e83-a6c2-a2773a370ccd/verschaerft-die.webp",
+            "source": "FAZ"
+          }
+        },
+        {
+          "id": "w3",
+          "headline": "Spritpreise in Deutschland steigen nach Ende des Tankrabatts deutlich",
+          "summary": "Mit dem Jahreswechsel sind der befristete Tankrabatt sowie die 12-Uhr-Preisregel an deutschen Tankstellen ausgelaufen. In der Folge verteuerten sich Benzin und Diesel schlagartig um rund 17 Cent je Liter.",
+          "perspectives": "Das Handelsblatt und der Spiegel beziffern den nächtlichen Preisanstieg übereinstimmend auf rund 17 Cent pro Liter. Der Spiegel zitiert den Tankstellen-Interessenverband mit dem Vorwurf der »Abzocke« gegen Mineralölkonzerne, während das Handelsblatt auf einen ab dem 6. Januar greifenden staatlichen Preisdeckel hinweist.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+            },
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/adac-spritpreise-steigen-am-morgen-um-knapp-17-cent/100281378.html"
+            }
+          ],
+          "time": "2027-01-01T11:50:58+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/70f683b3-124b-4620-967a-d0db17cd3124/AAABotDVxrA/AAABnSSvrFg/16x9-big/tankstelle-anzeige-nacht-100.jpg?width=1024",
+            "source": "Tagesschau"
+          }
+        },
+        {
+          "id": "w4",
+          "headline": "BMW und Mercedes rufen Hunderttausende Autos in China zurück",
+          "summary": "Wegen technischer Sicherheitsmängel müssen BMW und Mercedes-Benz auf dem chinesischen Markt große Fahrzeugkontingente in die Werkstätten beordern. Insgesamt sind über 700.000 Fahrzeuge betroffen.",
+          "perspectives": "Das Handelsblatt und die Zeit nennen eine Zahl von rund 770.000 Fahrzeugen, während der Spiegel von fast 800.000 Autos spricht. Das Handelsblatt führt konkrete Risiken wie Brandgefahr bei BMW und Bremsschlauchprobleme bei Mercedes an, während die Zeit ergänzt, dass Mercedes eine bereits im März gestartete Aktion ausweite.",
+          "sources": [
+            {
+              "name": "Spiegel",
+              "country": "DE",
+              "url": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-und-mercedes-muessen-in-china-rund-770.000-autos-zurueckrufen/100281358.html"
+            },
+            {
+              "name": "Zeit",
+              "country": "DE",
+              "url": "https://www.zeit.de/wirtschaft/2027-01/bmw-mercedes-benz-autos-rueckruf-china-gxe"
+            }
+          ],
+          "time": "2027-01-01T08:17:51+00:00",
+          "image": {
+            "url": "https://cdn.prod.www.spiegel.de/images/b53af7d7-96ab-4d02-9829-4409ff79027e_w520_r2.08_fpx51.95_fpy49.98.jpg",
+            "source": "Spiegel"
+          }
+        },
+        {
+          "id": "w5",
+          "headline": "Gesetzlicher Mindestlohn in Deutschland steigt auf 14,60 Euro",
+          "summary": "In Deutschland gilt seit dem 1. Januar eine angehobene Lohnuntergrenze von 14,60 Euro pro Stunde. Zuvor lag der gesetzliche Mindestlohn bei 13,90 Euro.",
+          "perspectives": "Beide Quellen berichten über die neue Höhe von 14,60 Euro (das Handelsblatt nennt das Plus von 70 Cent, die Tagesschau den bisherigen Wert von 13,90 Euro). Die Tagesschau thematisiert dabei Kritik aus dem Einzelhandel an der Erhöhung, während das Handelsblatt hervorhebt, dass bestimmte Branchen besonders stark betroffen sind.",
+          "sources": [
+            {
+              "name": "Tagesschau",
+              "country": "DE",
+              "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "country": "DE",
+              "url": "https://www.handelsblatt.com/politik/deutschland/lohnuntergrenze-der-mindestlohn-betraegt-nun-1460-euro/100281384.html"
+            }
+          ],
+          "time": "2027-01-01T12:33:37+00:00",
+          "image": {
+            "url": "https://images.tagesschau.de/image/45316ec9-56bb-4802-a6ac-c9864388de5a/AAABotGwsuY/AAABnSSvrFg/16x9-big/kasse-supermarkt-110.jpg?width=1024",
+            "source": "Tagesschau"
           }
         }
       ]
@@ -279,203 +340,203 @@
   "more": [
     {
       "section": "politik",
-      "headline": "Crans-Montana: Angehörige gedenken der Brandopfer ein Jahr nach der Katastrophe",
+      "headline": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b",
-      "time": "2027-01-01T04:04:00+00:00",
+      "url": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0",
+      "time": "2027-01-02T00:26:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/0c4f29df-6896-4ebb-b207-a6ec1d736257_w520_r2.08_fpx41.33_fpy50.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/a547cc57-6cd8-4066-896b-76ac30a3cf03_w520_r2.08_fpx46.67_fpy50.jpg"
     },
     {
       "section": "politik",
-      "headline": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-      "source": "New York Times",
-      "country": "US",
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-      "time": "2027-01-01T03:51:20+00:00",
-      "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "time": "2027-01-01T03:17:31+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Krise am Wohnungsmarkt: Chinesischer Immobilienriese setzt erneut Zahlungen aus",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/krise-am-wohnungsmarkt-chinesischer-immobilienriese-setzt-erneut-zahlungen-aus/100281319.html",
-      "time": "2027-01-01T02:37:48+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/p7aCvEhNqZqr/cover/900/506/0/0/107/106/0.5/0.5/baustelle-von-country-garden-in-china.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Krankenkassen: Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/krankenkassen-krankenkassen-zusatzbeitraege-bleiben-insgesamt-stabil/100281317.html",
-      "time": "2027-01-01T02:30:06+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/BOA5ln0J5skx/cover/900/506/0/0/73/72/0.5/0.5/krankenversicherungskarten.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Silvester: Trotz Böllerverbot knallt es in den Niederlanden – ein Toter",
+      "headline": "Wetter in Europa: Sturm »Eric« legt Stromversorgung in Frankreich lahm",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33",
-      "time": "2027-01-01T02:25:00+00:00",
+      "url": "https://www.spiegel.de/ausland/wetter-in-europa-sturm-eric-legt-stromversorgung-in-frankreich-lahm-a-fa930df9-8eef-4b20-8d21-0196cea84ae4",
+      "time": "2027-01-01T20:28:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/bedb7eb9-08fc-47f7-b569-557ede75f966_w520_r2.08_fpx64.03_fpy50.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/2705891e-bd45-48f4-9471-a29f694b3e36_w520_r2.08_fpx69.99_fpy54.99.jpg"
     },
     {
       "section": "politik",
-      "headline": "Gemeinschaftswährung: Bundesbank-Vizepräsidentin: Wir sind größter Euro-Profiteur",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/gemeinschaftswaehrung-bundesbank-vizepraesidentin-wir-sind-groesster-euro-profiteur/100281315.html",
-      "time": "2027-01-01T02:00:05+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/0GTDeTJkMKjF/cover/900/506/0/0/132/132/0.5/0.5/euro.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "At least 60 dead after avalanche buries Kashmir village",
-      "source": "BBC",
+      "headline": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "source": "Guardian",
       "country": "UK",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-      "time": "2027-01-01T01:43:18+00:00",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "time": "2027-01-01T18:28:40+00:00",
       "opinion": false,
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+      "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=700&quality=85&auto=format&fit=max&s=e033546eed1e73a878df24da58a3a350"
     },
     {
       "section": "politik",
-      "headline": "Pakistan: Bewaffnete Kämpfer töten 18 Soldaten in Pakistan",
-      "source": "Zeit",
+      "headline": "Libanon: Unifil-Blauhelme beginnen geordneten Rückzug aus dem Süden",
+      "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/baluchistan-angriff-pakistan-soldaten-nushki",
-      "time": "2026-12-31T23:29:01+00:00",
+      "url": "https://www.spiegel.de/ausland/libanon-unifil-blauhelme-beginnen-geordneten-rueckzug-aus-dem-sueden-a-3b7f8bfb-a3fe-4838-8d5b-2597437cd2c1",
+      "time": "2027-01-01T18:54:00+00:00",
       "opinion": false,
-      "image": "https://img.zeit.de/politik/2026-12/pakistan-army-soldiers-stand-at-a-tunnel-where-a-train-was-attacked-by-separatist-militants-in-bolan-bild/wide__820x461"
+      "image": "https://cdn.prod.www.spiegel.de/images/945b7ee6-d88b-415d-83f5-f3efbc017485_w520_r2.08_fpx38.67_fpy50.jpg"
     },
     {
       "section": "politik",
-      "headline": "Stabwechsel in Brüssel: Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
+      "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "source": "Guardian",
+      "country": "UK",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "time": "2027-01-01T15:49:49+00:00",
+      "opinion": false,
+      "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c"
+    },
+    {
+      "section": "politik",
+      "headline": "Welthandel: EU und Indonesien bauen Zölle ab",
       "source": "Handelsblatt",
       "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/stabwechsel-in-bruessel-russlands-nachbar-litauen-hat-eu-ratsvorsitz-uebernommen/100281303.html",
-      "time": "2026-12-31T23:02:06+00:00",
+      "url": "https://www.handelsblatt.com/politik/deutschland/welthandel-eu-und-indonesien-bauen-zoelle-ab/100281394.html",
+      "time": "2027-01-01T15:22:03+00:00",
       "opinion": false,
-      "image": "https://images.handelsblatt.com/V6E8tEdX9YKQ/cover/900/506/0/0/107/106/0.5/0.5/litauens-ministerpraesident-sinkevicius.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Winterklausur in Kloster Seeon: CSU fordert automatischen Ausgleich der kalten Progression",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/winterklausur-in-kloster-seeon-csu-fordert-automatischen-ausgleich-der-kalten-progression/100281301.html",
-      "time": "2026-12-31T23:01:05+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/nvN3QXGy1YY-/cover/900/506/0/0/107/106/0.5/0.5/alexander-hoffmann-csu.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Unifil-Mission im Libanon: UN-Mandat für Blauhelme im Südlibanon ist ausgelaufen",
-      "source": "Zeit",
-      "country": "DE",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/unifil-libanon-mission-mandat-ende-uno",
-      "time": "2026-12-31T21:25:59+00:00",
-      "opinion": false,
-      "image": "https://img.zeit.de/politik/ausland/2026-12/unifil-mission-united-nations-libanon/wide__820x461"
-    },
-    {
-      "section": "politik",
-      "headline": "IT: Mutmaßlicher Cyberangriff auf Brandenburger Landtag",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html",
-      "time": "2026-12-31T18:11:13+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/k1VcJbLlM0fs/cover/900/506/0/0/107/106/0.5/0.5/landtag-brandenburg.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-      "time": "2026-12-31T17:07:55+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
-      "source": "Tagesschau",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
-      "time": "2026-12-31T16:49:39+00:00",
-      "opinion": false,
-      "image": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1024"
-    },
-    {
-      "section": "politik",
-      "headline": "Minderheiten: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
-      "source": "Handelsblatt",
-      "country": "DE",
-      "url": "https://www.handelsblatt.com/politik/international/minderheiten-nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet/100281248.html",
-      "time": "2026-12-31T15:15:44+00:00",
-      "opinion": false,
-      "image": "https://images.handelsblatt.com/fNAqHOdSCjB8/cover/900/506/0/0/107/106/0.5/0.5/roma-maedchen-in-ungarn-getoetet.jpg"
-    },
-    {
-      "section": "politik",
-      "headline": "Benjamin Netanyahu räumt seinen Posten, aber nicht seine Wohnung",
-      "source": "NZZ",
-      "country": "CH",
-      "url": "https://www.nzz.ch/international/benjamin-netanyahu-raeumt-seinen-posten-aber-nicht-seine-wohnung-ld.10105163",
-      "time": "2026-12-31T14:24:10+00:00",
-      "opinion": false,
-      "image": "https://img-msp-prod.nzz.ch/2026/12/21/339faabd-e3c5-4270-a656-28de9cda25c5.jpg?width=900&height=900&fit=bounds"
+      "image": "https://images.handelsblatt.com/eQhXb116xoQl/cover/900/506/0/0/107/106/0.5/0.5/handelsabkommen-mit-indonesien.jpg"
     },
     {
       "section": "wirtschaft",
-      "headline": "Steuerreform verschleppt: Die Bundesregierung beschert uns den Januar-Blues",
+      "headline": "Trotzdem steigen die Preise: Rekord für erneuerbaren Strom in der EU",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rekordanteil-erneuerbarer-energien-in-der-eu-aber-deutschland-verfehlt-ausbauziele-accg-201819526.html",
+      "time": "2027-01-01T15:20:00+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/eadc5bd0f849/w3998h2249x0y375/202610/d3ec7f06-ea29-4681-a3ce-f0147e78871d/windkraftanlagen-drehen-sich.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Ungarn: Getötetes Roma-Mädchen – Péter Magyar verspricht Minderheit Schutz",
       "source": "Spiegel",
       "country": "DE",
-      "url": "https://www.spiegel.de/wirtschaft/service/steuerreform-verschleppt-die-bundesregierung-beschert-uns-den-januar-blues-a-6bebc6f4-28a9-4c8c-8793-20a2162cc643",
-      "time": "2026-12-31T08:23:00+00:00",
+      "url": "https://www.spiegel.de/ausland/getoetetes-roma-maedchen-in-ungarn-ministerpraesident-magyar-verspricht-minderheit-schutz-a-6c8648cb-fe04-4e56-b446-3e8db74b717c",
+      "time": "2027-01-01T15:36:00+00:00",
       "opinion": false,
-      "image": "https://cdn.prod.www.spiegel.de/images/4d7902df-2bc7-4b4a-8f43-de7d78201922_w520_r2.08_fpx49_fpy51.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/aa73e403-9f90-43ca-8047-a831e7609d9a_w520_r2.08_fpx65.34_fpy50.jpg"
     },
     {
       "section": "politik",
-      "headline": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+      "headline": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+      "time": "2027-01-01T15:20:02+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/9f1362a7-4314-478c-9c50-6cb0f6dec695/AAABotGqFyg/AAABnSSvrFg/16x9-big/kalifornien-oberster-gerichtshof-100.jpg?width=1024"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Luxusbranche: Ein schwaches Luxus-Jahr: LVMH, Kering und Hermès verlieren 250 Milliarden Euro an Wert",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/unternehmen/luxusbranche-lvmh-kering-und-hermes-verlieren-fast-250-milliarden-euro-an-wert/100276275.html",
+      "time": "2027-01-01T13:46:51+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/2NfB6gGmnARl/cover/900/506/0/0/0/625/0.5/0.5/file-photo-a-model-presents-a-creation-by-designer-and-musician-pharrell-williams-as-part-of-his-me.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Neues EEG gilt ab Januar: EU-Genehmigung fehlt: Bei Solaranlagen droht Förderlücke",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/neues-eeg-gilt-ab-januar-eu-genehmigung-fehlt-bei-solaranlagen-droht-foerderluecke/100281363.html",
+      "time": "2027-01-01T08:50:33+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/R494J66M5Bgg/cover/900/506/0/0/84/84/0.5/0.5/solaranlage-auf-einem-dach.jpg"
+    },
+    {
+      "section": "wirtschaft",
+      "headline": "Immobilien: Chinesischer Immobilienriese Country Garden setzt erneut Zahlungen aus",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-chinesischer-immobilienriese-country-garden-setzt-erneut-zahlungen-aus/100281360.html",
+      "time": "2027-01-01T08:47:55+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/G9WHPmQVYfy3/cover/900/506/0/0/1/417/0.5/0.5/construction-cranes-and-partially-completed-buildings-stand-at-the-country-garden-holdings-co.-fores.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+      "time": "2027-01-01T08:26:28+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/ed62d3f2-2ca8-46f9-a021-b609fca5b150/AAABotA3shc/AAABnSSvrFg/16x9-big/fluessiggas-schiff-100.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Grenze zu Afghanistan: Mindestens 18 Soldaten bei Angriff in Pakistan getötet",
+      "source": "FAZ",
+      "country": "DE",
+      "url": "https://www.faz.net/aktuell/politik/ausland/mindestens-18-soldaten-bei-angriff-in-pakistan-getoetet-accg-201818638.html",
+      "time": "2027-01-01T07:03:54+00:00",
+      "opinion": false,
+      "image": "https://media0.faz.net/image/e46ad06758bc/w5447h3064x4y0/202612/3b7df7b5-d92e-4333-8fea-a111f31d5b29/begraebnis-eines-bei-einem.webp"
+    },
+    {
+      "section": "politik",
+      "headline": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "source": "Tagesschau",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+      "time": "2027-01-01T17:45:53+00:00",
+      "opinion": false,
+      "image": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1024"
+    },
+    {
+      "section": "politik",
+      "headline": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
       "source": "New York Times",
       "country": "US",
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-      "time": "2027-01-01T03:53:22+00:00",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "time": "2027-01-01T18:40:56+00:00",
       "opinion": false,
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg"
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg"
     },
     {
       "section": "politik",
-      "headline": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+      "headline": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
       "source": "Guardian",
       "country": "UK",
-      "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
-      "time": "2027-01-01T03:16:35+00:00",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "time": "2027-01-01T17:06:05+00:00",
       "opinion": false,
-      "image": "https://i.guim.co.uk/img/media/fa25ebb10986dbe45c0061ad716e9f8b45c6ad89/0_122_3194_2556/master/3194.jpg?width=700&quality=85&auto=format&fit=max&s=b8bf72d4a013928de3074e111628ed30"
+      "image": "https://i.guim.co.uk/img/media/12aeea9aeaea41f07d564b437b4cfb8bfdc9ba11/622_0_6195_4959/master/6195.jpg?width=700&quality=85&auto=format&fit=max&s=528ba8dd2d5f15ee960d5e04368bfd53"
+    },
+    {
+      "section": "politik",
+      "headline": "KI-Gesetz: China will Kontrollverlust bei KI per Gesetz verhindern",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/international/ki-gesetz-china-will-kontrollverlust-bei-ki-per-gesetz-verhindern/100281369.html",
+      "time": "2027-01-01T09:24:17+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/0x2S5VKBz7td/cover/900/506/0/0/309/308/0.5/0.5/urnnewsmldpa.com20090101270101-935-1841761.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Digitalisierung: Personalausweis auf dem Handy - was die „d-you„-App bringt",
+      "source": "Handelsblatt",
+      "country": "DE",
+      "url": "https://www.handelsblatt.com/politik/deutschland/digitalisierung-personalausweis-auf-dem-handy-was-die-d-you-app-bringt/100281448.html",
+      "time": "2027-01-02T03:50:05+00:00",
+      "opinion": false,
+      "image": "https://images.handelsblatt.com/6uDDaZGN9NER/cover/900/506/0/0/107/107/0.5/0.5/digitalminister-karsten-wildberger.jpg"
+    },
+    {
+      "section": "politik",
+      "headline": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+      "source": "New York Times",
+      "country": "US",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html",
+      "time": "2027-01-02T03:37:19+00:00",
+      "opinion": false,
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-congress-reax-fwgb/01iran-blog-live-congress-reax-fwgb-mediumSquareAt3X.jpg"
     }
   ]
 }
